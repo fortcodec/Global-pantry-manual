@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Rustic Tuscan White Bean and Kale Soup">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ece0"/>
+      <stop offset="100%" stop-color="#e5d9c4"/>
+    </linearGradient>
+    <radialGradient id="soup" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#cf6c3e"/>
+      <stop offset="100%" stop-color="#a84925"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="316" rx="224" ry="214" fill="#d4c7b0" opacity="0.7"/>
+  <circle cx="400" cy="300" r="204" fill="#faf6ee"/>
+  <circle cx="400" cy="300" r="176" fill="url(#soup)"/>
+  <g fill="#f2ead9">
+    <ellipse cx="330" cy="250" rx="16" ry="11" transform="rotate(-18 330 250)"/>
+    <ellipse cx="378" cy="236" rx="15" ry="10" transform="rotate(24 378 236)"/>
+    <ellipse cx="445" cy="248" rx="16" ry="11" transform="rotate(-10 445 248)"/>
+    <ellipse cx="478" cy="302" rx="15" ry="11" transform="rotate(35 478 302)"/>
+    <ellipse cx="422" cy="356" rx="16" ry="10" transform="rotate(-22 422 356)"/>
+    <ellipse cx="352" cy="348" rx="15" ry="10" transform="rotate(14 352 348)"/>
+    <ellipse cx="315" cy="302" rx="15" ry="11" transform="rotate(-35 315 302)"/>
+    <ellipse cx="395" cy="296" rx="16" ry="11" transform="rotate(8 395 296)"/>
+  </g>
+  <g fill="#264e3d">
+    <path d="M320,275 Q355,245 385,278 Q350,304 320,275Z"/>
+    <path d="M415,272 Q458,248 482,286 Q442,306 415,272Z"/>
+    <path d="M368,325 Q405,305 440,342 Q400,362 368,325Z"/>
+  </g>
+  <g fill="#ef8f32">
+    <circle cx="348" cy="296" r="10"/><circle cx="436" cy="316" r="10"/>
+    <circle cx="408" cy="246" r="9"/><circle cx="378" cy="364" r="9"/>
+    <circle cx="468" cy="346" r="8"/><circle cx="332" cy="336" r="9"/>
+  </g>
+  <g transform="translate(565 160) rotate(22)">
+    <rect x="-42" y="-26" width="84" height="52" rx="22" fill="#9c6b3a"/>
+    <rect x="-34" y="-19" width="68" height="38" rx="16" fill="#e9d2aa"/>
+  </g>
+</svg>

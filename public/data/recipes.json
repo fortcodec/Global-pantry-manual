@@ -1,0 +1,456 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-23T12:00:00Z",
+  "releaseNotes": "Initial V1 launch edition with 10 global recipes across 5 regions, role mappings, and pregnancy-safe food cues.",
+  "recipes": [
+    {
+      "id": "smoky-jollof-chicken",
+      "title": "Smoky Party Jollof & Grilled Chicken",
+      "subtitle": "Slow-reduced red pepper tomato rice with herb-rubbed chicken thigh and sweet plantain",
+      "region": "West African",
+      "image": "/images/jollof-rice.jpg",
+      "prepMinutes": 15,
+      "cookMinutes": 45,
+      "servings": 4,
+      "difficulty": "Moderate",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": ["Footballer", "Manual Labor", "Student"],
+      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "allergens": [],
+      "macros": {
+        "calories": 640,
+        "protein": 34,
+        "carbs": 78,
+        "fat": 20,
+        "fiber": 5
+      },
+      "foodSafety": {
+        "general": "Cook chicken thighs to an internal temperature of 74°C (165°F) with clear juices. Cool leftover rice rapidly and refrigerate within 1 hour.",
+        "pregnancyNote": "Fully safe when chicken reaches 74°C internally and rice is eaten steaming hot. Reheat leftovers until piping hot throughout to reduce Bacillus cereus and Listeria risk.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Long-Grain Parboiled Rice", "key": "rice", "quantity": "2 cups", "category": "grain" },
+        { "name": "Chicken Thighs", "key": "chicken", "quantity": "500 g", "category": "protein" },
+        { "name": "Plum Tomatoes", "key": "tomato", "quantity": "4 medium", "category": "produce" },
+        { "name": "Red Bell Peppers", "key": "bell pepper", "quantity": "2 large", "category": "produce" },
+        { "name": "Red Onion", "key": "onion", "quantity": "1 large", "category": "produce" },
+        { "name": "Tomato Paste", "key": "tomato paste", "quantity": "3 tbsp", "category": "pantry" },
+        { "name": "Fresh Thyme", "key": "thyme", "quantity": "4 sprigs", "category": "spice" },
+        { "name": "Ripe Plantain", "key": "plantain", "quantity": "1 large", "category": "produce" },
+        { "name": "Vegetable Oil", "key": "oil", "quantity": "3 tbsp", "category": "pantry" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Season & sear the chicken", "instruction": "Pat chicken thighs dry, rub with half the thyme, minced garlic, a pinch of salt, and 1 tbsp oil. Roast at 200°C (400°F) or grill until golden and 74°C internally.", "timerMinutes": 25 },
+        { "step": 2, "title": "Blend the pepper base", "instruction": "Blend plum tomatoes, red bell peppers, and half the onion until smooth. Simmer in a wide pan for 10 minutes to cook off excess water." },
+        { "step": 3, "title": "Caramelize tomato paste", "instruction": "Heat 2 tbsp oil in a heavy pot. Sauté the remaining sliced onion for 3 minutes, then stir in tomato paste and cook until deep brick-red and glossy.", "timerMinutes": 6 },
+        { "step": 4, "title": "Toast rice in the stew", "instruction": "Pour in the reduced pepper base and remaining thyme. Stir in rinsed parboiled rice and 1.5 cups chicken stock or water until just submerged." },
+        { "step": 5, "title": "Steam for smoky finish", "instruction": "Cover tightly with foil and a lid. Cook on low heat for 25 minutes until tender; finish briefly on medium-low for 2 minutes for subtle smoky bottom aroma.", "timerMinutes": 25 },
+        { "step": 6, "title": "Pan-sear plantain & serve", "instruction": "Slice ripe plantain diagonally and pan-fry in a light film of oil until caramelized on both sides. Plate alongside fluffy Jollof and sliced chicken." }
+      ]
+    },
+    {
+      "id": "yam-spinach-egg-sauce",
+      "title": "Nigerian Garden Egg & Spinach Egg Sauce",
+      "subtitle": "Fluffy boiled white yam with iron-rich tomato, spinach, and firmly scrambled eggs",
+      "region": "West African",
+      "image": "/images/yam-egg-sauce.jpg",
+      "prepMinutes": 10,
+      "cookMinutes": 22,
+      "servings": 2,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "breakfast",
+      "roles": ["Pregnant", "Desk Worker", "Student"],
+      "dietaryTags": ["Vegetarian", "Gluten-Free", "Dairy-Free", "Nut-Free", "Iron-Rich", "High-Protein"],
+      "allergens": ["Eggs"],
+      "macros": {
+        "calories": 470,
+        "protein": 22,
+        "carbs": 56,
+        "fat": 17,
+        "fiber": 6
+      },
+      "foodSafety": {
+        "general": "Use fresh eggs stored cool. Rinse spinach thoroughly under running water before chopping to remove grit.",
+        "pregnancyNote": "Cook eggs completely until both whites and yolks are fully firm and no runny liquid remains. Wash fresh tomatoes, peppers, and leafy greens well.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "White Yam", "key": "yam", "quantity": "400 g", "category": "grain" },
+        { "name": "Large Eggs", "key": "egg", "quantity": "4 whole", "category": "protein" },
+        { "name": "Fresh Spinach", "key": "spinach", "quantity": "2 cups", "category": "produce" },
+        { "name": "Plum Tomatoes", "key": "tomato", "quantity": "3 medium", "category": "produce" },
+        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 small", "category": "produce" },
+        { "name": "Red Onion", "key": "onion", "quantity": "1 small", "category": "produce" },
+        { "name": "Vegetable Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Fresh Thyme", "key": "thyme", "quantity": "1 tsp", "category": "spice" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Peel & boil the yam", "instruction": "Peel yam carefully, slice into 2 cm rounds, and rinse well. Boil in lightly salted water until fork-tender, then drain cleanly.", "timerMinutes": 15 },
+        { "step": 2, "title": "Sauté aromatics", "instruction": "Warm oil in a skillet over medium heat. Sauté diced onion, sliced red bell pepper, and thyme for 3 minutes until fragrant." },
+        { "step": 3, "title": "Reduce the tomato base", "instruction": "Add diced plum tomatoes and simmer uncovered for 6 minutes until thickened and glistening with light oil.", "timerMinutes": 6 },
+        { "step": 4, "title": "Wilt spinach & fold eggs", "instruction": "Stir in washed spinach until wilted. Whisk eggs with a pinch of salt, pour evenly over the pan, and cook over gentle heat stirring occasionally until completely firm throughout.", "timerMinutes": 4 },
+        { "step": 5, "title": "Plate warm", "instruction": "Serve the steaming egg sauce alongside tender slices of boiled yam. Season with cracked black pepper to taste." }
+      ]
+    },
+    {
+      "id": "ginger-salmon-brown-rice",
+      "title": "Ginger-Scallion Salmon & Brown Rice Bowl",
+      "subtitle": "Omega-3 rich baked salmon fillet with steamed bok choy, crisp cucumber, and sesame rice",
+      "region": "Asian",
+      "image": "/images/salmon-rice-bowl.jpg",
+      "prepMinutes": 10,
+      "cookMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "budgetTier": "flexible",
+      "mealType": "lunch",
+      "roles": ["Gymnast", "Pregnant", "Desk Worker"],
+      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Omega-3", "Halal-Friendly"],
+      "allergens": ["Fish", "Soy", "Sesame"],
+      "macros": {
+        "calories": 530,
+        "protein": 35,
+        "carbs": 48,
+        "fat": 22,
+        "fiber": 5
+      },
+      "foodSafety": {
+        "general": "Cook salmon to 63°C (145°F) internal temperature until the flesh flakes effortlessly with a fork and looks opaque all the way through.",
+        "pregnancyNote": "Salmon is a low-mercury fish encouraged during pregnancy (2–3 servings/week). Always cook fully until opaque — avoid raw or seared-rare centers.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Salmon Fillets", "key": "salmon", "quantity": "2 fillets (300 g)", "category": "protein" },
+        { "name": "Brown Rice", "key": "rice", "quantity": "1 cup dry", "category": "grain" },
+        { "name": "Baby Bok Choy", "key": "bok choy", "quantity": "2 heads", "category": "produce" },
+        { "name": "Cucumber", "key": "cucumber", "quantity": "1/2 medium", "category": "produce" },
+        { "name": "Fresh Ginger", "key": "ginger", "quantity": "2 tbsp grated", "category": "produce" },
+        { "name": "Scallions", "key": "scallion", "quantity": "3 stalks", "category": "produce" },
+        { "name": "Soy Sauce (or Tamari)", "key": "soy sauce", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Sesame Oil", "key": "oil", "quantity": "1 tbsp", "category": "pantry" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "2 cloves", "category": "produce" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Cook brown rice", "instruction": "Rinse brown rice and simmer with 2 cups water, covered, until tender and fluffy. Keep warm with the lid on.", "timerMinutes": 20 },
+        { "step": 2, "title": "Whisk ginger glaze", "instruction": "Combine soy sauce (or tamari for gluten-free), sesame oil, grated ginger, minced garlic, and finely sliced scallion whites." },
+        { "step": 3, "title": "Bake salmon until flaky", "instruction": "Brush salmon fillets with half the glaze and roast at 200°C (400°F) for 12–14 minutes until completely opaque and flaking easily.", "timerMinutes": 13 },
+        { "step": 4, "title": "Steam bok choy", "instruction": "Steam halved bok choy for 3–4 minutes until stems are crisp-tender and leaves turn vivid emerald." },
+        { "step": 5, "title": "Assemble bowls", "instruction": "Layer warm brown rice, steamed bok choy, and sliced cucumber in bowls. Top with glazed salmon and scallion greens." }
+      ]
+    },
+    {
+      "id": "crispy-tofu-soba-stirfry",
+      "title": "Crispy Tofu, Edamame & Sesame Soba",
+      "subtitle": "Golden pan-seared tofu cubes with nutty buckwheat noodles, edamame, and crisp carrot ribbons",
+      "region": "Asian",
+      "image": "/images/tofu-soba.jpg",
+      "prepMinutes": 12,
+      "cookMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "dinner",
+      "roles": ["Student", "Desk Worker", "Gymnast"],
+      "dietaryTags": ["Vegetarian", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "allergens": ["Soy", "Sesame", "Gluten"],
+      "macros": {
+        "calories": 495,
+        "protein": 26,
+        "carbs": 58,
+        "fat": 17,
+        "fiber": 8
+      },
+      "foodSafety": {
+        "general": "Press tofu cleanly to reduce splatter when pan-searing. Cook frozen edamame according to package directions until steaming hot.",
+        "pregnancyNote": "Fully plant-based and safe during pregnancy. Rinse fresh carrots and scallions thoroughly before slicing raw garnishes.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Firm Tofu", "key": "tofu", "quantity": "250 g", "category": "protein" },
+        { "name": "Soba Noodles", "key": "soba noodles", "quantity": "180 g", "category": "grain" },
+        { "name": "Shelled Edamame", "key": "edamame", "quantity": "1 cup", "category": "legume" },
+        { "name": "Carrots", "key": "carrot", "quantity": "2 medium", "category": "produce" },
+        { "name": "Scallions", "key": "scallion", "quantity": "2 stalks", "category": "produce" },
+        { "name": "Soy Sauce", "key": "soy sauce", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Sesame Oil", "key": "oil", "quantity": "1.5 tbsp", "category": "pantry" },
+        { "name": "Fresh Ginger", "key": "ginger", "quantity": "1 tbsp grated", "category": "produce" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Press & cube tofu", "instruction": "Press firm tofu between clean towels for 5 minutes to expel excess moisture, then cut into neat 2 cm cubes." },
+        { "step": 2, "title": "Crisp tofu in skillet", "instruction": "Heat 1 tbsp oil over medium-high heat. Sear tofu undisturbed on each side until deeply golden and crisp.", "timerMinutes": 8 },
+        { "step": 3, "title": "Boil soba & edamame", "instruction": "Cook soba noodles in boiling water for 4 minutes, adding edamame for the final 2 minutes. Drain and rinse briefly in warm water.", "timerMinutes": 4 },
+        { "step": 4, "title": "Toss in sesame ginger dressing", "instruction": "Whisk soy sauce, remaining oil, grated ginger, and 1 tbsp warm water. Toss noodles, edamame, and matchstick carrots until evenly coated." },
+        { "step": 5, "title": "Top & garnish", "instruction": "Divide into bowls, crown with crispy tofu cubes, and finish with sliced scallions and a pinch of sesame seeds." }
+      ]
+    },
+    {
+      "id": "lemon-herb-lentil-skillet",
+      "title": "Mediterranean Lemon-Herb Lentil Skillet",
+      "subtitle": "Warm green lentils folded with spinach, sweet cherry tomatoes, lemon zest, and crumbled feta",
+      "region": "European",
+      "image": "/images/lentil-skillet.svg",
+      "prepMinutes": 8,
+      "cookMinutes": 24,
+      "servings": 3,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "lunch",
+      "roles": ["Desk Worker", "Student", "Pregnant"],
+      "dietaryTags": ["Vegetarian", "Gluten-Free", "Nut-Free", "Iron-Rich", "Halal-Friendly"],
+      "allergens": ["Dairy"],
+      "macros": {
+        "calories": 410,
+        "protein": 21,
+        "carbs": 49,
+        "fat": 14,
+        "fiber": 12
+      },
+      "foodSafety": {
+        "general": "Rinse dry lentils thoroughly and pick over for any small stones before simmering.",
+        "pregnancyNote": "Ensure feta cheese is made from pasteurized milk (check the label) or omit/swap for extra olive oil and toasted seeds. Lentils provide valuable plant iron and folate.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Green Lentils", "key": "lentils", "quantity": "1 cup dry", "category": "legume" },
+        { "name": "Fresh Spinach", "key": "spinach", "quantity": "3 cups", "category": "produce" },
+        { "name": "Cherry Tomatoes", "key": "tomato", "quantity": "1 cup halved", "category": "produce" },
+        { "name": "Pasteurized Feta Cheese", "key": "feta", "quantity": "60 g", "category": "dairy" },
+        { "name": "Lemon", "key": "lemon", "quantity": "1 whole", "category": "produce" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Fresh Thyme", "key": "thyme", "quantity": "2 sprigs", "category": "spice" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Simmer the lentils", "instruction": "Combine rinsed green lentils with 2.5 cups water and thyme in a saucepan. Simmer gently until tender but still holding shape, then drain excess water.", "timerMinutes": 20 },
+        { "step": 2, "title": "Bloom garlic & tomatoes", "instruction": "Warm olive oil in a wide skillet. Add sliced garlic for 30 seconds, then toss in halved cherry tomatoes until blistered and juicy.", "timerMinutes": 4 },
+        { "step": 3, "title": "Wilt spinach & combine", "instruction": "Fold in cooked lentils and spinach, stirring until bright green and wilted throughout." },
+        { "step": 4, "title": "Brighten with lemon & feta", "instruction": "Remove from heat, squeeze fresh lemon juice with zest over the skillet, and scatter crumbled pasteurized feta on top before serving." }
+      ]
+    },
+    {
+      "id": "tuscan-white-bean-kale-soup",
+      "title": "Rustic Tuscan White Bean & Kale Soup",
+      "subtitle": "Comforting one-pot cannellini bean stew with sweet carrots, garlic broth, and crusty bread",
+      "region": "European",
+      "image": "/images/tuscan-soup.svg",
+      "prepMinutes": 12,
+      "cookMinutes": 28,
+      "servings": 4,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "dinner",
+      "roles": ["Manual Labor", "Student", "Desk Worker"],
+      "dietaryTags": ["Vegetarian", "Dairy-Free", "Nut-Free", "Iron-Rich", "Halal-Friendly"],
+      "allergens": ["Gluten"],
+      "macros": {
+        "calories": 385,
+        "protein": 16,
+        "carbs": 58,
+        "fat": 9,
+        "fiber": 11
+      },
+      "foodSafety": {
+        "general": "Rinse canned white beans well under cool water. Cool large batches in shallow containers before refrigerating up to 4 days.",
+        "pregnancyNote": "Fully cooked and vegetarian-friendly. Wash kale thoroughly and simmer until completely tender.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Cannellini White Beans", "key": "white beans", "quantity": "2 cans (800 g)", "category": "legume" },
+        { "name": "Lacinato Kale", "key": "kale", "quantity": "3 cups chopped", "category": "produce" },
+        { "name": "Carrots", "key": "carrot", "quantity": "2 medium", "category": "produce" },
+        { "name": "Yellow Onion", "key": "onion", "quantity": "1 medium", "category": "produce" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "4 cloves", "category": "produce" },
+        { "name": "Diced Tomatoes", "key": "tomato", "quantity": "1 can (400 g)", "category": "pantry" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Sourdough Bread", "key": "bread", "quantity": "4 slices", "category": "grain" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Soften soup base", "instruction": "Heat olive oil in a Dutch oven. Cook diced onion and carrots with a pinch of salt for 6 minutes until glossy and slightly softened.", "timerMinutes": 6 },
+        { "step": 2, "title": "Add garlic & tomatoes", "instruction": "Stir in minced garlic for 1 minute, then pour in diced tomatoes, rinsed beans, and 3 cups vegetable stock or water." },
+        { "step": 3, "title": "Mash lightly for body", "instruction": "Simmer 15 minutes. Use the back of a wooden spoon to lightly mash about a quarter of the beans against the pot side to create a velvety broth.", "timerMinutes": 15 },
+        { "step": 4, "title": "Fold in kale", "instruction": "Add chopped kale and simmer 5 more minutes until deeply green and tender. Serve steaming hot with toasted sourdough slices.", "timerMinutes": 5 }
+      ]
+    },
+    {
+      "id": "charred-black-bean-tacos",
+      "title": "Charred Black Bean & Sweet Potato Tacos",
+      "subtitle": "Smoky cumin-roasted sweet potato cubes, black beans, creamy avocado, and lime on corn tortillas",
+      "region": "Latin American",
+      "image": "/images/black-bean-tacos.jpg",
+      "prepMinutes": 12,
+      "cookMinutes": 25,
+      "servings": 3,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "lunch",
+      "roles": ["Footballer", "Gymnast", "Student"],
+      "dietaryTags": ["Vegetarian", "Gluten-Free", "Dairy-Free", "Nut-Free", "Halal-Friendly"],
+      "allergens": [],
+      "macros": {
+        "calories": 480,
+        "protein": 15,
+        "carbs": 68,
+        "fat": 17,
+        "fiber": 14
+      },
+      "foodSafety": {
+        "general": "Scrub sweet potato skins cleanly before roasting. Wash avocado exterior before slicing so surface bacteria are not carried onto the flesh.",
+        "pregnancyNote": "Rich in folate, potassium, and fiber. Always wash the lime rind and avocado peel before cutting.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Sweet Potatoes", "key": "sweet potato", "quantity": "2 medium", "category": "produce" },
+        { "name": "Black Beans", "key": "black beans", "quantity": "1 can (400 g)", "category": "legume" },
+        { "name": "Corn Tortillas", "key": "corn tortilla", "quantity": "6 small", "category": "grain" },
+        { "name": "Ripe Avocado", "key": "avocado", "quantity": "1 large", "category": "produce" },
+        { "name": "Lime", "key": "lime", "quantity": "1 whole", "category": "produce" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
+        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
+        { "name": "Garlic Powder", "key": "garlic", "quantity": "1/2 tsp", "category": "spice" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Roast sweet potatoes", "instruction": "Cube sweet potatoes into 1.5 cm pieces. Toss with oil, cumin, garlic, and salt. Roast at 210°C (410°F) until charred on the edges.", "timerMinutes": 22 },
+        { "step": 2, "title": "Warm smoky black beans", "instruction": "Rinse black beans and warm in a small skillet with a splash of water and a pinch of cumin for 4 minutes until coated and glossy." },
+        { "step": 3, "title": "Toast corn tortillas", "instruction": "Warm corn tortillas in a dry skillet for 30 seconds per side until supple and lightly blistered." },
+        { "step": 4, "title": "Build the tacos", "instruction": "Fill each tortilla with black beans, roasted sweet potato cubes, sliced avocado, and a bright squeeze of fresh lime." }
+      ]
+    },
+    {
+      "id": "peruvian-citrus-chicken-quinoa",
+      "title": "Peruvian Citrus-Garlic Chicken & Quinoa",
+      "subtitle": "Bright lime-marinated seared chicken breast tossed over fluffy quinoa with avocado and crisp peppers",
+      "region": "Latin American",
+      "image": "/images/peruvian-chicken.svg",
+      "prepMinutes": 15,
+      "cookMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": ["Gymnast", "Footballer", "Desk Worker"],
+      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "allergens": [],
+      "macros": {
+        "calories": 510,
+        "protein": 38,
+        "carbs": 42,
+        "fat": 21,
+        "fiber": 7
+      },
+      "foodSafety": {
+        "general": "Discard any marinade that touched raw chicken. Cook chicken breast to 74°C (165°F) internal temperature before resting and slicing.",
+        "pregnancyNote": "High-protein and folate-rich via quinoa and avocado. Verify chicken is opaque in the thickest part with no pink center.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Chicken Breast", "key": "chicken", "quantity": "400 g", "category": "protein" },
+        { "name": "Dry Quinoa", "key": "quinoa", "quantity": "1 cup", "category": "grain" },
+        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 large", "category": "produce" },
+        { "name": "Ripe Avocado", "key": "avocado", "quantity": "1 medium", "category": "produce" },
+        { "name": "Lime", "key": "lime", "quantity": "2 whole", "category": "produce" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
+        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Simmer fluffy quinoa", "instruction": "Rinse quinoa under cool water. Simmer with 2 cups water for 15 minutes until coiled tails appear, then rest covered for 5 minutes.", "timerMinutes": 15 },
+        { "step": 2, "title": "Marinate chicken", "instruction": "Toss sliced chicken with zest and juice of 1 lime, minced garlic, cumin, 1 tbsp oil, and salt." },
+        { "step": 3, "title": "Sear until cooked through", "instruction": "Cook chicken in a hot skillet over medium-high heat until browned and 74°C internally, about 6–8 minutes.", "timerMinutes": 7 },
+        { "step": 4, "title": "Toss citrus salad bowl", "instruction": "Combine warm quinoa, diced red bell pepper, sliced avocado, and remaining lime juice with oil. Top with warm sliced chicken." }
+      ]
+    },
+    {
+      "id": "spiced-chickpea-shakshuka",
+      "title": "Spiced Chickpea & Tomato Shakshuka",
+      "subtitle": "Cumin-scented tomato skillet simmered with chickpeas, firmly set eggs, herbs, and warm pita",
+      "region": "Middle Eastern",
+      "image": "/images/shakshuka.jpg",
+      "prepMinutes": 8,
+      "cookMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "breakfast",
+      "roles": ["Pregnant", "Student", "Desk Worker"],
+      "dietaryTags": ["Vegetarian", "Nut-Free", "Iron-Rich", "High-Protein", "Halal-Friendly"],
+      "allergens": ["Eggs", "Dairy", "Gluten"],
+      "macros": {
+        "calories": 465,
+        "protein": 24,
+        "carbs": 47,
+        "fat": 20,
+        "fiber": 9
+      },
+      "foodSafety": {
+        "general": "Cover the skillet to trap steam so eggs cook evenly without scorching the spiced tomato sauce beneath.",
+        "pregnancyNote": "Important: While traditional shakshuka has runny yolks, during pregnancy poach eggs covered until BOTH whites and yolks are fully solid and firm. Use pasteurized feta.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Large Eggs", "key": "egg", "quantity": "4 whole", "category": "protein" },
+        { "name": "Cooked Chickpeas", "key": "chickpeas", "quantity": "1 cup", "category": "legume" },
+        { "name": "Crushed Tomatoes", "key": "tomato", "quantity": "1 can (400 g)", "category": "pantry" },
+        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 small", "category": "produce" },
+        { "name": "Yellow Onion", "key": "onion", "quantity": "1 small", "category": "produce" },
+        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
+        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "1.5 tbsp", "category": "pantry" },
+        { "name": "Whole-Wheat Pita", "key": "bread", "quantity": "2 small", "category": "grain" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Sauté peppers & onion", "instruction": "Warm olive oil in a cast-iron skillet. Cook diced onion and bell pepper until soft, then stir in garlic and cumin for 1 minute.", "timerMinutes": 6 },
+        { "step": 2, "title": "Simmer tomato-chickpea sauce", "instruction": "Pour in crushed tomatoes and rinsed chickpeas. Simmer uncovered for 8 minutes until rich and thickened.", "timerMinutes": 8 },
+        { "step": 3, "title": "Nestle & set the eggs", "instruction": "Make 4 shallow wells in the sauce and crack an egg into each. Cover tightly and cook on low heat for 7–9 minutes until whites AND yolks are fully firm (no wobble).", "timerMinutes": 8 },
+        { "step": 4, "title": "Finish & serve", "instruction": "Scatter chopped parsley and optional pasteurized feta over the skillet. Scoop up warmly with toasted pita wedges." }
+      ]
+    },
+    {
+      "id": "harissa-turkey-couscous-mezze",
+      "title": "Warm Harissa Turkey & Herb Couscous",
+      "subtitle": "Lean spiced ground turkey served over fluffy lemon couscous with crisp cucumber and tomato salad",
+      "region": "Middle Eastern",
+      "image": "/images/harissa-turkey.svg",
+      "prepMinutes": 10,
+      "cookMinutes": 18,
+      "servings": 3,
+      "difficulty": "Easy",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": ["Footballer", "Manual Labor", "Desk Worker"],
+      "dietaryTags": ["Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "allergens": ["Gluten"],
+      "macros": {
+        "calories": 525,
+        "protein": 36,
+        "carbs": 54,
+        "fat": 18,
+        "fiber": 6
+      },
+      "foodSafety": {
+        "general": "Cook ground turkey thoroughly to 74°C (165°F) with zero pink meat remaining. Stir well to break up larger clumps while browning.",
+        "pregnancyNote": "Safe when poultry reaches 74°C throughout. Wash cucumber and fresh tomatoes well before preparing the cold topping.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        { "name": "Ground Turkey", "key": "turkey", "quantity": "400 g", "category": "protein" },
+        { "name": "Couscous", "key": "couscous", "quantity": "1 cup dry", "category": "grain" },
+        { "name": "Cucumber", "key": "cucumber", "quantity": "1 medium", "category": "produce" },
+        { "name": "Cherry Tomatoes", "key": "tomato", "quantity": "1 cup", "category": "produce" },
+        { "name": "Lemon", "key": "lemon", "quantity": "1 whole", "category": "produce" },
+        { "name": "Red Onion", "key": "onion", "quantity": "1/2 small", "category": "produce" },
+        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
+        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" }
+      ],
+      "steps": [
+        { "step": 1, "title": "Steam the couscous", "instruction": "Place couscous in a heatproof bowl with 1.25 cups boiling water, a pinch of salt, and 1 tsp oil. Cover tightly for 5 minutes, then fluff with a fork.", "timerMinutes": 5 },
+        { "step": 2, "title": "Brown spiced turkey", "instruction": "Heat 1 tbsp oil in a skillet. Sauté diced onion briefly, then add ground turkey, cumin, and mild paprika/harissa. Cook until deeply browned and 74°C throughout.", "timerMinutes": 9 },
+        { "step": 3, "title": "Toss crisp mezze salad", "instruction": "Dice cucumber and halve cherry tomatoes. Toss with fresh lemon juice, remaining olive oil, and salt." },
+        { "step": 4, "title": "Layer & serve", "instruction": "Divide warm couscous into bowls, spoon spiced turkey over one side, and pile the crisp cucumber-tomato salad alongside." }
+      ]
+    }
+  ]
+}

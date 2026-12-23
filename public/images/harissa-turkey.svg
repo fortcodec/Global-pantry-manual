@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Warm Harissa Turkey and Herb Couscous">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6eee2"/>
+      <stop offset="100%" stop-color="#e5d7c1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <circle cx="400" cy="312" r="222" fill="#d5c6ae" opacity="0.65"/>
+  <circle cx="400" cy="300" r="204" fill="#2c3633"/>
+  <circle cx="400" cy="300" r="182" fill="#efe2ba"/>
+  <g fill="#d6b879">
+    <circle cx="315" cy="240" r="6"/><circle cx="348" cy="218" r="6"/><circle cx="385" cy="230" r="5"/>
+    <circle cx="425" cy="220" r="6"/><circle cx="470" cy="245" r="6"/><circle cx="496" cy="296" r="5"/>
+    <circle cx="472" cy="356" r="6"/><circle cx="422" cy="382" r="6"/><circle cx="366" cy="386" r="5"/>
+    <circle cx="312" cy="340" r="6"/><circle cx="294" cy="288" r="6"/>
+  </g>
+  <g fill="#a44d2a">
+    <circle cx="348" cy="272" r="20"/><circle cx="388" cy="260" r="22"/><circle cx="422" cy="286" r="20"/>
+    <circle cx="378" cy="312" r="24"/><circle cx="342" cy="316" r="18"/><circle cx="408" cy="326" r="19"/>
+    <circle cx="366" cy="346" r="17"/>
+  </g>
+  <g fill="#73b15c">
+    <circle cx="468" cy="282" r="18"/><circle cx="492" cy="314" r="16"/><circle cx="452" cy="332" r="17"/>
+  </g>
+  <g fill="#d94f3e">
+    <circle cx="458" cy="256" r="12"/><circle cx="494" cy="280" r="11"/><circle cx="476" cy="348" r="12"/>
+  </g>
+  <g transform="translate(335 232) rotate(-32)">
+    <path d="M-26,0 A26,26 0 0,1 26,0 Z" fill="#f1c549"/>
+    <path d="M-19,-3 A19,19 0 0,1 19,-3 Z" fill="#fff5cf"/>
+  </g>
+</svg>
