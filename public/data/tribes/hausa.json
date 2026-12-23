@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "hausa-01",
+    "title": "Tuwo Shinkafa",
+    "tribe": "Hausa",
+    "category": "Swallow",
+    "prepTime": "10 min",
+    "cookTime": "35 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 320, "protein": "6g", "carbs": "72g", "fat": "1g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Generally safe during pregnancy. Pair with protein- and iron-rich soups like Miyan Kuka or Miyan Taushe.",
+    "ingredients": [
+      { "name": "Short-grain soft rice (Tuwo rice)", "quantity": "3 cups", "category": "Grain" },
+      { "name": "Water", "quantity": "6–7 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Rinse the short-grain rice thoroughly until the water runs mostly clear.",
+      "Bring the water to a boil in a heavy-bottomed pot, then pour in the rice.",
+      "Cover and cook on medium-low heat until the rice is very soft and mashable (about 25–30 minutes), adding a little hot water if it dries out too fast.",
+      "Use a wooden turning stick (muciya) to mash and turn the rice vigorously against the side of the pot until smooth and lump-free.",
+      "Scoop into wet bowls or cling film wraps to shape into neat balls and serve hot with your favorite Northern soup."
+    ]
+  },
+  {
+    "id": "hausa-02",
+    "title": "Miyan Kuka (Baobab Leaf Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 410, "protein": "28g", "carbs": "14g", "fat": "26g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Ensure all beef/goat meat and smoked fish are cooked thoroughly until steaming hot. Enjoy in moderation if watching sodium.",
+    "ingredients": [
+      { "name": "Kuka (dried baobab leaf powder)", "quantity": "1/2 cup", "category": "Leaf/Thickener" },
+      { "name": "Beef or goat meat", "quantity": "500g", "category": "Protein" },
+      { "name": "Smoked fish (deboned)", "quantity": "150g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Ground crayfish", "quantity": "2 tbsp", "category": "Seasoning" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Onion (chopped)", "quantity": "1 medium", "category": "Produce" },
+      { "name": "Ata Rodo (Scotch bonnet)", "quantity": "2–3 pods", "category": "Pepper" },
+      { "name": "Seasoning cubes & salt", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Wash and season the meat with chopped onion, salt, and seasoning cubes. Boil with enough water until tender.",
+      "Add the palm oil, crushed daddawa, blended ata rodo, ground crayfish, and deboned smoked fish into the stock.",
+      "Simmer on medium heat for 10–12 minutes so the flavors combine.",
+      "Reduce heat to low and sprinkle in the kuka powder gradually while whisking briskly to prevent lumps.",
+      "Simmer gently for 3–5 minutes until slightly glossy and thickened. Serve hot with Tuwo Shinkafa or Tuwo Masara."
+    ]
+  },
+  {
+    "id": "hausa-03",
+    "title": "Miyan Taushe (Pumpkin & Groundnut Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "20 min",
+    "cookTime": "45 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 480, "protein": "30g", "carbs": "22g", "fat": "30g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Rich in vitamin A and protein. Ensure meat is fully cooked and avoid raw groundnut paste contamination by simmering well.",
+    "ingredients": [
+      { "name": "Pumpkin (Kabewa), peeled & cubed", "quantity": "400g", "category": "Produce" },
+      { "name": "Roasted groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Beef or mutton", "quantity": "500g", "category": "Protein" },
+      { "name": "Yakuwa (sorrel) or spinach", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Tatashe & Ata Rodo (blended)", "quantity": "1 cup", "category": "Pepper" },
+      { "name": "Palm oil", "quantity": "1/2 cup", "category": "Oil" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Ground crayfish", "quantity": "2 tbsp", "category": "Seasoning" },
+      { "name": "Onion (sliced)", "quantity": "1 medium", "category": "Produce" }
+    ],
+    "instructions": [
+      "Boil the seasoned meat with half the sliced onion until tender, reserving the stock.",
+      "Cook the cubed pumpkin separately until very soft, then mash smoothly.",
+      "Heat palm oil in a pot, fry the remaining onion and daddawa briefly, then pour in the blended tatashe and ata rodo. Fry until oil separates.",
+      "Add the meat stock, cooked meat, mashed pumpkin, and groundnut paste. Stir well until smooth.",
+      "Simmer on low heat for 10–15 minutes, add crayfish and seasoning, then stir in chopped yakuwa or spinach for the last 3 minutes."
+    ]
+  },
+  {
+    "id": "hausa-04",
+    "title": "Tuwo Masara (Cornmeal Swallow)",
+    "tribe": "Hausa",
+    "category": "Swallow",
+    "prepTime": "5 min",
+    "cookTime": "25 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 310, "protein": "7g", "carbs": "68g", "fat": "2g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Safe and energizing staple. Pair with leafy vegetable soups for added folate and iron.",
+    "ingredients": [
+      { "name": "Corn flour (Masara)", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Water", "quantity": "5 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Bring 4 cups of water to a rolling boil in a clean pot.",
+      "Mix 1/2 cup of the corn flour with the remaining 1 cup of cold water to make a smooth paste.",
+      "Pour the paste into the boiling water while stirring continuously until it thickens and boils for 5 minutes.",
+      "Gradually sprinkle in the remaining dry corn flour while turning briskly with a wooden stick to avoid lumps.",
+      "Add a splash of hot water, cover on low heat for 5 minutes to steam, turn one last time until smooth, and mold into servings."
+    ]
+  },
+  {
+    "id": "hausa-05",
+    "title": "Masa (Waina — Rice Cakes)",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "20 min (+ fermentation)",
+    "cookTime": "25 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 290, "protein": "5g", "carbs": "52g", "fat": "7g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Safe when cooked through in the center. Enjoy with well-cooked vegetable soup or yaji on the side.",
+    "ingredients": [
+      { "name": "Short-grain rice (Tuwo rice)", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Instant yeast", "quantity": "1 tsp", "category": "Leavening" },
+      { "name": "Sugar", "quantity": "2 tbsp", "category": "Sweetener" },
+      { "name": "Salt", "quantity": "1/2 tsp", "category": "Seasoning" },
+      { "name": "Potash (Kanwa) dissolved in water", "quantity": "1/2 tsp", "category": "Leavening" },
+      { "name": "Vegetable oil (for brushing pan)", "quantity": "3 tbsp", "category": "Oil" }
+    ],
+    "instructions": [
+      "Soak the rice overnight, then drain and set aside 1/4 cup to boil until soft (this acts as the binder).",
+      "Blend the soaked rice together with the soft cooked rice and a little water until smooth and thick.",
+      "Stir in yeast, sugar, and salt. Cover and leave in a warm spot to ferment and rise for 6–8 hours.",
+      "Stir in the dissolved potash water just before cooking to balance tanginess and lighten the batter.",
+      "Lightly oil a masa pan (tanda) over medium-low heat, pour batter into each hollow, and fry until golden on both sides."
+    ]
+  },
+  {
+    "id": "hausa-06",
+    "title": "Miyan Geda (Hausa Groundnut Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 460, "protein": "27g", "carbs": "16g", "fat": "32g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Great source of plant protein and healthy fats. Cook meat thoroughly and ensure groundnuts are fresh and mold-free.",
+    "ingredients": [
+      { "name": "Blended raw or lightly roasted groundnuts", "quantity": "1 cup", "category": "Thickener" },
+      { "name": "Beef or chicken", "quantity": "500g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Tomatoes & Tatashe (blended)", "quantity": "1 cup", "category": "Pepper" },
+      { "name": "Onion (chopped)", "quantity": "1 medium", "category": "Produce" },
+      { "name": "Spinach or ugu leaves", "quantity": "1.5 cups", "category": "Produce" },
+      { "name": "Daddawa & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Season and boil the meat with onion until tender, keeping the stock.",
+      "In a separate pot, fry the blended tomato-tatashe mix in palm oil with daddawa for 8–10 minutes.",
+      "Pour in the meat stock and cooked meat, bring to a boil, and stir in the blended groundnut paste.",
+      "Cook on medium-low heat, stirring occasionally so the groundnut doesn't burn at the bottom, until the oil rises to the top.",
+      "Add chopped spinach or ugu leaves and simmer for 3 minutes before serving with Tuwo or rice."
+    ]
+  },
+  {
+    "id": "hausa-07",
+    "title": "Suya (Tsire — Spiced Grilled Beef Skewers)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "25 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 380, "protein": "36g", "carbs": "8g", "fat": "22g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Ensure the beef is cooked all the way through (no pink center) and wash cabbage/onions/tomatoes thoroughly before serving.",
+    "ingredients": [
+      { "name": "Thinly sliced lean beef", "quantity": "500g", "category": "Protein" },
+      { "name": "Yaji (Suya spice mix)", "quantity": "4 tbsp", "category": "Seasoning" },
+      { "name": "Groundnut oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Salt", "quantity": "1/2 tsp", "category": "Seasoning" },
+      { "name": "Sliced onions & tomatoes (for serving)", "quantity": "1 cup", "category": "Produce" }
+    ],
+    "instructions": [
+      "Thread the thin strips of beef onto soaked wooden skewers (keeping them flat so they cook evenly).",
+      "Brush each skewer lightly with groundnut oil and dust generously with yaji spice and a pinch of salt.",
+      "Grill over hot charcoal (or in a preheated oven/air fryer at 200°C) for 8–10 minutes per side, turning and brushing with oil.",
+      "Dust with a little extra yaji after grilling and serve hot with fresh sliced onions and tomatoes."
+    ]
+  },
+  {
+    "id": "hausa-08",
+    "title": "Dan Wake (Bean Flour Dumplings)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 350, "protein": "16g", "carbs": "54g", "fat": "8g" },
+    "allergens": [],
+    "pregnancySafetyNote": "High in plant protein and folate. Make sure the dumplings float and are cooked fully inside.",
+    "ingredients": [
+      { "name": "Black-eyed bean flour", "quantity": "1.5 cups", "category": "Grain/Legume" },
+      { "name": "Kuka (baobab powder)", "quantity": "2 tbsp", "category": "Binder" },
+      { "name": "All-purpose flour", "quantity": "1/2 cup", "category": "Grain" },
+      { "name": "Potash (Kanwa) dissolved in water", "quantity": "1 tsp", "category": "Leavening" },
+      { "name": "Groundnut oil (for serving)", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Yaji pepper & sliced onions (topping)", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Mix the bean flour, kuka powder, and all-purpose flour in a clean bowl.",
+      "Add the dissolved potash water and enough clean water to form a smooth, thick, scoopable batter.",
+      "Bring a large pot of salted water to a steady boil. Scoop small balls of batter with your fingers or a spoon directly into the boiling water.",
+      "Cook for 12–15 minutes until the dumplings float and feel firm when pierced.",
+      "Drain in a colander, drizzle with warm groundnut oil, and top with yaji pepper and sliced onions (or boiled egg)."
+    ]
+  },
+  {
+    "id": "hausa-09",
+    "title": "Kunun Aya (Chilled Tiger Nut Drink)",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "20 min (+ soaking)",
+    "cookTime": "0 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 210, "protein": "3g", "carbs": "34g", "fat": "8g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Naturally sweet and caffeine-free. Wash tiger nuts and dates thoroughly and keep refrigerated; consume within 24–48 hours.",
+    "ingredients": [
+      { "name": "Dried tiger nuts (Aya)", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Dates (Dabino), pitted", "quantity": "12–15 pieces", "category": "Sweetener" },
+      { "name": "Fresh coconut flesh (diced)", "quantity": "1/2 cup", "category": "Produce" },
+      { "name": "Fresh ginger (small piece)", "quantity": "1 thumb-sized", "category": "Spice" },
+      { "name": "Cold clean water", "quantity": "4–5 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Pick out any bad tiger nuts, wash thoroughly, and soak in clean water for 24 hours (changing the water once) until plump.",
+      "Wash the pitted dates, diced coconut, and fresh ginger.",
+      "Combine tiger nuts, dates, coconut, ginger, and cold water in a high-speed blender. Blend until very smooth.",
+      "Strain through a clean chiffon cloth or nut milk bag, squeezing firmly to extract all the milky liquid.",
+      "Chill thoroughly in the fridge and shake well before serving."
+    ]
+  },
+  {
+    "id": "hausa-10",
+    "title": "Kosai (Hausa Style Akara — Bean Fritters)",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "20 min",
+    "cookTime": "15 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 260, "protein": "12g", "carbs": "28g", "fat": "11g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Nutritious and protein-packed breakfast. Ensure oil is fresh and fritters are cooked golden and fluffy inside.",
+    "ingredients": [
+      { "name": "Black-eyed beans (peeled)", "quantity": "2 cups", "category": "Legume" },
+      { "name": "Onion (chopped)", "quantity": "1 medium", "category": "Produce" },
+      { "name": "Ata Rodo (Scotch bonnet)", "quantity": "2 pods", "category": "Pepper" },
+      { "name": "Salt", "quantity": "1/2 tsp", "category": "Seasoning" },
+      { "name": "Vegetable oil (for deep frying)", "quantity": "2 cups", "category": "Oil" }
+    ],
+    "instructions": [
+      "Soak the beans briefly, rub to peel off the skins completely, and drain well.",
+      "Blend the peeled beans with minimal water, onion, and ata rodo until thick and fluffy.",
+      "Whisk the batter briskly in a bowl for 3–5 minutes to trap air (this makes the kosai soft inside).",
+      "Season with salt just before frying so the batter doesn't become watery.",
+      "Heat oil to medium-hot, scoop spoonfuls of batter into the oil, and fry until golden brown all over. Serve warm with Koko (pap)."
+    ]
+  }
+]
+  {
+    "id": "hausa-11",
+    "title": "Miyan Yakuwa (Sorrel Leaf Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 390, "protein": "26g", "carbs": "12g", "fat": "26g" },
+    "allergens": ["Fish", "Peanuts"],
+    "pregnancySafetyNote": "Ensure meat and smoked fish are cooked thoroughly. Contains tangy sorrel leaves; enjoy in balanced portions if prone to acid reflux.",
+    "ingredients": [
+      { "name": "Yakuwa (red or green sorrel leaves)", "quantity": "3 cups", "category": "Produce" },
+      { "name": "Beef or ram meat", "quantity": "500g", "category": "Protein" },
+      { "name": "Groundnut paste (kuli-kuli or roasted)", "quantity": "3 tbsp", "category": "Thickener" },
+      { "name": "Smoked fish (deboned)", "quantity": "150g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Ata Rodo & Onion (blended)", "quantity": "1/2 cup", "category": "Pepper" },
+      { "name": "Ground crayfish & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Season and boil the meat with half the chopped onion until tender, reserving the stock.",
+      "Heat palm oil in a pot, fry the blended ata rodo, remaining onion, and crushed daddawa for 5–7 minutes.",
+      "Pour in the meat stock, cooked meat, smoked fish, and ground crayfish. Bring to a steady boil.",
+      "Dissolve the groundnut paste in a little warm water, stir it into the soup, and simmer for 10 minutes.",
+      "Add the washed, chopped yakuwa leaves and cook gently for 5 minutes until softened. Serve hot with Tuwo Shinkafa or Tuwo Masara."
+    ]
+  },
+  {
+    "id": "hausa-12",
+    "title": "Miyan Zogale (Moringa Leaf Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 370, "protein": "25g", "carbs": "14g", "fat": "24g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Moringa leaves are rich in iron and vitamins. Cook the leaves thoroughly and stick to normal food portions (avoid concentrated herbal extracts during pregnancy).",
+    "ingredients": [
+      { "name": "Fresh or dried Zogale (Moringa leaves)", "quantity": "2.5 cups", "category": "Produce" },
+      { "name": "Beef or goat meat", "quantity": "500g", "category": "Protein" },
+      { "name": "Groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Tomatoes & Tatashe (blended)", "quantity": "1 cup", "category": "Pepper" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Ground crayfish & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Wash and season the meat, then boil until soft and tender.",
+      "Heat palm oil in a clean pot and fry the blended tomatoes, tatashe, and daddawa until reduced.",
+      "Add the meat stock, cooked meat, and dissolved groundnut paste, stirring until smooth.",
+      "Simmer on medium-low heat for 10–12 minutes until the soup thickens slightly.",
+      "Stir in the washed zogale leaves and cook for 5 more minutes. Adjust seasoning and serve warm with Tuwo."
+    ]
+  },
+  {
+    "id": "hausa-13",
+    "title": "Miyan Wake (Hausa Bean Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "50 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 420, "protein": "22g", "carbs": "38g", "fat": "19g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "High in plant protein and fiber. Ensure beans are boiled until completely soft and all meats are cooked through.",
+    "ingredients": [
+      { "name": "Black-eyed beans (peeled)", "quantity": "1.5 cups", "category": "Legume" },
+      { "name": "Beef or assorted meat", "quantity": "400g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Smoked fish (deboned)", "quantity": "100g", "category": "Protein" },
+      { "name": "Ata Rodo & Onion (blended)", "quantity": "1/2 cup", "category": "Pepper" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Seasoning cubes & salt", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil the peeled beans in clean water until very soft, then mash slightly into a thick puree.",
+      "In another pot, cook the seasoned meat until tender and keep the stock.",
+      "Add palm oil, daddawa, blended ata rodo, and smoked fish to the meat stock and simmer for 10 minutes.",
+      "Stir in the mashed bean puree gradually to thicken the soup without lumps.",
+      "Simmer on low heat for 8–10 minutes, stirring occasionally so it doesn't stick. Serve with Tuwo Masara or rice."
+    ]
+  },
+  {
+    "id": "hausa-14",
+    "title": "Kilishi (Spiced Sun-Dried Beef Jerky)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "30 min (+ drying)",
+    "cookTime": "25 min",
+    "difficulty": "Hard",
+    "macros": { "calories": 360, "protein": "42g", "carbs": "10g", "fat": "16g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Because Kilishi is dried and spiced, ensure it is properly roasted/cooked through and sourced hygienically before eating during pregnancy.",
+    "ingredients": [
+      { "name": "Lean boneless beef (sliced paper-thin)", "quantity": "1 kg", "category": "Protein" },
+      { "name": "Defatted groundnut paste (kuli-kuli)", "quantity": "1 cup", "category": "Coating" },
+      { "name": "Ginger, garlic & cloves (ground)", "quantity": "3 tbsp", "category": "Spice" },
+      { "name": "Ata Rodo / dried chili powder", "quantity": "2 tbsp", "category": "Pepper" },
+      { "name": "Onion (blended)", "quantity": "1 small", "category": "Produce" },
+      { "name": "Salt & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Slice the lean beef into very thin, wide sheets and lay them flat on clean racks to air-dry or sun-dry (or dehydrate in a low oven at 70°C) until slightly leathery.",
+      "Mix the groundnut paste, blended onion, ginger, garlic, cloves, chili powder, salt, and a little warm water into a thick, spreadable marinade.",
+      "Dip each dried beef sheet into the groundnut-spice paste to coat both sides evenly.",
+      "Dry again until the coating sets firmly onto the beef.",
+      "Roast briefly over hot charcoal or in a preheated oven at 180°C for 5–8 minutes per side until crisp, smoky, and cooked through."
+    ]
+  },
+  {
+    "id": "hausa-15",
+    "title": "Balangu (Charcoal-Roasted Ram/Beef)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "15 min",
+    "cookTime": "45 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 410, "protein": "38g", "carbs": "3g", "fat": "27g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Cook ram or beef until the juices run completely clear with no pink center. Wash accompanying onions and tomatoes well.",
+    "ingredients": [
+      { "name": "Ram meat or fatty beef cuts", "quantity": "1 kg", "category": "Protein" },
+      { "name": "Groundnut oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Salt", "quantity": "1 tsp", "category": "Seasoning" },
+      { "name": "Yaji (Suya pepper mix, for serving)", "quantity": "3 tbsp", "category": "Seasoning" },
+      { "name": "Sliced onions & tomatoes", "quantity": "1 cup", "category": "Produce" }
+    ],
+    "instructions": [
+      "Cut the meat into medium-thick chunks or strips, keeping a little fat for tenderness and flavor.",
+      "Brush lightly with groundnut oil and rub with salt (traditional balangu is salted simply while roasting).",
+      "Arrange on a clean grill mesh over medium-hot charcoal and roast slowly for 35–45 minutes, turning occasionally so it chars evenly without burning.",
+      "Slice into bite-sized pieces and serve piping hot dusted with yaji spice alongside fresh onions and tomatoes."
+    ]
+  },
+  {
+    "id": "hausa-16",
+    "title": "Dambu Nama (Spiced Shredded Beef Floss)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "20 min",
+    "cookTime": "50 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 340, "protein": "39g", "carbs": "6g", "fat": "18g" },
+    "allergens": [],
+    "pregnancySafetyNote": "High-protein and fully cooked through. Store in an airtight container in a cool, dry place.",
+    "ingredients": [
+      { "name": "Lean beef (cubed)", "quantity": "750g", "category": "Protein" },
+      { "name": "Onion (chopped)", "quantity": "1 large", "category": "Produce" },
+      { "name": "Fresh ginger & garlic (grated)", "quantity": "2 tbsp", "category": "Spice" },
+      { "name": "Dry chili pepper (ata rodo flakes)", "quantity": "1.5 tbsp", "category": "Pepper" },
+      { "name": "Groundnut oil", "quantity": "1/4 cup", "category": "Oil" },
+      { "name": "Seasoning cubes & salt", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil the beef with onion, ginger, garlic, salt, and seasoning cubes until very soft and shreddable, letting almost all the stock evaporate.",
+      "Pound the cooked beef lightly in a mortar (or pulse carefully) until it shreds into fine, fluffy strands.",
+      "Heat groundnut oil in a wide dry pan over low-medium heat, add the shredded beef and dry chili flakes.",
+      "Stir-fry continuously for 12–15 minutes until the strands are golden, slightly crisp, and aromatic.",
+      "Allow to cool completely before storing. Enjoy as a snack or topping for rice, Tuwo, and garri."
+    ]
+  },
+  {
+    "id": "hausa-17",
+    "title": "Fura da Nono (Millet Balls in Yogurt Milk)",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "25 min",
+    "cookTime": "25 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 310, "protein": "10g", "carbs": "52g", "fat": "7g" },
+    "allergens": ["Dairy"],
+    "pregnancySafetyNote": "Important: Only use pasteurized milk or commercially safe yogurt (nono) during pregnancy—avoid unpasteurized raw milk.",
+    "ingredients": [
+      { "name": "Millet flour (Gero)", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Ground ginger, cloves & black pepper", "quantity": "2 tsp", "category": "Spice" },
+      { "name": "Water", "quantity": "1.5 cups", "category": "Liquid" },
+      { "name": "Pasteurized plain yogurt (Nono)", "quantity": "3 cups", "category": "Dairy" },
+      { "name": "Sugar or honey", "quantity": "To taste", "category": "Sweetener" }
+    ],
+    "instructions": [
+      "Mix the millet flour and ground spices in a bowl, sprinkle in a little water at a time, and roll into firm fist-sized balls.",
+      "Drop the millet balls into boiling water and cook for 20 minutes until cooked through.",
+      "Remove the balls and pound them in a clean mortar while still hot until smooth and stretchy.",
+      "Mold into smaller balls (dusting lightly with dry millet flour so they don't stick).",
+      "To serve, crumble the fura balls into a bowl of chilled, pasteurized yogurt (nono), sweeten to taste, and stir."
+    ]
+  },
+  {
+    "id": "hausa-18",
+    "title": "Kunun Zaki (Spiced Millet Drink)",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "20 min (+ soaking)",
+    "cookTime": "10 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 180, "protein": "3g", "carbs": "40g", "fat": "1g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Refreshing, caffeine-free energy drink. Use clean potable water and store chilled; consume within 24–48 hours.",
+    "ingredients": [
+      { "name": "Millet or sorghum grains (Gero/Dawa)", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Dried sweet potato chips (or fresh)", "quantity": "1/2 cup", "category": "Sweetener" },
+      { "name": "Fresh ginger & cloves", "quantity": "2 tbsp", "category": "Spice" },
+      { "name": "Clean water", "quantity": "6 cups", "category": "Liquid" },
+      { "name": "Sugar (optional)", "quantity": "To taste", "category": "Sweetener" }
+    ],
+    "instructions": [
+      "Wash and soak the millet/sorghum overnight until soft.",
+      "Drain and blend the grains with sweet potato, fresh ginger, and cloves into a smooth paste.",
+      "Divide the paste into two portions. Pour boiling hot water over the larger portion (about 2/3) while stirring vigorously until it thickens slightly.",
+      "Once it cools to lukewarm, stir in the remaining raw paste (this naturally sweetens and thins the drink).",
+      "Strain through a clean chiffon cloth, sweeten lightly if desired, chill, and serve."
+    ]
+  },
+  {
+    "id": "hausa-19",
+    "title": "Awara (Hausa Fried Tofu / Beske)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "30 min (+ pressing)",
+    "cookTime": "25 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 240, "protein": "19g", "carbs": "8g", "fat": "15g" },
+    "allergens": ["Soy"],
+    "pregnancySafetyNote": "Great plant-based protein option. Ensure the soy milk is boiled thoroughly before curdling and the pieces are fried golden.",
+    "ingredients": [
+      { "name": "Dried soybeans (soaked overnight)", "quantity": "2 cups", "category": "Legume" },
+      { "name": "Tsamiya (tamarind water) or lime juice", "quantity": "1/4 cup", "category": "Coagulant" },
+      { "name": "Water", "quantity": "6 cups", "category": "Liquid" },
+      { "name": "Salt & seasoning cube", "quantity": "To taste", "category": "Seasoning" },
+      { "name": "Vegetable oil (for frying)", "quantity": "1.5 cups", "category": "Oil" }
+    ],
+    "instructions": [
+      "Rub the soaked soybeans to peel off most skins, then blend with water and strain thoroughly through a chiffon cloth to extract smooth soy milk.",
+      "Bring the soy milk to a boil in a large pot, skimming off any foam, and simmer for 10 minutes.",
+      "Stir in the tamarind water or lime juice gently until the milk curdles and separates from the clear whey.",
+      "Pour the curds into a cloth-lined colander, season lightly with salt, tie up, and press under a heavy weight for 30 minutes until firm.",
+      "Slice into cubes or slabs and fry in hot oil until golden brown. Serve with yaji pepper or pepper sauce."
+    ]
+  },
+  {
+    "id": "hausa-20",
+    "title": "Alkubus (Steamed Savory Wheat Cake)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "20 min (+ rising)",
+    "cookTime": "30 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 280, "protein": "8g", "carbs": "54g", "fat": "4g" },
+    "allergens": ["Gluten"],
+    "pregnancySafetyNote": "Soft, easily digestible steamed bread. Pair with well-cooked vegetable or meat stews like Miyan Taushe.",
+    "ingredients": [
+      { "name": "All-purpose wheat flour", "quantity": "3 cups", "category": "Grain" },
+      { "name": "Instant yeast", "quantity": "1.5 tsp", "category": "Leavening" },
+      { "name": "Warm water", "quantity": "1.25 cups", "category": "Liquid" },
+      { "name": "Salt", "quantity": "1/2 tsp", "category": "Seasoning" },
+      { "name": "Oil (for greasing bowls)", "quantity": "1 tbsp", "category": "Oil" }
+    ],
+    "instructions": [
+      "Mix the flour, yeast, and salt in a large bowl, then add warm water gradually to form a soft, slightly sticky dough.",
+      "Knead for 5–7 minutes until smooth, cover, and let rise in a warm place for 1 hour until doubled in size.",
+      "Punch down the dough and divide into greased small bowls or ramekins (filling them halfway).",
+      "Let rest for 15 minutes, then place inside a steamer pot over boiling water.",
+      "Cover tightly and steam for 25–30 minutes until fluffy and a toothpick comes out clean. Serve warm with Miyan Taushe or stew."
+    ]
+  }
+    {
+    "id": "hausa-21",
+    "title": "Dambu (Steamed Couscous-Style Grain Dish)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "25 min",
+    "cookTime": "35 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 360, "protein": "14g", "carbs": "58g", "fat": "9g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Ensure vegetables and dried fish/meat flakes are thoroughly steamed and hot before eating.",
+    "ingredients": [
+      { "name": "Coarsely ground millet or maize semolina", "quantity": "3 cups", "category": "Grain" },
+      { "name": "Moringa or spinach leaves (finely chopped)", "quantity": "1.5 cups", "category": "Produce" },
+      { "name": "Shredded dried fish or Dambu Nama", "quantity": "100g", "category": "Protein" },
+      { "name": "Groundnut oil or palm oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Onion & Ata Rodo (finely chopped)", "quantity": "1/2 cup", "category": "Pepper" },
+      { "name": "Seasoning cubes & salt", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Sprinkle a small amount of water over the coarse grain in a bowl and rub between your palms so the grains stay separate and fluffy.",
+      "Line a steamer basket with a clean cloth, add the grain, and steam over boiling water for 15 minutes.",
+      "Tip the steamed grain into a bowl, toss with oil, chopped onion, ata rodo, crushed seasoning cubes, and shredded fish/meat.",
+      "Return to the steamer, fold in the chopped moringa or spinach, and steam for another 10–15 minutes until tender.",
+      "Fluff with a fork and serve hot with stew or pepper sauce."
+    ]
+  },
+  {
+    "id": "hausa-22",
+    "title": "Kunun Gyada (Creamy Groundnut Porridge)",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "15 min",
+    "cookTime": "25 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 330, "protein": "11g", "carbs": "42g", "fat": "14g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Nutritious and comforting. Use fresh, properly stored groundnuts and adjust sugar to keep blood sugar steady.",
+    "ingredients": [
+      { "name": "Roasted groundnut paste", "quantity": "3/4 cup", "category": "Thickener" },
+      { "name": "Rice flour or soaked blended rice", "quantity": "1/2 cup", "category": "Grain" },
+      { "name": "Water", "quantity": "5 cups", "category": "Liquid" },
+      { "name": "Sugar or honey", "quantity": "To taste", "category": "Sweetener" },
+      { "name": "Pinch of salt", "quantity": "1/4 tsp", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Blend or whisk the roasted groundnut paste with 2 cups of water until completely smooth.",
+      "Bring the remaining 3 cups of water to a boil in a pot, then stir in the rice flour slurry until it thickens.",
+      "Pour in the smooth groundnut mixture while stirring continuously so it doesn't clump.",
+      "Simmer on low heat for 12–15 minutes, stirring often until glossy and cooked through.",
+      "Add a pinch of salt and sugar to taste. Serve warm in mugs or bowls."
+    ]
+  },
+  {
+    "id": "hausa-23",
+    "title": "Funkaso (Fried Millet Doughnuts)",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "20 min (+ resting)",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 310, "protein": "6g", "carbs": "48g", "fat": "11g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Safe when fried all the way through. Enjoy in moderation alongside fruit or tea.",
+    "ingredients": [
+      { "name": "Millet flour", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Wheat flour (for binding)", "quantity": "1/2 cup", "category": "Grain" },
+      { "name": "Instant yeast", "quantity": "1 tsp", "category": "Leavening" },
+      { "name": "Sugar", "quantity": "3 tbsp", "category": "Sweetener" },
+      { "name": "Warm water", "quantity": "1 cup", "category": "Liquid" },
+      { "name": "Vegetable oil (for frying)", "quantity": "2 cups", "category": "Oil" }
+    ],
+    "instructions": [
+      "Combine millet flour, wheat flour, yeast, and sugar in a bowl.",
+      "Add warm water gradually and mix into a thick, scoopable dough. Cover and rest for 30–45 minutes.",
+      "Heat oil in a deep pan over medium heat.",
+      "Wet your fingers or spoon, drop small rounds of dough into the oil, and fry until deep golden brown.",
+      "Drain on paper towels and serve warm."
+    ]
+  },
+  {
+    "id": "hausa-24",
+    "title": "Miyan Karkashi (Jute Leaf / Ewedu-Style Hausa Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "10 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 270, "protein": "19g", "carbs": "10g", "fat": "17g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Light and easy to digest. Ensure meat stock and fish are thoroughly cooked.",
+    "ingredients": [
+      { "name": "Karkashi (jute leaves, picked & washed)", "quantity": "3 cups", "category": "Produce" },
+      { "name": "Meat stock & cooked beef/fish", "quantity": "3 cups", "category": "Protein" },
+      { "name": "Daddawa (locust beans)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Potash (Kanwa) solution", "quantity": "1 tsp", "category": "Leavening" },
+      { "name": "Ground crayfish & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Bring the meat stock to a boil with daddawa, crayfish, and seasoning cubes.",
+      "Add the potash water and drop in the washed karkashi leaves.",
+      "Simmer uncovered for 5–7 minutes until tender and drawy.",
+      "Whisk or blend lightly if you prefer a smoother texture, return cooked meat/fish to warm through, and serve with Tuwo."
+    ]
+  },
+  {
+    "id": "hausa-25",
+    "title": "Miyan Kubewa Busasshe (Dried Okra Soup)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 380, "protein": "26g", "carbs": "14g", "fat": "24g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Cook meat and smoked fish thoroughly. Good source of calcium and fiber when paired with Tuwo.",
+    "ingredients": [
+      { "name": "Dried okra powder (Kubewa busasshe)", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Beef or goat meat", "quantity": "500g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Smoked fish & crayfish", "quantity": "150g", "category": "Protein" },
+      { "name": "Daddawa & Ata Rodo", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil seasoned meat until tender, reserving the broth.",
+      "Add palm oil, daddawa, blended ata rodo, smoked fish, and crayfish; simmer for 8 minutes.",
+      "Lower heat and whisk in the dried okra powder slowly until thick and drawy.",
+      "Simmer for 5 minutes and serve hot with Tuwo Shinkafa."
+    ]
+  },
+  {
+    "id": "hausa-26",
+    "title": "Tsamiya Drink (Tamarind Cooler)",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "15 min (+ soaking)",
+    "cookTime": "5 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 140, "protein": "1g", "carbs": "36g", "fat": "0g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Tangy and refreshing. Keep intake moderate if you experience heartburn or nausea during pregnancy.",
+    "ingredients": [
+      { "name": "Dried tamarind pods (Tsamiya)", "quantity": "1 cup", "category": "Produce" },
+      { "name": "Fresh ginger (grated)", "quantity": "1 tbsp", "category": "Spice" },
+      { "name": "Clean water", "quantity": "5 cups", "category": "Liquid" },
+      { "name": "Sugar or honey", "quantity": "To taste", "category": "Sweetener" }
+    ],
+    "instructions": [
+      "Soak the tamarind pods in 2 cups of warm water for 30 minutes, then mash and squeeze out the pulp.",
+      "Strain through a fine sieve to remove seeds and fibers.",
+      "Mix with the remaining cold water, ginger, and sweetener; chill and serve."
+    ]
+  },
+  {
+    "id": "hausa-27",
+    "title": "Shinkafa da Mai (Rice & Oil)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "10 min",
+    "cookTime": "30 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 390, "protein": "8g", "carbs": "66g", "fat": "10g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Simple, gentle staple. Add steamed vegetables or eggs for a more complete meal.",
+    "ingredients": [
+      { "name": "Long-grain or parboiled rice", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Groundnut oil or palm oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Onion (sliced)", "quantity": "1 medium", "category": "Produce" },
+      { "name": "Salt & water", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Wash the rice and put it in a pot with water just above the rice level, salt, and half the onions.",
+      "Cook on medium-low heat until tender and water is absorbed.",
+      "Warm the oil with remaining onions until fragrant, drizzle over the rice, cover for 3 minutes, and serve with pepper stew."
+    ]
+  },
+  {
+    "id": "hausa-28",
+    "title": "Miyan Taushe with Chicken (Lighter Protein Twist)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "20 min",
+    "cookTime": "40 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 430, "protein": "33g", "carbs": "20g", "fat": "24g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Cook chicken thoroughly until no pink remains. Good source of lean protein and beta-carotene.",
+    "ingredients": [
+      { "name": "Chicken drumsticks/thighs", "quantity": "600g", "category": "Protein" },
+      { "name": "Pumpkin (peeled & cubed)", "quantity": "350g", "category": "Produce" },
+      { "name": "Roasted groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Palm oil & Tatashe blend", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Spinach (chopped)", "quantity": "2 cups", "category": "Produce" }
+    ],
+    "instructions": [
+      "Boil chicken with aromatics until tender; mash boiled pumpkin separately.",
+      "Fry tatashe blend in palm oil, add chicken stock, chicken, pumpkin mash, and dissolved groundnut paste.",
+      "Simmer 12 minutes, fold in spinach for 3 minutes, and serve."
+    ]
+  },
+  {
+    "id": "hausa-29",
+    "title": "Gouje / Roasted Groundnut Snack Bowl",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "5 min",
+    "cookTime": "25 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 320, "protein": "14g", "carbs": "10g", "fat": "26g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Safe in moderation if you do not have a peanut allergy. Choose unsalted or lightly salted batches.",
+    "ingredients": [
+      { "name": "Raw shelled groundnuts", "quantity": "2 cups", "category": "Legume" },
+      { "name": "Salt water spray", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Yaji spice (optional)", "quantity": "1 tsp", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Roast groundnuts in a heavy pan or oven at 170°C, stirring often so they don't scorch.",
+      "Lightly mist with salted water near the end so salt clings, cool, and toss with yaji if desired."
+    ]
+  },
+  {
+    "id": "hausa-30",
+    "title": "Kunun Gyada Savoury Rice Bowl",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 410, "protein": "15g", "carbs": "52g", "fat": "16g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Ensure any added meat/egg is cooked fully. Balanced energy meal for active days.",
+    "ingredients": [
+      { "name": "Cooked rice", "quantity": "2 cups", "category": "Grain" },
+      { "name": "Groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Vegetable stock", "quantity": "3 cups", "category": "Liquid" },
+      { "name": "Shredded chicken or boiled egg", "quantity": "150g", "category": "Protein" },
+      { "name": "Seasoning & pepper", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Whisk groundnut paste into warm stock and simmer 10 minutes with seasoning.",
+      "Spoon over warm rice and top with shredded chicken or boiled egg."
+    ]
+  }
+    {
+    "id": "hausa-31",
+    "title": "Miyan Taushe with Goat Meat (Classic Northern Style)",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "20 min",
+    "cookTime": "45 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 490, "protein": "31g", "carbs": "21g", "fat": "31g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Cook goat meat thoroughly until tender with no pink center. Balanced with leafy greens for iron.",
+    "ingredients": [
+      { "name": "Goat meat (cut into pieces)", "quantity": "500g", "category": "Protein" },
+      { "name": "Pumpkin (Kabewa, cubed)", "quantity": "400g", "category": "Produce" },
+      { "name": "Roasted groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Palm oil", "quantity": "1/2 cup", "category": "Oil" },
+      { "name": "Yakuwa or spinach (chopped)", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Daddawa & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil seasoned goat meat until tender; boil and mash pumpkin separately.",
+      "Fry tatashe and ata rodo in palm oil with daddawa, then add stock, meat, pumpkin mash, and groundnut paste.",
+      "Simmer 12 minutes, fold in greens for 3 minutes, and serve with Tuwo."
+    ]
+  },
+  {
+    "id": "hausa-32",
+    "title": "Tsire Chicken Skewers (Chicken Suya)",
+    "tribe": "Hausa",
+    "category": "Street Food & Protein",
+    "prepTime": "20 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 350, "protein": "34g", "carbs": "7g", "fat": "20g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Ensure chicken is cooked completely through with clear juices. Wash salad toppings thoroughly.",
+    "ingredients": [
+      { "name": "Boneless chicken thighs (strips)", "quantity": "500g", "category": "Protein" },
+      { "name": "Yaji (Suya spice mix)", "quantity": "4 tbsp", "category": "Seasoning" },
+      { "name": "Groundnut oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Sliced onions & cabbage", "quantity": "1 cup", "category": "Produce" }
+    ],
+    "instructions": [
+      "Skewer chicken strips, brush with groundnut oil, and coat evenly in yaji spice.",
+      "Grill or air-fry at 200°C for 16–20 minutes, turning and brushing halfway.",
+      "Serve hot with onions and cabbage."
+    ]
+  },
+  {
+    "id": "hausa-33",
+    "title": "Kunun Tsamiya (Spiced Tamarind Gruel)",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "15 min",
+    "cookTime": "15 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 220, "protein": "4g", "carbs": "48g", "fat": "2g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Gentle, warm grain gruel. Moderate tamarind if experiencing acid reflux.",
+    "ingredients": [
+      { "name": "Millet or sorghum flour", "quantity": "1 cup", "category": "Grain" },
+      { "name": "Tamarind pulp water (Tsamiya)", "quantity": "1 cup", "category": "Liquid" },
+      { "name": "Water", "quantity": "4 cups", "category": "Liquid" },
+      { "name": "Sugar or honey", "quantity": "To taste", "category": "Sweetener" }
+    ],
+    "instructions": [
+      "Mix millet flour with 1 cup cold water into a smooth slurry.",
+      "Bring remaining water to a boil, stir in the slurry, and simmer until thick.",
+      "Stir in tamarind water and sweetener, cook 3 more minutes, and serve warm."
+    ]
+  },
+  {
+    "id": "hausa-34",
+    "title": "Miyan Kuka with Smoked Catfish",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 400, "protein": "31g", "carbs": "13g", "fat": "24g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Use thoroughly smoked/cooked catfish and remove all bones. Catfish is generally low-mercury compared to large predatory fish.",
+    "ingredients": [
+      { "name": "Kuka (baobab leaf powder)", "quantity": "1/2 cup", "category": "Leaf/Thickener" },
+      { "name": "Smoked catfish (deboned)", "quantity": "350g", "category": "Protein" },
+      { "name": "Palm oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Ground crayfish & Daddawa", "quantity": "2 tbsp", "category": "Seasoning" },
+      { "name": "Ata Rodo & Onion", "quantity": "1/2 cup", "category": "Pepper" }
+    ],
+    "instructions": [
+      "Simmer palm oil, daddawa, blended ata rodo, onion, and crayfish in stock for 10 minutes.",
+      "Add deboned smoked catfish gently so flakes stay intact.",
+      "Whisk in kuka powder over low heat for 3–5 minutes and serve with Tuwo."
+    ]
+  },
+  {
+    "id": "hausa-35",
+    "title": "Waina / Masa with Yaji & Onions",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "20 min (+ fermentation)",
+    "cookTime": "25 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 305, "protein": "6g", "carbs": "54g", "fat": "8g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Ensure the center of each cake is cooked through. Reduce yaji heat if sensitive to spice.",
+    "ingredients": [
+      { "name": "Fermented rice cake batter (Masa)", "quantity": "4 cups", "category": "Grain" },
+      { "name": "Finely diced onion", "quantity": "1/2 cup", "category": "Produce" },
+      { "name": "Yaji spice (for dusting)", "quantity": "1 tbsp", "category": "Seasoning" },
+      { "name": "Vegetable oil", "quantity": "3 tbsp", "category": "Oil" }
+    ],
+    "instructions": [
+      "Fold diced onions into the fermented rice batter.",
+      "Spoon into oiled masa pan hollows over medium-low heat, flip when golden, and dust lightly with yaji."
+    ]
+  },
+  {
+    "id": "hausa-36",
+    "title": "Miyan Geda with Spinach & Beef",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 455, "protein": "29g", "carbs": "17g", "fat": "30g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Cook beef fully and wash spinach thoroughly. Good combination of folate and protein.",
+    "ingredients": [
+      { "name": "Blended groundnuts", "quantity": "1 cup", "category": "Thickener" },
+      { "name": "Beef", "quantity": "500g", "category": "Protein" },
+      { "name": "Fresh spinach (chopped)", "quantity": "2.5 cups", "category": "Produce" },
+      { "name": "Palm oil & Tatashe blend", "quantity": "1/2 cup", "category": "Oil" },
+      { "name": "Daddawa & crayfish", "quantity": "2 tbsp", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil beef until tender; fry tatashe blend in palm oil with daddawa.",
+      "Add stock, beef, crayfish, and blended groundnuts; simmer until oil separates.",
+      "Fold in spinach for 3 minutes and serve."
+    ]
+  },
+  {
+    "id": "hausa-37",
+    "title": "Dan Wake with Boiled Egg & Veg Oil",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 410, "protein": "22g", "carbs": "55g", "fat": "12g" },
+    "allergens": ["Eggs"],
+    "pregnancySafetyNote": "Use hard-boiled eggs (firm yolk and white) for full pregnancy food safety.",
+    "ingredients": [
+      { "name": "Bean flour dumplings (Dan Wake)", "quantity": "12 pieces", "category": "Legume" },
+      { "name": "Hard-boiled eggs", "quantity": "2", "category": "Protein" },
+      { "name": "Groundnut oil", "quantity": "3 tbsp", "category": "Oil" },
+      { "name": "Yaji & sliced onions", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil and drain the dumplings until firm.",
+      "Drizzle with warm groundnut oil, top with yaji, onions, and halved hard-boiled eggs."
+    ]
+  },
+  {
+    "id": "hausa-38",
+    "title": "Zobo Drink (Hibiscus Ginger Cooler)",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "10 min",
+    "cookTime": "25 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 120, "protein": "1g", "carbs": "30g", "fat": "0g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Keep hibiscus intake moderate during pregnancy and consult a midwife/doctor regarding herbal infusions.",
+    "ingredients": [
+      { "name": "Dried hibiscus petals (Zobo leaves)", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Fresh ginger & cloves", "quantity": "3 tbsp", "category": "Spice" },
+      { "name": "Pineapple peel or chunks (optional)", "quantity": "1 cup", "category": "Produce" },
+      { "name": "Water", "quantity": "8 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Rinse hibiscus petals, combine with water, ginger, cloves, and pineapple, and boil for 20 minutes.",
+      "Strain, chill, and sweeten lightly if desired."
+    ]
+  },
+  {
+    "id": "hausa-39",
+    "title": "Shinkafa Jollof (Northern Spiced Rice)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 440, "protein": "14g", "carbs": "68g", "fat": "13g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Ensure any added meat/poultry is cooked thoroughly and rice is steamed until soft.",
+    "ingredients": [
+      { "name": "Long-grain rice", "quantity": "3 cups", "category": "Grain" },
+      { "name": "Tomato, Tatashe & Ata Rodo blend", "quantity": "2 cups", "category": "Pepper" },
+      { "name": "Groundnut oil", "quantity": "1/3 cup", "category": "Oil" },
+      { "name": "Curry, thyme, ginger & seasoning", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Fry the pepper-tomato base in oil with spices until reduced and rich.",
+      "Add stock, bring to a boil, stir in washed rice, cover on low heat, and steam until tender."
+    ]
+  },
+  {
+    "id": "hausa-40",
+    "title": "Miyan Taushe Vegetarian Lentil/Bean Twist",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "40 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 415, "protein": "21g", "carbs": "34g", "fat": "22g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Plant-forward iron and folate option; cook legumes and pumpkin completely soft.",
+    "ingredients": [
+      { "name": "Pumpkin (cubed)", "quantity": "350g", "category": "Produce" },
+      { "name": "Cooked brown lentils or beans", "quantity": "1 cup", "category": "Legume" },
+      { "name": "Groundnut paste", "quantity": "1/3 cup", "category": "Thickener" },
+      { "name": "Palm oil & Tatashe blend", "quantity": "1/2 cup", "category": "Oil" },
+      { "name": "Spinach", "quantity": "2 cups", "category": "Produce" }
+    ],
+    "instructions": [
+      "Mash boiled pumpkin; fry pepper base in palm oil with daddawa.",
+      "Add vegetable stock, lentils, pumpkin mash, and groundnut paste; simmer 12 minutes and fold in spinach."
+    ]
+  }
+    {
+    "id": "hausa-41",
+    "title": "Dambu Nama Pepper Soup Bowl",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 325, "protein": "33g", "carbs": "8g", "fat": "17g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Warming, high-protein broth. Keep chili heat moderate if experiencing heartburn.",
+    "ingredients": [
+      { "name": "Dambu Nama (shredded spiced beef)", "quantity": "250g", "category": "Protein" },
+      { "name": "Pepper soup spice blend", "quantity": "1.5 tbsp", "category": "Spice" },
+      { "name": "Scent leaf or uziza (chopped)", "quantity": "1/2 cup", "category": "Produce" },
+      { "name": "Water or meat stock", "quantity": "4 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Bring stock and pepper soup spice to a boil for 8 minutes.",
+      "Stir in Dambu Nama and simmer 10 minutes until tender and aromatic.",
+      "Finish with chopped scent leaf or uziza and serve hot."
+    ]
+  },
+  {
+    "id": "hausa-42",
+    "title": "Kunun Gyada with Boiled Yam",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 465, "protein": "14g", "carbs": "66g", "fat": "16g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Ensure yam is cooked soft and groundnut paste is simmered thoroughly.",
+    "ingredients": [
+      { "name": "Yam tubers (peeled & sliced)", "quantity": "500g", "category": "Produce" },
+      { "name": "Roasted groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Water", "quantity": "4 cups", "category": "Liquid" },
+      { "name": "Salt & seasoning cube", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil sliced yam in salted water until fork-tender.",
+      "Whisk groundnut paste into warm water, simmer 10 minutes with seasoning, and pour over or serve alongside the yam."
+    ]
+  },
+  {
+    "id": "hausa-43",
+    "title": "Tuwo Shinkafa with Miyan Kuka & Assorted Meat",
+    "tribe": "Hausa",
+    "category": "Swallow",
+    "prepTime": "20 min",
+    "cookTime": "45 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 540, "protein": "34g", "carbs": "68g", "fat": "14g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "Ensure all assorted cuts (tripe, beef, fish) are thoroughly cooked and steaming hot.",
+    "ingredients": [
+      { "name": "Tuwo Shinkafa (cooked)", "quantity": "2 balls", "category": "Grain" },
+      { "name": "Miyan Kuka soup (hot)", "quantity": "1.5 cups", "category": "Soup" },
+      { "name": "Cooked assorted beef & fish", "quantity": "200g", "category": "Protein" }
+    ],
+    "instructions": [
+      "Reheat the Tuwo Shinkafa briefly with a splash of water so it stays soft.",
+      "Ladle hot Miyan Kuka with assorted meat alongside and serve immediately."
+    ]
+  },
+  {
+    "id": "hausa-44",
+    "title": "Miyan Taushe with Smoked Fish & Spinach",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 420, "protein": "29g", "carbs": "19g", "fat": "25g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Debone smoked fish carefully and simmer thoroughly.",
+    "ingredients": [
+      { "name": "Pumpkin (cubed)", "quantity": "350g", "category": "Produce" },
+      { "name": "Smoked fish (deboned)", "quantity": "250g", "category": "Protein" },
+      { "name": "Groundnut paste", "quantity": "1/2 cup", "category": "Thickener" },
+      { "name": "Palm oil & Tatashe blend", "quantity": "1/2 cup", "category": "Oil" },
+      { "name": "Spinach", "quantity": "2 cups", "category": "Produce" }
+    ],
+    "instructions": [
+      "Boil and mash pumpkin; fry pepper blend in palm oil.",
+      "Add stock, groundnut paste, and smoked fish; simmer 10 minutes, then fold in spinach."
+    ]
+  },
+  {
+    "id": "hausa-45",
+    "title": "Suya Fried Rice (Northern Fusion)",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "20 min",
+    "cookTime": "25 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 495, "protein": "28g", "carbs": "58g", "fat": "16g" },
+    "allergens": ["Peanuts"],
+    "pregnancySafetyNote": "Ensure beef strips are fully cooked through and veggies are crisp-tender.",
+    "ingredients": [
+      { "name": "Cooked long-grain rice", "quantity": "3 cups", "category": "Grain" },
+      { "name": "Sliced Suya beef", "quantity": "200g", "category": "Protein" },
+      { "name": "Carrots, peas & spring onions", "quantity": "1.5 cups", "category": "Produce" },
+      { "name": "Groundnut oil & Yaji pinch", "quantity": "3 tbsp", "category": "Oil" }
+    ],
+    "instructions": [
+      "Stir-fry vegetables in groundnut oil, add Suya beef strips and a pinch of yaji.",
+      "Toss in cooked rice over medium-high heat until hot and evenly seasoned."
+    ]
+  },
+  {
+    "id": "hausa-46",
+    "title": "Kunun Aya Coconut-Date Boost",
+    "tribe": "Hausa",
+    "category": "Drink",
+    "prepTime": "20 min (+ soaking)",
+    "cookTime": "0 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 245, "protein": "4g", "carbs": "38g", "fat": "10g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Naturally sweetened with dates; wash tiger nuts and coconut well and store refrigerated.",
+    "ingredients": [
+      { "name": "Soaked tiger nuts", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Fresh coconut meat", "quantity": "1 cup", "category": "Produce" },
+      { "name": "Pitted dates", "quantity": "15 pieces", "category": "Sweetener" },
+      { "name": "Cold water", "quantity": "5 cups", "category": "Liquid" }
+    ],
+    "instructions": [
+      "Blend soaked tiger nuts, coconut, dates, and cold water until creamy.",
+      "Strain through a fine cloth, chill well, and shake before serving."
+    ]
+  },
+  {
+    "id": "hausa-47",
+    "title": "Miyan Geda with Dry Fish & Ugu",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 430, "protein": "30g", "carbs": "15g", "fat": "27g" },
+    "allergens": ["Peanuts", "Fish"],
+    "pregnancySafetyNote": "Cook dry fish thoroughly and remove bones. Rich in protein and micronutrients.",
+    "ingredients": [
+      { "name": "Blended groundnuts", "quantity": "1 cup", "category": "Thickener" },
+      { "name": "Dry fish (soaked & deboned)", "quantity": "250g", "category": "Protein" },
+      { "name": "Ugu (fluted pumpkin leaves)", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Palm oil, Daddawa & Ata Rodo", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Simmer palm oil, daddawa, blended ata rodo, and dry fish in stock.",
+      "Stir in blended groundnuts, simmer until oil rises, then add ugu for 3 minutes."
+    ]
+  },
+  {
+    "id": "hausa-48",
+    "title": "Masa with Honey & Cinnamon Drizzle",
+    "tribe": "Hausa",
+    "category": "Breakfast & Snack",
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "macros": { "calories": 320, "protein": "5g", "carbs": "60g", "fat": "7g" },
+    "allergens": [],
+    "pregnancySafetyNote": "Use pasteurized honey if desired, and enjoy in moderation as a sweet breakfast treat.",
+    "ingredients": [
+      { "name": "Cooked Masa (rice cakes)", "quantity": "4 pieces", "category": "Grain" },
+      { "name": "Honey", "quantity": "2 tbsp", "category": "Sweetener" },
+      { "name": "Ground cinnamon", "quantity": "1/2 tsp", "category": "Spice" }
+    ],
+    "instructions": [
+      "Warm the Masa cakes in a dry skillet or masa pan.",
+      "Drizzle with honey and dust lightly with cinnamon before serving."
+    ]
+  },
+  {
+    "id": "hausa-49",
+    "title": "Miyan Wake with Smoked Fish & Spinach",
+    "tribe": "Hausa",
+    "category": "Soup",
+    "prepTime": "15 min",
+    "cookTime": "45 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 405, "protein": "25g", "carbs": "36g", "fat": "17g" },
+    "allergens": ["Fish"],
+    "pregnancySafetyNote": "High-fiber, iron-friendly soup; ensure beans are soft and fish is fully heated.",
+    "ingredients": [
+      { "name": "Peeled beans (boiled & mashed)", "quantity": "1.5 cups", "category": "Legume" },
+      { "name": "Smoked fish (deboned)", "quantity": "200g", "category": "Protein" },
+      { "name": "Spinach (chopped)", "quantity": "2 cups", "category": "Produce" },
+      { "name": "Palm oil, Daddawa & Ata Rodo", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Simmer palm oil, daddawa, ata rodo, and smoked fish in stock.",
+      "Whisk in mashed beans, simmer 10 minutes, then fold in spinach for 3 minutes."
+    ]
+  },
+  {
+    "id": "hausa-50",
+    "title": "Alkubus & Mild Tomato Beef Stew",
+    "tribe": "Hausa",
+    "category": "Main Dish",
+    "prepTime": "25 min",
+    "cookTime": "40 min",
+    "difficulty": "Moderate",
+    "macros": { "calories": 470, "protein": "27g", "carbs": "58g", "fat": "14g" },
+    "allergens": ["Gluten"],
+    "pregnancySafetyNote": "Ensure beef is cooked through and steamed wheat cakes are firm inside.",
+    "ingredients": [
+      { "name": "Steamed Alkubus cakes", "quantity": "3 pieces", "category": "Grain" },
+      { "name": "Beef (cubed)", "quantity": "350g", "category": "Protein" },
+      { "name": "Tomato, Tatashe & Onion stew base", "quantity": "1.5 cups", "category": "Pepper" },
+      { "name": "Oil & seasoning cubes", "quantity": "To taste", "category": "Seasoning" }
+    ],
+    "instructions": [
+      "Boil and fry beef, then simmer in the tomato-tatashe stew until rich.",
+      "Serve hot alongside steamed Alkubus cakes."
+    ]
+  }
+]
