@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Efo Riro - Yoruba Spiced Leafy Vegetable Stew">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6efe2"/>
+      <stop offset="100%" stop-color="#e5d7c1"/>
+    </linearGradient>
+    <radialGradient id="pepper" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#cb3a1d"/>
+      <stop offset="100%" stop-color="#8b2010"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="316" rx="224" ry="214" fill="#d0c0a8" opacity="0.7"/>
+  <circle cx="400" cy="300" r="204" fill="#2c3531"/>
+  <circle cx="400" cy="300" r="180" fill="url(#pepper)"/>
+  <!-- Abundant dark leafy spinach / efo shoko -->
+  <g fill="#1c5c39">
+    <path d="M292,290 Q340,220 402,260 Q368,318 292,290Z"/>
+    <path d="M398,258 Q465,222 508,286 Q456,318 398,258Z"/>
+    <path d="M312,334 Q368,286 424,344 Q370,398 312,334Z"/>
+    <path d="M412,332 Q462,292 500,342 Q458,390 412,332Z"/>
+  </g>
+  <g fill="#2d7a4b" opacity="0.85">
+    <ellipse cx="352" cy="264" rx="34" ry="18" transform="rotate(-24 352 264)"/>
+    <ellipse cx="446" cy="276" rx="32" ry="16" transform="rotate(32 446 276)"/>
+    <ellipse cx="390" cy="356" rx="38" ry="18" transform="rotate(-12 390 356)"/>
+    <ellipse cx="322" cy="316" rx="26" ry="14" transform="rotate(38 322 316)"/>
+  </g>
+  <!-- Locust beans (Iru) speckles -->
+  <g fill="#2a1d15">
+    <circle cx="338" cy="296" r="5"/><circle cx="388" cy="288" r="6"/><circle cx="428" cy="314" r="5"/>
+    <circle cx="468" cy="252" r="5"/><circle cx="362" cy="346" r="6"/><circle cx="454" cy="348" r="5"/>
+    <circle cx="316" cy="256" r="4"/><circle cx="412" cy="238" r="5"/>
+  </g>
+  <!-- Tender beef chunks -->
+  <g fill="#6f331e">
+    <rect x="366" y="232" width="40" height="24" rx="10" transform="rotate(-10 386 244)"/>
+    <rect x="440" y="314" width="38" height="24" rx="10" transform="rotate(18 459 326)"/>
+    <rect x="330" y="352" width="34" height="22" rx="9" transform="rotate(-20 347 363)"/>
+  </g>
+</svg>

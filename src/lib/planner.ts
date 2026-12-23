@@ -163,12 +163,24 @@ export interface PantryMatchResult {
   missing: string[];
 }
 
+function expandIngredientTokens(raw: string): string[] {
+  return raw
+    .toLowerCase()
+    .split(/[/()]+/)
+    .map((t) => t.trim())
+    .filter((t) => t.length >= 2);
+}
+
 export function matchRecipesToPantry(
   recipes: Recipe[],
   ownedKeys: string[]
 ): PantryMatchResult[] {
-  const normalizedOwned = new Set(ownedKeys.map((k) => k.trim().toLowerCase()).filter(Boolean));
-  if (normalizedOwned.size === 0) return [];
+  const normalizedOwned = Array.from(
+    new Set(ownedKeys.map((k) => k.trim().toLowerCase()).filter(Boolean))
+  );
+  if (normalizedOwned.length === 0) return [];
+
+  const ownedTokens = normalizedOwned.flatMap((o) => expandIngredientTokens(o));
 
   return recipes
     .map((recipe) => {
@@ -176,14 +188,12 @@ export function matchRecipesToPantry(
       const missing: string[] = [];
 
       recipe.ingredients.forEach((ing) => {
-        const keyLower = ing.key.toLowerCase();
+        const keyTokens = expandIngredientTokens(ing.key);
         const nameLower = ing.name.toLowerCase();
-        const isHit = Array.from(normalizedOwned).some(
-          (owned) =>
-            keyLower === owned ||
-            keyLower.includes(owned) ||
-            owned.includes(keyLower) ||
-            nameLower.includes(owned)
+        const isHit = ownedTokens.some(
+          (token) =>
+            keyTokens.some((kt) => kt === token || kt.includes(token) || token.includes(kt)) ||
+            nameLower.includes(token)
         );
         if (isHit) {
           matched.push(ing.name);

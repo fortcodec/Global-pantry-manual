@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Nigerian Fried Rice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6efe3"/>
+      <stop offset="100%" stop-color="#e5dcc8"/>
+    </linearGradient>
+    <radialGradient id="rice" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#d8be59"/>
+      <stop offset="100%" stop-color="#a89432"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="316" rx="224" ry="214" fill="#d1c4ad" opacity="0.65"/>
+  <circle cx="400" cy="300" r="204" fill="#faf6ee"/>
+  <circle cx="400" cy="300" r="180" fill="url(#rice)"/>
+  <!-- Fluffy rice grains -->
+  <g fill="#ebd77c" opacity="0.9">
+    <ellipse cx="320" cy="240" rx="10" ry="4" transform="rotate(24 320 240)"/>
+    <ellipse cx="368" cy="222" rx="10" ry="4" transform="rotate(-18 368 222)"/>
+    <ellipse cx="430" cy="230" rx="10" ry="4" transform="rotate(42 430 230)"/>
+    <ellipse cx="485" cy="264" rx="10" ry="4" transform="rotate(-32 485 264)"/>
+    <ellipse cx="496" cy="322" rx="10" ry="4" transform="rotate(14 496 322)"/>
+    <ellipse cx="456" cy="378" rx="10" ry="4" transform="rotate(-48 456 378)"/>
+    <ellipse cx="390" cy="390" rx="10" ry="4" transform="rotate(8 390 390)"/>
+    <ellipse cx="322" cy="356" rx="10" ry="4" transform="rotate(35 322 356)"/>
+    <ellipse cx="292" cy="296" rx="10" ry="4" transform="rotate(-22 292 296)"/>
+    <ellipse cx="392" cy="294" rx="10" ry="4" transform="rotate(28 392 294)"/>
+    <ellipse cx="438" cy="316" rx="10" ry="4" transform="rotate(-12 438 316)"/>
+  </g>
+  <!-- Green peas -->
+  <g fill="#3a8a49">
+    <circle cx="348" cy="266" r="10"/><circle cx="426" cy="262" r="9"/><circle cx="468" cy="312" r="10"/>
+    <circle cx="388" cy="336" r="10"/><circle cx="326" cy="324" r="9"/><circle cx="418" cy="364" r="9"/>
+    <circle cx="458" cy="248" r="8"/><circle cx="364" cy="368" r="8"/><circle cx="308" cy="276" r="8"/>
+  </g>
+  <!-- Diced carrots -->
+  <g fill="#e86f24">
+    <rect x="372" y="252" width="16" height="16" rx="3" transform="rotate(18 380 260)"/>
+    <rect x="444" y="284" width="16" height="16" rx="3" transform="rotate(-22 452 292)"/>
+    <rect x="336" y="294" width="15" height="15" rx="3" transform="rotate(34 343 301)"/>
+    <rect x="404" y="316" width="16" height="16" rx="3" transform="rotate(-10 412 324)"/>
+    <rect x="358" y="338" width="15" height="15" rx="3" transform="rotate(24 365 345)"/>
+    <rect x="468" y="344" width="14" height="14" rx="3" transform="rotate(-16 475 351)"/>
+  </g>
+  <!-- Sweet corn & liver/chicken cubes -->
+  <g fill="#6d4329">
+    <rect x="328" y="232" width="22" height="16" rx="5" transform="rotate(-14 339 240)"/>
+    <rect x="432" y="338" width="24" height="16" rx="5" transform="rotate(16 444 346)"/>
+    <rect x="378" y="284" width="20" height="16" rx="5" transform="rotate(8 388 292)"/>
+  </g>
+  <!-- Red bell pepper flecks -->
+  <g fill="#cf372e">
+    <rect x="408" y="234" width="12" height="10" rx="2" transform="rotate(28 414 239)"/>
+    <rect x="312" y="346" width="12" height="10" rx="2" transform="rotate(-24 318 351)"/>
+    <rect x="482" y="286" width="11" height="9" rx="2" transform="rotate(12 487 290)"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "updatedAt": "2026-12-23T12:00:00Z",
-  "releaseNotes": "Initial V1 launch edition with 10 global recipes across 5 regions, role mappings, and pregnancy-safe food cues.",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-23T21:45:00Z",
+  "releaseNotes": "v1.1.0 adds 6 classic Nigerian dishes: Egusi Soup, Nigerian Fried Rice, Stir-Fry Pasta, Okra Soup, Efo Riro, and Moi Moi with Nigerian Pantry Match staples.",
   "recipes": [
     {
       "id": "smoky-jollof-chicken",
@@ -15,8 +15,18 @@
       "difficulty": "Moderate",
       "budgetTier": "balanced",
       "mealType": "dinner",
-      "roles": ["Footballer", "Manual Labor", "Student"],
-      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "roles": [
+        "Footballer",
+        "Manual Labor",
+        "Student"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
       "allergens": [],
       "macros": {
         "calories": 640,
@@ -31,24 +41,101 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Long-Grain Parboiled Rice", "key": "rice", "quantity": "2 cups", "category": "grain" },
-        { "name": "Chicken Thighs", "key": "chicken", "quantity": "500 g", "category": "protein" },
-        { "name": "Plum Tomatoes", "key": "tomato", "quantity": "4 medium", "category": "produce" },
-        { "name": "Red Bell Peppers", "key": "bell pepper", "quantity": "2 large", "category": "produce" },
-        { "name": "Red Onion", "key": "onion", "quantity": "1 large", "category": "produce" },
-        { "name": "Tomato Paste", "key": "tomato paste", "quantity": "3 tbsp", "category": "pantry" },
-        { "name": "Fresh Thyme", "key": "thyme", "quantity": "4 sprigs", "category": "spice" },
-        { "name": "Ripe Plantain", "key": "plantain", "quantity": "1 large", "category": "produce" },
-        { "name": "Vegetable Oil", "key": "oil", "quantity": "3 tbsp", "category": "pantry" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" }
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "key": "rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Thighs",
+          "key": "chicken",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Plum Tomatoes",
+          "key": "tomato",
+          "quantity": "4 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Red Bell Peppers",
+          "key": "bell pepper",
+          "quantity": "2 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste",
+          "key": "tomato paste",
+          "quantity": "3 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Thyme",
+          "key": "thyme",
+          "quantity": "4 sprigs",
+          "category": "spice"
+        },
+        {
+          "name": "Ripe Plantain",
+          "key": "plantain",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil",
+          "key": "oil",
+          "quantity": "3 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "3 cloves",
+          "category": "produce"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Season & sear the chicken", "instruction": "Pat chicken thighs dry, rub with half the thyme, minced garlic, a pinch of salt, and 1 tbsp oil. Roast at 200°C (400°F) or grill until golden and 74°C internally.", "timerMinutes": 25 },
-        { "step": 2, "title": "Blend the pepper base", "instruction": "Blend plum tomatoes, red bell peppers, and half the onion until smooth. Simmer in a wide pan for 10 minutes to cook off excess water." },
-        { "step": 3, "title": "Caramelize tomato paste", "instruction": "Heat 2 tbsp oil in a heavy pot. Sauté the remaining sliced onion for 3 minutes, then stir in tomato paste and cook until deep brick-red and glossy.", "timerMinutes": 6 },
-        { "step": 4, "title": "Toast rice in the stew", "instruction": "Pour in the reduced pepper base and remaining thyme. Stir in rinsed parboiled rice and 1.5 cups chicken stock or water until just submerged." },
-        { "step": 5, "title": "Steam for smoky finish", "instruction": "Cover tightly with foil and a lid. Cook on low heat for 25 minutes until tender; finish briefly on medium-low for 2 minutes for subtle smoky bottom aroma.", "timerMinutes": 25 },
-        { "step": 6, "title": "Pan-sear plantain & serve", "instruction": "Slice ripe plantain diagonally and pan-fry in a light film of oil until caramelized on both sides. Plate alongside fluffy Jollof and sliced chicken." }
+        {
+          "step": 1,
+          "title": "Season & sear the chicken",
+          "instruction": "Pat chicken thighs dry, rub with half the thyme, minced garlic, a pinch of salt, and 1 tbsp oil. Roast at 200°C (400°F) or grill until golden and 74°C internally.",
+          "timerMinutes": 25
+        },
+        {
+          "step": 2,
+          "title": "Blend the pepper base",
+          "instruction": "Blend plum tomatoes, red bell peppers, and half the onion until smooth. Simmer in a wide pan for 10 minutes to cook off excess water."
+        },
+        {
+          "step": 3,
+          "title": "Caramelize tomato paste",
+          "instruction": "Heat 2 tbsp oil in a heavy pot. Sauté the remaining sliced onion for 3 minutes, then stir in tomato paste and cook until deep brick-red and glossy.",
+          "timerMinutes": 6
+        },
+        {
+          "step": 4,
+          "title": "Toast rice in the stew",
+          "instruction": "Pour in the reduced pepper base and remaining thyme. Stir in rinsed parboiled rice and 1.5 cups chicken stock or water until just submerged."
+        },
+        {
+          "step": 5,
+          "title": "Steam for smoky finish",
+          "instruction": "Cover tightly with foil and a lid. Cook on low heat for 25 minutes until tender; finish briefly on medium-low for 2 minutes for subtle smoky bottom aroma.",
+          "timerMinutes": 25
+        },
+        {
+          "step": 6,
+          "title": "Pan-sear plantain & serve",
+          "instruction": "Slice ripe plantain diagonally and pan-fry in a light film of oil until caramelized on both sides. Plate alongside fluffy Jollof and sliced chicken."
+        }
       ]
     },
     {
@@ -63,9 +150,22 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "breakfast",
-      "roles": ["Pregnant", "Desk Worker", "Student"],
-      "dietaryTags": ["Vegetarian", "Gluten-Free", "Dairy-Free", "Nut-Free", "Iron-Rich", "High-Protein"],
-      "allergens": ["Eggs"],
+      "roles": [
+        "Pregnant",
+        "Desk Worker",
+        "Student"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "Iron-Rich",
+        "High-Protein"
+      ],
+      "allergens": [
+        "Eggs"
+      ],
       "macros": {
         "calories": 470,
         "protein": 22,
@@ -79,21 +179,84 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "White Yam", "key": "yam", "quantity": "400 g", "category": "grain" },
-        { "name": "Large Eggs", "key": "egg", "quantity": "4 whole", "category": "protein" },
-        { "name": "Fresh Spinach", "key": "spinach", "quantity": "2 cups", "category": "produce" },
-        { "name": "Plum Tomatoes", "key": "tomato", "quantity": "3 medium", "category": "produce" },
-        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 small", "category": "produce" },
-        { "name": "Red Onion", "key": "onion", "quantity": "1 small", "category": "produce" },
-        { "name": "Vegetable Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Fresh Thyme", "key": "thyme", "quantity": "1 tsp", "category": "spice" }
+        {
+          "name": "White Yam",
+          "key": "yam",
+          "quantity": "400 g",
+          "category": "grain"
+        },
+        {
+          "name": "Large Eggs",
+          "key": "egg",
+          "quantity": "4 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Fresh Spinach",
+          "key": "spinach",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Plum Tomatoes",
+          "key": "tomato",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Red Bell Pepper",
+          "key": "bell pepper",
+          "quantity": "1 small",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 small",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Thyme",
+          "key": "thyme",
+          "quantity": "1 tsp",
+          "category": "spice"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Peel & boil the yam", "instruction": "Peel yam carefully, slice into 2 cm rounds, and rinse well. Boil in lightly salted water until fork-tender, then drain cleanly.", "timerMinutes": 15 },
-        { "step": 2, "title": "Sauté aromatics", "instruction": "Warm oil in a skillet over medium heat. Sauté diced onion, sliced red bell pepper, and thyme for 3 minutes until fragrant." },
-        { "step": 3, "title": "Reduce the tomato base", "instruction": "Add diced plum tomatoes and simmer uncovered for 6 minutes until thickened and glistening with light oil.", "timerMinutes": 6 },
-        { "step": 4, "title": "Wilt spinach & fold eggs", "instruction": "Stir in washed spinach until wilted. Whisk eggs with a pinch of salt, pour evenly over the pan, and cook over gentle heat stirring occasionally until completely firm throughout.", "timerMinutes": 4 },
-        { "step": 5, "title": "Plate warm", "instruction": "Serve the steaming egg sauce alongside tender slices of boiled yam. Season with cracked black pepper to taste." }
+        {
+          "step": 1,
+          "title": "Peel & boil the yam",
+          "instruction": "Peel yam carefully, slice into 2 cm rounds, and rinse well. Boil in lightly salted water until fork-tender, then drain cleanly.",
+          "timerMinutes": 15
+        },
+        {
+          "step": 2,
+          "title": "Sauté aromatics",
+          "instruction": "Warm oil in a skillet over medium heat. Sauté diced onion, sliced red bell pepper, and thyme for 3 minutes until fragrant."
+        },
+        {
+          "step": 3,
+          "title": "Reduce the tomato base",
+          "instruction": "Add diced plum tomatoes and simmer uncovered for 6 minutes until thickened and glistening with light oil.",
+          "timerMinutes": 6
+        },
+        {
+          "step": 4,
+          "title": "Wilt spinach & fold eggs",
+          "instruction": "Stir in washed spinach until wilted. Whisk eggs with a pinch of salt, pour evenly over the pan, and cook over gentle heat stirring occasionally until completely firm throughout.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 5,
+          "title": "Plate warm",
+          "instruction": "Serve the steaming egg sauce alongside tender slices of boiled yam. Season with cracked black pepper to taste."
+        }
       ]
     },
     {
@@ -108,9 +271,24 @@
       "difficulty": "Easy",
       "budgetTier": "flexible",
       "mealType": "lunch",
-      "roles": ["Gymnast", "Pregnant", "Desk Worker"],
-      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Omega-3", "Halal-Friendly"],
-      "allergens": ["Fish", "Soy", "Sesame"],
+      "roles": [
+        "Gymnast",
+        "Pregnant",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Omega-3",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Fish",
+        "Soy",
+        "Sesame"
+      ],
       "macros": {
         "calories": 530,
         "protein": 35,
@@ -124,22 +302,89 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Salmon Fillets", "key": "salmon", "quantity": "2 fillets (300 g)", "category": "protein" },
-        { "name": "Brown Rice", "key": "rice", "quantity": "1 cup dry", "category": "grain" },
-        { "name": "Baby Bok Choy", "key": "bok choy", "quantity": "2 heads", "category": "produce" },
-        { "name": "Cucumber", "key": "cucumber", "quantity": "1/2 medium", "category": "produce" },
-        { "name": "Fresh Ginger", "key": "ginger", "quantity": "2 tbsp grated", "category": "produce" },
-        { "name": "Scallions", "key": "scallion", "quantity": "3 stalks", "category": "produce" },
-        { "name": "Soy Sauce (or Tamari)", "key": "soy sauce", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Sesame Oil", "key": "oil", "quantity": "1 tbsp", "category": "pantry" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "2 cloves", "category": "produce" }
+        {
+          "name": "Salmon Fillets",
+          "key": "salmon",
+          "quantity": "2 fillets (300 g)",
+          "category": "protein"
+        },
+        {
+          "name": "Brown Rice",
+          "key": "rice",
+          "quantity": "1 cup dry",
+          "category": "grain"
+        },
+        {
+          "name": "Baby Bok Choy",
+          "key": "bok choy",
+          "quantity": "2 heads",
+          "category": "produce"
+        },
+        {
+          "name": "Cucumber",
+          "key": "cucumber",
+          "quantity": "1/2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger",
+          "key": "ginger",
+          "quantity": "2 tbsp grated",
+          "category": "produce"
+        },
+        {
+          "name": "Scallions",
+          "key": "scallion",
+          "quantity": "3 stalks",
+          "category": "produce"
+        },
+        {
+          "name": "Soy Sauce (or Tamari)",
+          "key": "soy sauce",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Sesame Oil",
+          "key": "oil",
+          "quantity": "1 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "2 cloves",
+          "category": "produce"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Cook brown rice", "instruction": "Rinse brown rice and simmer with 2 cups water, covered, until tender and fluffy. Keep warm with the lid on.", "timerMinutes": 20 },
-        { "step": 2, "title": "Whisk ginger glaze", "instruction": "Combine soy sauce (or tamari for gluten-free), sesame oil, grated ginger, minced garlic, and finely sliced scallion whites." },
-        { "step": 3, "title": "Bake salmon until flaky", "instruction": "Brush salmon fillets with half the glaze and roast at 200°C (400°F) for 12–14 minutes until completely opaque and flaking easily.", "timerMinutes": 13 },
-        { "step": 4, "title": "Steam bok choy", "instruction": "Steam halved bok choy for 3–4 minutes until stems are crisp-tender and leaves turn vivid emerald." },
-        { "step": 5, "title": "Assemble bowls", "instruction": "Layer warm brown rice, steamed bok choy, and sliced cucumber in bowls. Top with glazed salmon and scallion greens." }
+        {
+          "step": 1,
+          "title": "Cook brown rice",
+          "instruction": "Rinse brown rice and simmer with 2 cups water, covered, until tender and fluffy. Keep warm with the lid on.",
+          "timerMinutes": 20
+        },
+        {
+          "step": 2,
+          "title": "Whisk ginger glaze",
+          "instruction": "Combine soy sauce (or tamari for gluten-free), sesame oil, grated ginger, minced garlic, and finely sliced scallion whites."
+        },
+        {
+          "step": 3,
+          "title": "Bake salmon until flaky",
+          "instruction": "Brush salmon fillets with half the glaze and roast at 200°C (400°F) for 12–14 minutes until completely opaque and flaking easily.",
+          "timerMinutes": 13
+        },
+        {
+          "step": 4,
+          "title": "Steam bok choy",
+          "instruction": "Steam halved bok choy for 3–4 minutes until stems are crisp-tender and leaves turn vivid emerald."
+        },
+        {
+          "step": 5,
+          "title": "Assemble bowls",
+          "instruction": "Layer warm brown rice, steamed bok choy, and sliced cucumber in bowls. Top with glazed salmon and scallion greens."
+        }
       ]
     },
     {
@@ -154,9 +399,23 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "dinner",
-      "roles": ["Student", "Desk Worker", "Gymnast"],
-      "dietaryTags": ["Vegetarian", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
-      "allergens": ["Soy", "Sesame", "Gluten"],
+      "roles": [
+        "Student",
+        "Desk Worker",
+        "Gymnast"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Soy",
+        "Sesame",
+        "Gluten"
+      ],
       "macros": {
         "calories": 495,
         "protein": 26,
@@ -170,21 +429,83 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Firm Tofu", "key": "tofu", "quantity": "250 g", "category": "protein" },
-        { "name": "Soba Noodles", "key": "soba noodles", "quantity": "180 g", "category": "grain" },
-        { "name": "Shelled Edamame", "key": "edamame", "quantity": "1 cup", "category": "legume" },
-        { "name": "Carrots", "key": "carrot", "quantity": "2 medium", "category": "produce" },
-        { "name": "Scallions", "key": "scallion", "quantity": "2 stalks", "category": "produce" },
-        { "name": "Soy Sauce", "key": "soy sauce", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Sesame Oil", "key": "oil", "quantity": "1.5 tbsp", "category": "pantry" },
-        { "name": "Fresh Ginger", "key": "ginger", "quantity": "1 tbsp grated", "category": "produce" }
+        {
+          "name": "Firm Tofu",
+          "key": "tofu",
+          "quantity": "250 g",
+          "category": "protein"
+        },
+        {
+          "name": "Soba Noodles",
+          "key": "soba noodles",
+          "quantity": "180 g",
+          "category": "grain"
+        },
+        {
+          "name": "Shelled Edamame",
+          "key": "edamame",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Carrots",
+          "key": "carrot",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Scallions",
+          "key": "scallion",
+          "quantity": "2 stalks",
+          "category": "produce"
+        },
+        {
+          "name": "Soy Sauce",
+          "key": "soy sauce",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Sesame Oil",
+          "key": "oil",
+          "quantity": "1.5 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Ginger",
+          "key": "ginger",
+          "quantity": "1 tbsp grated",
+          "category": "produce"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Press & cube tofu", "instruction": "Press firm tofu between clean towels for 5 minutes to expel excess moisture, then cut into neat 2 cm cubes." },
-        { "step": 2, "title": "Crisp tofu in skillet", "instruction": "Heat 1 tbsp oil over medium-high heat. Sear tofu undisturbed on each side until deeply golden and crisp.", "timerMinutes": 8 },
-        { "step": 3, "title": "Boil soba & edamame", "instruction": "Cook soba noodles in boiling water for 4 minutes, adding edamame for the final 2 minutes. Drain and rinse briefly in warm water.", "timerMinutes": 4 },
-        { "step": 4, "title": "Toss in sesame ginger dressing", "instruction": "Whisk soy sauce, remaining oil, grated ginger, and 1 tbsp warm water. Toss noodles, edamame, and matchstick carrots until evenly coated." },
-        { "step": 5, "title": "Top & garnish", "instruction": "Divide into bowls, crown with crispy tofu cubes, and finish with sliced scallions and a pinch of sesame seeds." }
+        {
+          "step": 1,
+          "title": "Press & cube tofu",
+          "instruction": "Press firm tofu between clean towels for 5 minutes to expel excess moisture, then cut into neat 2 cm cubes."
+        },
+        {
+          "step": 2,
+          "title": "Crisp tofu in skillet",
+          "instruction": "Heat 1 tbsp oil over medium-high heat. Sear tofu undisturbed on each side until deeply golden and crisp.",
+          "timerMinutes": 8
+        },
+        {
+          "step": 3,
+          "title": "Boil soba & edamame",
+          "instruction": "Cook soba noodles in boiling water for 4 minutes, adding edamame for the final 2 minutes. Drain and rinse briefly in warm water.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 4,
+          "title": "Toss in sesame ginger dressing",
+          "instruction": "Whisk soy sauce, remaining oil, grated ginger, and 1 tbsp warm water. Toss noodles, edamame, and matchstick carrots until evenly coated."
+        },
+        {
+          "step": 5,
+          "title": "Top & garnish",
+          "instruction": "Divide into bowls, crown with crispy tofu cubes, and finish with sliced scallions and a pinch of sesame seeds."
+        }
       ]
     },
     {
@@ -199,9 +520,21 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "lunch",
-      "roles": ["Desk Worker", "Student", "Pregnant"],
-      "dietaryTags": ["Vegetarian", "Gluten-Free", "Nut-Free", "Iron-Rich", "Halal-Friendly"],
-      "allergens": ["Dairy"],
+      "roles": [
+        "Desk Worker",
+        "Student",
+        "Pregnant"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Nut-Free",
+        "Iron-Rich",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Dairy"
+      ],
       "macros": {
         "calories": 410,
         "protein": 21,
@@ -215,20 +548,78 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Green Lentils", "key": "lentils", "quantity": "1 cup dry", "category": "legume" },
-        { "name": "Fresh Spinach", "key": "spinach", "quantity": "3 cups", "category": "produce" },
-        { "name": "Cherry Tomatoes", "key": "tomato", "quantity": "1 cup halved", "category": "produce" },
-        { "name": "Pasteurized Feta Cheese", "key": "feta", "quantity": "60 g", "category": "dairy" },
-        { "name": "Lemon", "key": "lemon", "quantity": "1 whole", "category": "produce" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Fresh Thyme", "key": "thyme", "quantity": "2 sprigs", "category": "spice" }
+        {
+          "name": "Green Lentils",
+          "key": "lentils",
+          "quantity": "1 cup dry",
+          "category": "legume"
+        },
+        {
+          "name": "Fresh Spinach",
+          "key": "spinach",
+          "quantity": "3 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Cherry Tomatoes",
+          "key": "tomato",
+          "quantity": "1 cup halved",
+          "category": "produce"
+        },
+        {
+          "name": "Pasteurized Feta Cheese",
+          "key": "feta",
+          "quantity": "60 g",
+          "category": "dairy"
+        },
+        {
+          "name": "Lemon",
+          "key": "lemon",
+          "quantity": "1 whole",
+          "category": "produce"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "3 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Thyme",
+          "key": "thyme",
+          "quantity": "2 sprigs",
+          "category": "spice"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Simmer the lentils", "instruction": "Combine rinsed green lentils with 2.5 cups water and thyme in a saucepan. Simmer gently until tender but still holding shape, then drain excess water.", "timerMinutes": 20 },
-        { "step": 2, "title": "Bloom garlic & tomatoes", "instruction": "Warm olive oil in a wide skillet. Add sliced garlic for 30 seconds, then toss in halved cherry tomatoes until blistered and juicy.", "timerMinutes": 4 },
-        { "step": 3, "title": "Wilt spinach & combine", "instruction": "Fold in cooked lentils and spinach, stirring until bright green and wilted throughout." },
-        { "step": 4, "title": "Brighten with lemon & feta", "instruction": "Remove from heat, squeeze fresh lemon juice with zest over the skillet, and scatter crumbled pasteurized feta on top before serving." }
+        {
+          "step": 1,
+          "title": "Simmer the lentils",
+          "instruction": "Combine rinsed green lentils with 2.5 cups water and thyme in a saucepan. Simmer gently until tender but still holding shape, then drain excess water.",
+          "timerMinutes": 20
+        },
+        {
+          "step": 2,
+          "title": "Bloom garlic & tomatoes",
+          "instruction": "Warm olive oil in a wide skillet. Add sliced garlic for 30 seconds, then toss in halved cherry tomatoes until blistered and juicy.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 3,
+          "title": "Wilt spinach & combine",
+          "instruction": "Fold in cooked lentils and spinach, stirring until bright green and wilted throughout."
+        },
+        {
+          "step": 4,
+          "title": "Brighten with lemon & feta",
+          "instruction": "Remove from heat, squeeze fresh lemon juice with zest over the skillet, and scatter crumbled pasteurized feta on top before serving."
+        }
       ]
     },
     {
@@ -243,9 +634,21 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "dinner",
-      "roles": ["Manual Labor", "Student", "Desk Worker"],
-      "dietaryTags": ["Vegetarian", "Dairy-Free", "Nut-Free", "Iron-Rich", "Halal-Friendly"],
-      "allergens": ["Gluten"],
+      "roles": [
+        "Manual Labor",
+        "Student",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Dairy-Free",
+        "Nut-Free",
+        "Iron-Rich",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Gluten"
+      ],
       "macros": {
         "calories": 385,
         "protein": 16,
@@ -259,20 +662,79 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Cannellini White Beans", "key": "white beans", "quantity": "2 cans (800 g)", "category": "legume" },
-        { "name": "Lacinato Kale", "key": "kale", "quantity": "3 cups chopped", "category": "produce" },
-        { "name": "Carrots", "key": "carrot", "quantity": "2 medium", "category": "produce" },
-        { "name": "Yellow Onion", "key": "onion", "quantity": "1 medium", "category": "produce" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "4 cloves", "category": "produce" },
-        { "name": "Diced Tomatoes", "key": "tomato", "quantity": "1 can (400 g)", "category": "pantry" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Sourdough Bread", "key": "bread", "quantity": "4 slices", "category": "grain" }
+        {
+          "name": "Cannellini White Beans",
+          "key": "white beans",
+          "quantity": "2 cans (800 g)",
+          "category": "legume"
+        },
+        {
+          "name": "Lacinato Kale",
+          "key": "kale",
+          "quantity": "3 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Carrots",
+          "key": "carrot",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Yellow Onion",
+          "key": "onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "4 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Diced Tomatoes",
+          "key": "tomato",
+          "quantity": "1 can (400 g)",
+          "category": "pantry"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Sourdough Bread",
+          "key": "bread",
+          "quantity": "4 slices",
+          "category": "grain"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Soften soup base", "instruction": "Heat olive oil in a Dutch oven. Cook diced onion and carrots with a pinch of salt for 6 minutes until glossy and slightly softened.", "timerMinutes": 6 },
-        { "step": 2, "title": "Add garlic & tomatoes", "instruction": "Stir in minced garlic for 1 minute, then pour in diced tomatoes, rinsed beans, and 3 cups vegetable stock or water." },
-        { "step": 3, "title": "Mash lightly for body", "instruction": "Simmer 15 minutes. Use the back of a wooden spoon to lightly mash about a quarter of the beans against the pot side to create a velvety broth.", "timerMinutes": 15 },
-        { "step": 4, "title": "Fold in kale", "instruction": "Add chopped kale and simmer 5 more minutes until deeply green and tender. Serve steaming hot with toasted sourdough slices.", "timerMinutes": 5 }
+        {
+          "step": 1,
+          "title": "Soften soup base",
+          "instruction": "Heat olive oil in a Dutch oven. Cook diced onion and carrots with a pinch of salt for 6 minutes until glossy and slightly softened.",
+          "timerMinutes": 6
+        },
+        {
+          "step": 2,
+          "title": "Add garlic & tomatoes",
+          "instruction": "Stir in minced garlic for 1 minute, then pour in diced tomatoes, rinsed beans, and 3 cups vegetable stock or water."
+        },
+        {
+          "step": 3,
+          "title": "Mash lightly for body",
+          "instruction": "Simmer 15 minutes. Use the back of a wooden spoon to lightly mash about a quarter of the beans against the pot side to create a velvety broth.",
+          "timerMinutes": 15
+        },
+        {
+          "step": 4,
+          "title": "Fold in kale",
+          "instruction": "Add chopped kale and simmer 5 more minutes until deeply green and tender. Serve steaming hot with toasted sourdough slices.",
+          "timerMinutes": 5
+        }
       ]
     },
     {
@@ -287,8 +749,18 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "lunch",
-      "roles": ["Footballer", "Gymnast", "Student"],
-      "dietaryTags": ["Vegetarian", "Gluten-Free", "Dairy-Free", "Nut-Free", "Halal-Friendly"],
+      "roles": [
+        "Footballer",
+        "Gymnast",
+        "Student"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "Halal-Friendly"
+      ],
       "allergens": [],
       "macros": {
         "calories": 480,
@@ -303,20 +775,77 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Sweet Potatoes", "key": "sweet potato", "quantity": "2 medium", "category": "produce" },
-        { "name": "Black Beans", "key": "black beans", "quantity": "1 can (400 g)", "category": "legume" },
-        { "name": "Corn Tortillas", "key": "corn tortilla", "quantity": "6 small", "category": "grain" },
-        { "name": "Ripe Avocado", "key": "avocado", "quantity": "1 large", "category": "produce" },
-        { "name": "Lime", "key": "lime", "quantity": "1 whole", "category": "produce" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" },
-        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
-        { "name": "Garlic Powder", "key": "garlic", "quantity": "1/2 tsp", "category": "spice" }
+        {
+          "name": "Sweet Potatoes",
+          "key": "sweet potato",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Black Beans",
+          "key": "black beans",
+          "quantity": "1 can (400 g)",
+          "category": "legume"
+        },
+        {
+          "name": "Corn Tortillas",
+          "key": "corn tortilla",
+          "quantity": "6 small",
+          "category": "grain"
+        },
+        {
+          "name": "Ripe Avocado",
+          "key": "avocado",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Lime",
+          "key": "lime",
+          "quantity": "1 whole",
+          "category": "produce"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Cumin",
+          "key": "cumin",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Garlic Powder",
+          "key": "garlic",
+          "quantity": "1/2 tsp",
+          "category": "spice"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Roast sweet potatoes", "instruction": "Cube sweet potatoes into 1.5 cm pieces. Toss with oil, cumin, garlic, and salt. Roast at 210°C (410°F) until charred on the edges.", "timerMinutes": 22 },
-        { "step": 2, "title": "Warm smoky black beans", "instruction": "Rinse black beans and warm in a small skillet with a splash of water and a pinch of cumin for 4 minutes until coated and glossy." },
-        { "step": 3, "title": "Toast corn tortillas", "instruction": "Warm corn tortillas in a dry skillet for 30 seconds per side until supple and lightly blistered." },
-        { "step": 4, "title": "Build the tacos", "instruction": "Fill each tortilla with black beans, roasted sweet potato cubes, sliced avocado, and a bright squeeze of fresh lime." }
+        {
+          "step": 1,
+          "title": "Roast sweet potatoes",
+          "instruction": "Cube sweet potatoes into 1.5 cm pieces. Toss with oil, cumin, garlic, and salt. Roast at 210°C (410°F) until charred on the edges.",
+          "timerMinutes": 22
+        },
+        {
+          "step": 2,
+          "title": "Warm smoky black beans",
+          "instruction": "Rinse black beans and warm in a small skillet with a splash of water and a pinch of cumin for 4 minutes until coated and glossy."
+        },
+        {
+          "step": 3,
+          "title": "Toast corn tortillas",
+          "instruction": "Warm corn tortillas in a dry skillet for 30 seconds per side until supple and lightly blistered."
+        },
+        {
+          "step": 4,
+          "title": "Build the tacos",
+          "instruction": "Fill each tortilla with black beans, roasted sweet potato cubes, sliced avocado, and a bright squeeze of fresh lime."
+        }
       ]
     },
     {
@@ -331,8 +860,18 @@
       "difficulty": "Easy",
       "budgetTier": "balanced",
       "mealType": "dinner",
-      "roles": ["Gymnast", "Footballer", "Desk Worker"],
-      "dietaryTags": ["Gluten-Free", "Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
+      "roles": [
+        "Gymnast",
+        "Footballer",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
       "allergens": [],
       "macros": {
         "calories": 510,
@@ -347,20 +886,78 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Chicken Breast", "key": "chicken", "quantity": "400 g", "category": "protein" },
-        { "name": "Dry Quinoa", "key": "quinoa", "quantity": "1 cup", "category": "grain" },
-        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 large", "category": "produce" },
-        { "name": "Ripe Avocado", "key": "avocado", "quantity": "1 medium", "category": "produce" },
-        { "name": "Lime", "key": "lime", "quantity": "2 whole", "category": "produce" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
-        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" }
+        {
+          "name": "Chicken Breast",
+          "key": "chicken",
+          "quantity": "400 g",
+          "category": "protein"
+        },
+        {
+          "name": "Dry Quinoa",
+          "key": "quinoa",
+          "quantity": "1 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Red Bell Pepper",
+          "key": "bell pepper",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Ripe Avocado",
+          "key": "avocado",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Lime",
+          "key": "lime",
+          "quantity": "2 whole",
+          "category": "produce"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "3 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Cumin",
+          "key": "cumin",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Simmer fluffy quinoa", "instruction": "Rinse quinoa under cool water. Simmer with 2 cups water for 15 minutes until coiled tails appear, then rest covered for 5 minutes.", "timerMinutes": 15 },
-        { "step": 2, "title": "Marinate chicken", "instruction": "Toss sliced chicken with zest and juice of 1 lime, minced garlic, cumin, 1 tbsp oil, and salt." },
-        { "step": 3, "title": "Sear until cooked through", "instruction": "Cook chicken in a hot skillet over medium-high heat until browned and 74°C internally, about 6–8 minutes.", "timerMinutes": 7 },
-        { "step": 4, "title": "Toss citrus salad bowl", "instruction": "Combine warm quinoa, diced red bell pepper, sliced avocado, and remaining lime juice with oil. Top with warm sliced chicken." }
+        {
+          "step": 1,
+          "title": "Simmer fluffy quinoa",
+          "instruction": "Rinse quinoa under cool water. Simmer with 2 cups water for 15 minutes until coiled tails appear, then rest covered for 5 minutes.",
+          "timerMinutes": 15
+        },
+        {
+          "step": 2,
+          "title": "Marinate chicken",
+          "instruction": "Toss sliced chicken with zest and juice of 1 lime, minced garlic, cumin, 1 tbsp oil, and salt."
+        },
+        {
+          "step": 3,
+          "title": "Sear until cooked through",
+          "instruction": "Cook chicken in a hot skillet over medium-high heat until browned and 74°C internally, about 6–8 minutes.",
+          "timerMinutes": 7
+        },
+        {
+          "step": 4,
+          "title": "Toss citrus salad bowl",
+          "instruction": "Combine warm quinoa, diced red bell pepper, sliced avocado, and remaining lime juice with oil. Top with warm sliced chicken."
+        }
       ]
     },
     {
@@ -375,9 +972,23 @@
       "difficulty": "Easy",
       "budgetTier": "budget",
       "mealType": "breakfast",
-      "roles": ["Pregnant", "Student", "Desk Worker"],
-      "dietaryTags": ["Vegetarian", "Nut-Free", "Iron-Rich", "High-Protein", "Halal-Friendly"],
-      "allergens": ["Eggs", "Dairy", "Gluten"],
+      "roles": [
+        "Pregnant",
+        "Student",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Nut-Free",
+        "Iron-Rich",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Eggs",
+        "Dairy",
+        "Gluten"
+      ],
       "macros": {
         "calories": 465,
         "protein": 24,
@@ -391,21 +1002,85 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Large Eggs", "key": "egg", "quantity": "4 whole", "category": "protein" },
-        { "name": "Cooked Chickpeas", "key": "chickpeas", "quantity": "1 cup", "category": "legume" },
-        { "name": "Crushed Tomatoes", "key": "tomato", "quantity": "1 can (400 g)", "category": "pantry" },
-        { "name": "Red Bell Pepper", "key": "bell pepper", "quantity": "1 small", "category": "produce" },
-        { "name": "Yellow Onion", "key": "onion", "quantity": "1 small", "category": "produce" },
-        { "name": "Garlic Cloves", "key": "garlic", "quantity": "3 cloves", "category": "produce" },
-        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "1.5 tbsp", "category": "pantry" },
-        { "name": "Whole-Wheat Pita", "key": "bread", "quantity": "2 small", "category": "grain" }
+        {
+          "name": "Large Eggs",
+          "key": "egg",
+          "quantity": "4 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Cooked Chickpeas",
+          "key": "chickpeas",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Crushed Tomatoes",
+          "key": "tomato",
+          "quantity": "1 can (400 g)",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Bell Pepper",
+          "key": "bell pepper",
+          "quantity": "1 small",
+          "category": "produce"
+        },
+        {
+          "name": "Yellow Onion",
+          "key": "onion",
+          "quantity": "1 small",
+          "category": "produce"
+        },
+        {
+          "name": "Garlic Cloves",
+          "key": "garlic",
+          "quantity": "3 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Cumin",
+          "key": "cumin",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "1.5 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Whole-Wheat Pita",
+          "key": "bread",
+          "quantity": "2 small",
+          "category": "grain"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Sauté peppers & onion", "instruction": "Warm olive oil in a cast-iron skillet. Cook diced onion and bell pepper until soft, then stir in garlic and cumin for 1 minute.", "timerMinutes": 6 },
-        { "step": 2, "title": "Simmer tomato-chickpea sauce", "instruction": "Pour in crushed tomatoes and rinsed chickpeas. Simmer uncovered for 8 minutes until rich and thickened.", "timerMinutes": 8 },
-        { "step": 3, "title": "Nestle & set the eggs", "instruction": "Make 4 shallow wells in the sauce and crack an egg into each. Cover tightly and cook on low heat for 7–9 minutes until whites AND yolks are fully firm (no wobble).", "timerMinutes": 8 },
-        { "step": 4, "title": "Finish & serve", "instruction": "Scatter chopped parsley and optional pasteurized feta over the skillet. Scoop up warmly with toasted pita wedges." }
+        {
+          "step": 1,
+          "title": "Sauté peppers & onion",
+          "instruction": "Warm olive oil in a cast-iron skillet. Cook diced onion and bell pepper until soft, then stir in garlic and cumin for 1 minute.",
+          "timerMinutes": 6
+        },
+        {
+          "step": 2,
+          "title": "Simmer tomato-chickpea sauce",
+          "instruction": "Pour in crushed tomatoes and rinsed chickpeas. Simmer uncovered for 8 minutes until rich and thickened.",
+          "timerMinutes": 8
+        },
+        {
+          "step": 3,
+          "title": "Nestle & set the eggs",
+          "instruction": "Make 4 shallow wells in the sauce and crack an egg into each. Cover tightly and cook on low heat for 7–9 minutes until whites AND yolks are fully firm (no wobble).",
+          "timerMinutes": 8
+        },
+        {
+          "step": 4,
+          "title": "Finish & serve",
+          "instruction": "Scatter chopped parsley and optional pasteurized feta over the skillet. Scoop up warmly with toasted pita wedges."
+        }
       ]
     },
     {
@@ -420,9 +1095,20 @@
       "difficulty": "Easy",
       "budgetTier": "balanced",
       "mealType": "dinner",
-      "roles": ["Footballer", "Manual Labor", "Desk Worker"],
-      "dietaryTags": ["Dairy-Free", "Nut-Free", "High-Protein", "Halal-Friendly"],
-      "allergens": ["Gluten"],
+      "roles": [
+        "Footballer",
+        "Manual Labor",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Gluten"
+      ],
       "macros": {
         "calories": 525,
         "protein": 36,
@@ -436,20 +1122,838 @@
         "pregnancySafe": true
       },
       "ingredients": [
-        { "name": "Ground Turkey", "key": "turkey", "quantity": "400 g", "category": "protein" },
-        { "name": "Couscous", "key": "couscous", "quantity": "1 cup dry", "category": "grain" },
-        { "name": "Cucumber", "key": "cucumber", "quantity": "1 medium", "category": "produce" },
-        { "name": "Cherry Tomatoes", "key": "tomato", "quantity": "1 cup", "category": "produce" },
-        { "name": "Lemon", "key": "lemon", "quantity": "1 whole", "category": "produce" },
-        { "name": "Red Onion", "key": "onion", "quantity": "1/2 small", "category": "produce" },
-        { "name": "Ground Cumin", "key": "cumin", "quantity": "1 tsp", "category": "spice" },
-        { "name": "Olive Oil", "key": "oil", "quantity": "2 tbsp", "category": "pantry" }
+        {
+          "name": "Ground Turkey",
+          "key": "turkey",
+          "quantity": "400 g",
+          "category": "protein"
+        },
+        {
+          "name": "Couscous",
+          "key": "couscous",
+          "quantity": "1 cup dry",
+          "category": "grain"
+        },
+        {
+          "name": "Cucumber",
+          "key": "cucumber",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Cherry Tomatoes",
+          "key": "tomato",
+          "quantity": "1 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Lemon",
+          "key": "lemon",
+          "quantity": "1 whole",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1/2 small",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Cumin",
+          "key": "cumin",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Olive Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        }
       ],
       "steps": [
-        { "step": 1, "title": "Steam the couscous", "instruction": "Place couscous in a heatproof bowl with 1.25 cups boiling water, a pinch of salt, and 1 tsp oil. Cover tightly for 5 minutes, then fluff with a fork.", "timerMinutes": 5 },
-        { "step": 2, "title": "Brown spiced turkey", "instruction": "Heat 1 tbsp oil in a skillet. Sauté diced onion briefly, then add ground turkey, cumin, and mild paprika/harissa. Cook until deeply browned and 74°C throughout.", "timerMinutes": 9 },
-        { "step": 3, "title": "Toss crisp mezze salad", "instruction": "Dice cucumber and halve cherry tomatoes. Toss with fresh lemon juice, remaining olive oil, and salt." },
-        { "step": 4, "title": "Layer & serve", "instruction": "Divide warm couscous into bowls, spoon spiced turkey over one side, and pile the crisp cucumber-tomato salad alongside." }
+        {
+          "step": 1,
+          "title": "Steam the couscous",
+          "instruction": "Place couscous in a heatproof bowl with 1.25 cups boiling water, a pinch of salt, and 1 tsp oil. Cover tightly for 5 minutes, then fluff with a fork.",
+          "timerMinutes": 5
+        },
+        {
+          "step": 2,
+          "title": "Brown spiced turkey",
+          "instruction": "Heat 1 tbsp oil in a skillet. Sauté diced onion briefly, then add ground turkey, cumin, and mild paprika/harissa. Cook until deeply browned and 74°C throughout.",
+          "timerMinutes": 9
+        },
+        {
+          "step": 3,
+          "title": "Toss crisp mezze salad",
+          "instruction": "Dice cucumber and halve cherry tomatoes. Toss with fresh lemon juice, remaining olive oil, and salt."
+        },
+        {
+          "step": 4,
+          "title": "Layer & serve",
+          "instruction": "Divide warm couscous into bowls, spoon spiced turkey over one side, and pile the crisp cucumber-tomato salad alongside."
+        }
+      ]
+    },
+    {
+      "id": "egusi-soup-ugu",
+      "title": "Egusi Soup (Melon Seed & Ugu Stew)",
+      "subtitle": "Rich, lumpy ground melon seed stew simmered in red palm oil with crayfish, tender beef, stockfish, and leafy ugu or spinach",
+      "region": "West African",
+      "image": "/images/egusi-soup.svg",
+      "prepMinutes": 20,
+      "cookMinutes": 40,
+      "servings": 6,
+      "difficulty": "Moderate",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": [
+        "Manual Labor",
+        "Footballer",
+        "Pregnant"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "Iron-Rich",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "macros": {
+        "calories": 560,
+        "protein": 32,
+        "carbs": 16,
+        "fat": 41,
+        "fiber": 5
+      },
+      "foodSafety": {
+        "general": "Store ground egusi airtight in a cool, dry place to prevent rancidity. Simmer beef and soaked stockfish until thoroughly tender and steaming hot (74°C+).",
+        "pregnancyNote": "High in protein, folate, and iron from ugu/spinach and melon seeds. Ensure beef, stockfish, and ground crayfish are thoroughly cooked in boiling broth; wash leafy greens well before slicing.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Ground Egusi (Melon Seeds)",
+          "key": "egusi",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "key": "palm oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ugu / Spinach Leaves",
+          "key": "ugu/spinach",
+          "quantity": "4 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Lean Beef Chunks",
+          "key": "beef",
+          "quantity": "450 g",
+          "category": "protein"
+        },
+        {
+          "name": "Soaked Stockfish",
+          "key": "stockfish",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish",
+          "key": "crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Locust Beans (Iru)",
+          "key": "locust beans",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Bell Pepper & Scotch Bonnet",
+          "key": "bell pepper",
+          "quantity": "2 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Cook beef & stockfish stock",
+          "instruction": "Simmer beef and thoroughly rinsed stockfish with half the chopped onion, thyme, and salt until tender. Reserve 2 cups of rich broth.",
+          "timerMinutes": 25
+        },
+        {
+          "step": 2,
+          "title": "Form egusi paste",
+          "instruction": "Mix ground egusi with 1/4 cup diced onion and a splash of warm water or stock until it forms a thick, scoopable paste."
+        },
+        {
+          "step": 3,
+          "title": "Warm palm oil & fry pepper base",
+          "instruction": "Gently heat palm oil in a wide pot without smoking. Sauté locust beans (iru) and blended bell pepper/scotch bonnet for 8 minutes until reduced.",
+          "timerMinutes": 8
+        },
+        {
+          "step": 4,
+          "title": "Set egusi curds",
+          "instruction": "Scoop spoonfuls of egusi paste directly into the simmering pepper base. Cover on medium-low heat and do not stir for 5 minutes so fluffy curds form.",
+          "timerMinutes": 5
+        },
+        {
+          "step": 5,
+          "title": "Combine proteins & simmer",
+          "instruction": "Gently fold the curds, pour in reserved meat stock, crayfish, cooked beef, and flaked stockfish. Simmer uncovered until oil gleams on top.",
+          "timerMinutes": 12
+        },
+        {
+          "step": 6,
+          "title": "Fold in leafy greens",
+          "instruction": "Stir in washed, chopped ugu or spinach for the final 3 minutes until vibrant emerald and just tender. Serve warm with swallow or boiled yam."
+        }
+      ]
+    },
+    {
+      "id": "nigerian-fried-rice",
+      "title": "Nigerian Fried Rice",
+      "subtitle": "Aromatic golden-green curry and thyme parboiled rice stir-fried with green peas, sweet carrots, diced chicken or liver, and bell peppers",
+      "region": "West African",
+      "image": "/images/nigerian-fried-rice.svg",
+      "prepMinutes": 20,
+      "cookMinutes": 35,
+      "servings": 5,
+      "difficulty": "Moderate",
+      "budgetTier": "balanced",
+      "mealType": "lunch",
+      "roles": [
+        "Footballer",
+        "Manual Labor",
+        "Student"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
+      "allergens": [],
+      "macros": {
+        "calories": 585,
+        "protein": 28,
+        "carbs": 74,
+        "fat": 19,
+        "fiber": 6
+      },
+      "foodSafety": {
+        "general": "Avoid letting cooked fried rice sit at room temperature longer than 1 hour. Portion leftovers into shallow containers and refrigerate promptly to reduce Bacillus cereus risk.",
+        "pregnancyNote": "Cook chicken thoroughly to 74°C (165°F). Note: if making with cow liver, keep liver portions modest during pregnancy due to high vitamin A content — lean diced chicken is the ideal everyday swap.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "key": "rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Breast (or Liver)",
+          "key": "chicken",
+          "quantity": "350 g diced",
+          "category": "protein"
+        },
+        {
+          "name": "Green Peas",
+          "key": "green peas",
+          "quantity": "1 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Carrots",
+          "key": "carrots",
+          "quantity": "2 medium diced",
+          "category": "produce"
+        },
+        {
+          "name": "Red & Green Bell Peppers",
+          "key": "bell pepper",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Scallions (Spring Onion)",
+          "key": "scallion",
+          "quantity": "4 stalks",
+          "category": "produce"
+        },
+        {
+          "name": "Yellow Onion",
+          "key": "onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Curry Powder & Thyme",
+          "key": "thyme",
+          "quantity": "2 tsp each",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil",
+          "key": "oil",
+          "quantity": "3 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Season & cook chicken stock",
+          "instruction": "Poach or roast diced chicken with thyme, curry powder, garlic, onion, and salt until cooked through (74°C). Reserve the flavorful seasoned stock.",
+          "timerMinutes": 15
+        },
+        {
+          "step": 2,
+          "title": "Infuse & steam the rice",
+          "instruction": "Simmer rinsed parboiled rice in the seasoned stock plus extra curry powder, thyme, and water until grains are tender, dry, and distinct.",
+          "timerMinutes": 18
+        },
+        {
+          "step": 3,
+          "title": "Stir-fry crisp vegetables",
+          "instruction": "Heat oil in a wide wok or skillet over high heat. Toss carrots, green peas, diced onion, and bell peppers with a pinch of salt for 4 minutes until crisp-tender.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 4,
+          "title": "Combine rice in batches",
+          "instruction": "Add cooked diced chicken and rice in batches to the skillet, tossing quickly over high heat for 4 minutes so every grain stays bouncy and dry.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 5,
+          "title": "Finish with scallions",
+          "instruction": "Fold in sliced spring onions off the heat for fresh aroma. Serve hot alongside fried plantain or Moi Moi."
+        }
+      ]
+    },
+    {
+      "id": "nigerian-stir-fry-pasta",
+      "title": "Spicy Jollof Stir-Fry Pasta",
+      "subtitle": "Quick weeknight Nigerian-style spaghetti tossed in smoky red pepper tomato sauce with bell peppers, carrots, and seared protein",
+      "region": "West African",
+      "image": "/images/stir-fry-pasta.svg",
+      "prepMinutes": 10,
+      "cookMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "budgetTier": "budget",
+      "mealType": "dinner",
+      "roles": [
+        "Student",
+        "Desk Worker",
+        "Footballer"
+      ],
+      "dietaryTags": [
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Gluten"
+      ],
+      "macros": {
+        "calories": 540,
+        "protein": 27,
+        "carbs": 70,
+        "fat": 16,
+        "fiber": 6
+      },
+      "foodSafety": {
+        "general": "Verify chicken strips or diced beef are cooked through to 74°C (165°F) before tossing with the pasta. Store leftovers cooled and covered for up to 3 days.",
+        "pregnancyNote": "Safe and balanced when protein is thoroughly cooked and fresh bell peppers and carrots are washed well before slicing.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Spaghetti",
+          "key": "spaghetti",
+          "quantity": "300 g",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Strips (or Shrimps)",
+          "key": "chicken",
+          "quantity": "300 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red & Green Bell Peppers",
+          "key": "bell pepper",
+          "quantity": "2 medium sliced",
+          "category": "produce"
+        },
+        {
+          "name": "Carrots",
+          "key": "carrots",
+          "quantity": "1 large julienned",
+          "category": "produce"
+        },
+        {
+          "name": "Plum Tomatoes",
+          "key": "tomato",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste",
+          "key": "tomato paste",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil",
+          "key": "oil",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Thyme & Curry",
+          "key": "thyme",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Boil spaghetti al dente",
+          "instruction": "Cook spaghetti in well-salted boiling water for 8 minutes until just al dente. Drain and reserve 1/3 cup pasta water.",
+          "timerMinutes": 8
+        },
+        {
+          "step": 2,
+          "title": "Sear spiced protein",
+          "instruction": "Heat 1 tbsp oil in a large pan. Toss chicken strips with thyme, curry, salt, and pepper, searing until golden and cooked through. Set aside.",
+          "timerMinutes": 6
+        },
+        {
+          "step": 3,
+          "title": "Fry pepper-tomato glaze",
+          "instruction": "In the same pan, sauté onion and tomato paste in remaining oil for 3 minutes. Add blended tomatoes and cook down until glossy and rich.",
+          "timerMinutes": 5
+        },
+        {
+          "step": 4,
+          "title": "Toss veggies & spaghetti",
+          "instruction": "Add sliced carrots and bell peppers for 2 minutes, then fold in cooked spaghetti, seared protein, and a splash of pasta water until evenly coated.",
+          "timerMinutes": 3
+        },
+        {
+          "step": 5,
+          "title": "Serve sizzling hot",
+          "instruction": "Finish with cracked black pepper or extra sweet bell pepper crunch right before plating."
+        }
+      ]
+    },
+    {
+      "id": "nigerian-okra-soup",
+      "title": "Okra Soup (Ilà Seafood & Beef Draw)",
+      "subtitle": "Lightly thickened star-cut okra soup enriched with red palm oil, prawns, stockfish, crayfish, tender beef, and leafy ugu",
+      "region": "West African",
+      "image": "/images/okra-soup.svg",
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "servings": 5,
+      "difficulty": "Easy",
+      "budgetTier": "balanced",
+      "mealType": "lunch",
+      "roles": [
+        "Pregnant",
+        "Gymnast",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "Iron-Rich",
+        "Omega-3",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "macros": {
+        "calories": 390,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 24,
+        "fiber": 6
+      },
+      "foodSafety": {
+        "general": "Cook prawns/shrimp until completely pink, firm, and opaque. Beef should reach tender internal doneness before adding quick-cooking okra.",
+        "pregnancyNote": "Okra supplies gentle soluble fiber and folate while cooked shrimp and stockfish provide low-mercury protein. Always cook seafood and beef fully through; wash okra pods thoroughly before chopping.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Fresh Okra Pods",
+          "key": "okra",
+          "quantity": "400 g",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil",
+          "key": "palm oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Lean Beef Chunks",
+          "key": "beef",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Soaked Stockfish",
+          "key": "stockfish",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Prawns / Shrimp (cleaned)",
+          "key": "shrimp",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish",
+          "key": "crayfish",
+          "quantity": "2.5 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ugu / Spinach Leaves",
+          "key": "ugu/spinach",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Locust Beans (Iru)",
+          "key": "locust beans",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 small",
+          "category": "produce"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prep the okra",
+          "instruction": "Wash fresh okra pods cleanly, trim stems, and finely chop half while coarsely grating or slicing the rest for optimal draw texture."
+        },
+        {
+          "step": 2,
+          "title": "Cook beef & stockfish",
+          "instruction": "Simmer beef and soaked stockfish with chopped onion, salt, and seasoning until fork-tender, keeping about 2.5 cups of rich stock.",
+          "timerMinutes": 22
+        },
+        {
+          "step": 3,
+          "title": "Build savory base",
+          "instruction": "Stir red palm oil, locust beans (iru), and ground crayfish directly into the simmering stock. Cook for 4 minutes to meld flavors.",
+          "timerMinutes": 4
+        },
+        {
+          "step": 4,
+          "title": "Add okra & prawns",
+          "instruction": "Toss in prepped okra and cleaned prawns. Simmer uncovered on medium heat for 5 minutes until prawns turn opaque pink and okra stays crisp-green.",
+          "timerMinutes": 5
+        },
+        {
+          "step": 5,
+          "title": "Wilt greens & serve",
+          "instruction": "Fold in chopped ugu or spinach for 1–2 minutes off medium heat so the soup stays vibrant and lightly viscous. Serve warm."
+        }
+      ]
+    },
+    {
+      "id": "efo-riro-stew",
+      "title": "Efo Riro (Yoruba Leafy Vegetable Stew)",
+      "subtitle": "Bold tatashe red pepper and locust bean (iru) stew packed with wilted spinach/ugu, crayfish, stockfish, and tender beef",
+      "region": "West African",
+      "image": "/images/efo-riro.svg",
+      "prepMinutes": 18,
+      "cookMinutes": 35,
+      "servings": 5,
+      "difficulty": "Moderate",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": [
+        "Pregnant",
+        "Gymnast",
+        "Manual Labor"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "High-Protein",
+        "Iron-Rich",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "macros": {
+        "calories": 425,
+        "protein": 29,
+        "carbs": 13,
+        "fat": 29,
+        "fiber": 5
+      },
+      "foodSafety": {
+        "general": "Wash leafy spinach/ugu in two changes of clean water to remove sand. Cool leftover stew promptly and refrigerate within 2 hours.",
+        "pregnancyNote": "A powerhouse of iron, vitamin C (from red bell peppers for better iron absorption), and folate. Ensure all meat and stockfish are steaming hot and thoroughly cooked.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Ugu / Spinach Leaves",
+          "key": "ugu/spinach",
+          "quantity": "600 g washed",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil",
+          "key": "palm oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Bell Peppers (Tatashe)",
+          "key": "bell pepper",
+          "quantity": "3 large",
+          "category": "produce"
+        },
+        {
+          "name": "Plum Tomatoes",
+          "key": "tomato",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Locust Beans (Iru)",
+          "key": "locust beans",
+          "quantity": "1.5 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "key": "crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Soaked Stockfish",
+          "key": "stockfish",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Lean Beef Chunks",
+          "key": "beef",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 large",
+          "category": "produce"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Blanch & squeeze greens",
+          "instruction": "Quickly wilt washed spinach or ugu in hot water for 1 minute, drain, and gently squeeze out excess liquid so the finished stew stays rich."
+        },
+        {
+          "step": 2,
+          "title": "Cook beef & stockfish",
+          "instruction": "Simmer beef and rinsed stockfish with half the onion and salt until tender. Reserve 1 cup of stock.",
+          "timerMinutes": 20
+        },
+        {
+          "step": 3,
+          "title": "Coarsely blend pepper mix",
+          "instruction": "Pulse red bell peppers, tomatoes, and remaining half onion until chunky-smooth — avoid pureeing completely smooth."
+        },
+        {
+          "step": 4,
+          "title": "Sauté iru & reduce peppers",
+          "instruction": "Warm red palm oil over medium heat. Fry sliced onion and locust beans (iru) for 2 minutes until fragrant, then pour in the pepper mix and simmer until thickened.",
+          "timerMinutes": 12
+        },
+        {
+          "step": 5,
+          "title": "Finish with proteins & leaves",
+          "instruction": "Stir in crayfish, beef, stockfish, and a splash of stock. Fold in the squeezed leafy greens for 3 minutes until fully heated through."
+        }
+      ]
+    },
+    {
+      "id": "moi-moi-pudding",
+      "title": "Moi Moi (Steamed Bean Pudding)",
+      "subtitle": "Silky, protein-rich peeled black-eyed bean pudding gently steamed with sweet red peppers, crayfish, firm egg, and flaked fish",
+      "region": "West African",
+      "image": "/images/moi-moi.svg",
+      "prepMinutes": 25,
+      "cookMinutes": 45,
+      "servings": 6,
+      "difficulty": "Moderate",
+      "budgetTier": "budget",
+      "mealType": "breakfast",
+      "roles": [
+        "Pregnant",
+        "Student",
+        "Desk Worker"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Dairy-Free",
+        "Nut-Free",
+        "High-Protein",
+        "Iron-Rich",
+        "Halal-Friendly"
+      ],
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "macros": {
+        "calories": 335,
+        "protein": 21,
+        "carbs": 34,
+        "fat": 13,
+        "fiber": 8
+      },
+      "foodSafety": {
+        "general": "Check doneness by inserting a clean skewer into the center — it should emerge mostly clean and the pudding should feel firm and springy. Steam using food-safe leaf wraps, ramekins, or heat-safe pouches.",
+        "pregnancyNote": "Excellent source of plant folate, fiber, and iron. Always use hard-boiled eggs (yolks completely firm) and fully cooked low-mercury flaked fish such as mackerel or sardines.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed Beans",
+          "key": "beans",
+          "quantity": "2 cups dry",
+          "category": "legume"
+        },
+        {
+          "name": "Red Bell Peppers (Tatashe)",
+          "key": "bell pepper",
+          "quantity": "2 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion",
+          "key": "onion",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Crayfish",
+          "key": "crayfish",
+          "quantity": "2 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Large Eggs (Hard-Boiled)",
+          "key": "egg",
+          "quantity": "3 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Cooked Flaked Mackerel",
+          "key": "fish",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Vegetable or Palm Oil",
+          "key": "oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Garlic & Ginger",
+          "key": "garlic",
+          "quantity": "2 cloves + 1 cm",
+          "category": "produce"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Soak & peel beans",
+          "instruction": "Soak black-eyed beans for 20 minutes, rub between palms to slip off skins, and rinse clean (or start with pre-peeled dry beans for speed).",
+          "timerMinutes": 20
+        },
+        {
+          "step": 2,
+          "title": "Blend silky batter",
+          "instruction": "Blend peeled beans with red bell peppers, onion, garlic, ginger, crayfish, and enough warm water to create a smooth, pourable pancake-like batter."
+        },
+        {
+          "step": 3,
+          "title": "Season & aerate",
+          "instruction": "Pour batter into a large bowl. Whisk in oil, salt, and optional warm stock until glossy and slightly airy."
+        },
+        {
+          "step": 4,
+          "title": "Portion with egg & fish",
+          "instruction": "Ladle batter into washed banana leaves, greased ramekins, or heat-safe containers. Tuck a wedge of hard-boiled egg and flaked cooked mackerel into each portion."
+        },
+        {
+          "step": 5,
+          "title": "Steam until set",
+          "instruction": "Arrange over simmering water on a pot rack, cover tightly, and steam on medium heat until firm to the touch and a skewer comes out clean.",
+          "timerMinutes": 45
+        }
       ]
     }
   ]
