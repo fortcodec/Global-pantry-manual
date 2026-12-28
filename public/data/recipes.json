@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "updatedAt": "2026-12-23T21:45:00Z",
-  "releaseNotes": "v1.1.0 adds 6 classic Nigerian dishes: Egusi Soup, Nigerian Fried Rice, Stir-Fry Pasta, Okra Soup, Efo Riro, and Moi Moi with Nigerian Pantry Match staples.",
+  "version": "2.1.0",
+  "updatedAt": "2026-12-28T09:47:22.162Z",
+  "releaseNotes": "v2.1.0 registers the 50-recipe Hausa / Northern Nigerian culinary collection in public/data/tribes/hausa.json.",
   "recipes": [
     {
       "id": "smoky-jollof-chicken",
@@ -1956,5 +1956,14 @@
         }
       ]
     }
-  ]
+  ],
+  "tribes": {
+    "hausa": {
+      "name": "Hausa",
+      "region": "Northern Nigeria",
+      "path": "/data/tribes/hausa.json",
+      "count": 50,
+      "version": "2.1.0"
+    }
+  }
 }

@@ -74,6 +74,16 @@ export interface RecipeDataset {
   version: string;
   updatedAt: string;
   releaseNotes?: string;
+  tribes?: Record<
+    string,
+    {
+      name: string;
+      region: string;
+      path: string;
+      count: number;
+      version: string;
+    }
+  >;
   recipes: Recipe[];
 }
 
