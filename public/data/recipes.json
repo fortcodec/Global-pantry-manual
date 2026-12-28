@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "updatedAt": "2026-12-28T10:12:34.954Z",
-  "releaseNotes": "v2.3.0 registers the 50-recipe Yoruba / South-Western Nigerian culinary collection in public/data/tribes/yoruba.json alongside Hausa and Igbo.",
+  "version": "2.4.0",
+  "updatedAt": "2026-12-28T10:19:00.828Z",
+  "releaseNotes": "v2.4.0 registers the 50-recipe Etsako / Edo North Nigerian culinary collection in public/data/tribes/etsako.json alongside Hausa, Igbo, and Yoruba.",
   "recipes": [
     {
       "id": "smoky-jollof-chicken",
@@ -1978,6 +1978,13 @@
       "path": "/data/tribes/yoruba.json",
       "count": 50,
       "version": "2.3.0"
+    },
+    "etsako": {
+      "name": "Etsako",
+      "region": "Edo North, Nigeria",
+      "path": "/data/tribes/etsako.json",
+      "count": 50,
+      "version": "2.4.0"
     }
   }
 }

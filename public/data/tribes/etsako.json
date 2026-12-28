@@ -1,0 +1,2249 @@
+{
+  "version": "2.4.0",
+  "tribe": "Etsako",
+  "region": "Edo North, Nigeria",
+  "count": 50,
+  "updatedAt": "2026-12-28T10:19:00.825Z",
+  "recipes": [
+    {
+      "id": "etsako-01",
+      "title": "Ema (Etsako Pounded Yam)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 360,
+        "protein": 5,
+        "carbs": 84,
+        "fat": 0,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Naturally gluten-free and potassium-rich. Boil white yam completely tender before pounding and serve hot with Omisagwe or Black Soup.",
+      "ingredients": [
+        {
+          "name": "White Puna Yam",
+          "quantity": "1 kg peeled & cubed",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "4 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel white yam, cut into even chunks, rinse cleanly, and boil covered for 20–25 minutes until a fork slides through effortlessly.",
+        "Reserve 1/2 cup of the hot yam cooking water.",
+        "Transfer hot yam into a clean mortar and pound steadily until smooth, stretchy, and lump-free, adding splashes of hot water as needed.",
+        "Mould into neat warm wraps and serve with Omisagwe or Ogbono Soup."
+      ]
+    },
+    {
+      "id": "etsako-02",
+      "title": "Eba (Etsako Yellow or White Garri Swallow)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 350,
+        "protein": 2,
+        "carbs": 82,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use clean, well-dried garri and full boiling water (100°C) so the starch swells and cooks safely.",
+      "ingredients": [
+        {
+          "name": "Yellow Palm-Oil Garri (or White Garri)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Boiling Water",
+          "quantity": "2.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring water to a rolling boil.",
+        "Pour 2 cups boiling water into a heatproof bowl and sprinkle in garri evenly until absorbed.",
+        "Cover for 1 minute to steam, then stir and fold briskly with a wooden spoon until smooth and firm. Serve hot."
+      ]
+    },
+    {
+      "id": "etsako-03",
+      "title": "Amala (Yam Flour Swallow)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "5 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 330,
+        "protein": 5,
+        "carbs": 74,
+        "fat": 1,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Naturally gluten-free. Cook thoroughly with boiling water until smooth, glossy, and steaming hot.",
+      "ingredients": [
+        {
+          "name": "Yam Flour (Elubo)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 3 cups water to a rolling boil in a heavy pot.",
+        "Reduce heat to low and sprinkle in yam flour slowly while whisking briskly to avoid lumps.",
+        "Press against pot sides until smooth, add remaining 1/2 cup hot water, cover, and steam on low heat for 4 minutes before turning smooth."
+      ]
+    },
+    {
+      "id": "etsako-04",
+      "title": "Fufu (Akpu - Fermented Cassava Swallow)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "10 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 330,
+        "protein": 2,
+        "carbs": 79,
+        "fat": 0,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Ensure cassava paste is thoroughly cooked and steamed through until translucent, smooth, and piping hot.",
+      "ingredients": [
+        {
+          "name": "Smooth Fermented Cassava Paste",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "2.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Dissolve cassava paste in 1.5 cups cool water inside a heavy pot until silky and lump-free.",
+        "Cook over medium heat, stirring continuously until thick and translucent.",
+        "Add 1 cup hot water around the edges, cover tightly, and steam for 6–8 minutes, then turn smooth."
+      ]
+    },
+    {
+      "id": "etsako-05",
+      "title": "Semolina Swallow (Smooth Semo)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "10 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 335,
+        "protein": 10,
+        "carbs": 70,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Contains wheat gluten. Steam thoroughly until smooth and elastic.",
+      "ingredients": [
+        {
+          "name": "Fine Semolina Flour",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water (divided)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil 2 cups water; mix 1/2 cup semolina with 1/2 cup cool water and stir into boiling water.",
+        "Sprinkle in remaining semolina slowly while stirring firmly, steam covered for 3 minutes with a splash of hot water, and beat smooth."
+      ]
+    },
+    {
+      "id": "etsako-06",
+      "title": "Whole Wheat Swallow",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 305,
+        "protein": 11,
+        "carbs": 61,
+        "fat": 2,
+        "fiber": 8
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "High-fiber swallow supporting healthy digestion and steady blood sugar during pregnancy. Contains wheat gluten.",
+      "ingredients": [
+        {
+          "name": "Whole Wheat Meal Flour",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water",
+          "quantity": "2.75 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 2.25 cups water to a gentle boil, lower heat, and sprinkle in wheat flour while stirring continuously.",
+        "Press smooth against the pot, add remaining 1/2 cup hot water, cover, and steam on low for 4 minutes before turning."
+      ]
+    },
+    {
+      "id": "etsako-07",
+      "title": "Water Yam Swallow (Pounded Water Yam)",
+      "tribe": "Etsako",
+      "category": "Swallows",
+      "prepTime": "15 mins",
+      "cookTime": "22 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 310,
+        "protein": 4,
+        "carbs": 72,
+        "fat": 0,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Lighter, lower-glycemic swallow than regular yam. Boil water yam completely soft before pounding or blending.",
+      "ingredients": [
+        {
+          "name": "Water Yam, peeled & cubed",
+          "quantity": "900 g",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil peeled water yam cubes for 18–20 minutes until fork-tender; drain and reserve 1/2 cup hot water.",
+        "Pound in a mortar until smooth and velvety, adding small splashes of hot water as needed. Serve hot."
+      ]
+    },
+    {
+      "id": "etsako-08",
+      "title": "Omisagwe (Auchi & Jattu Groundnut Soup)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 560,
+        "protein": 32,
+        "carbs": 17,
+        "fat": 41,
+        "fiber": 6
+      },
+      "allergens": [
+        "Peanuts",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Iconic Etsako protein-rich soup. Use freshly roasted, mold-free groundnuts and cook beef, smoked fish, and stockfish thoroughly until piping hot.",
+      "ingredients": [
+        {
+          "name": "Roasted Shelled Groundnuts (blended smooth)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Beef, Goat Meat or Chicken",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Smoked Catfish & Stockfish",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Uziza Leaves",
+          "quantity": "1 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Crayfish & Locust Beans (Iru)",
+          "quantity": "3 tbsp + 1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil, Ata Rodo & Onion",
+          "quantity": "2 tbsp + 2 peppers + 1 onion",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef/goat meat and soaked stockfish with onion until tender; reserve 3 cups of rich stock.",
+        "Stir palm oil, iru, crayfish, and crushed ata rodo into the boiling stock and simmer for 5 minutes.",
+        "Mix blended roasted groundnut paste with 1 cup warm stock until smooth, then pour into the simmering pot.",
+        "Simmer uncovered on low heat for 18–20 minutes, stirring regularly to prevent scorching until natural peanut oil floats.",
+        "Add smoked catfish and chopped scent leaf/uziza for the final 4 minutes. Serve hot with Ema (Pounded Yam) or Eba."
+      ]
+    },
+    {
+      "id": "etsako-09",
+      "title": "Ogbono Soup (Etsako Apon Draw Soup)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 495,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 36,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use clean, dry, mold-free ogbono seeds. Wash bitterleaf or ugu thoroughly and cook all meats and dry fish steaming hot.",
+      "ingredients": [
+        {
+          "name": "Ground Ogbono Seeds (Apon)",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu or Washed Bitterleaf",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Locust Beans (Iru) & Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil beef, stockfish, and dry fish with onion until tender; reserve 3 cups stock.",
+        "Warm palm oil gently off high heat and stir in ground ogbono until smooth.",
+        "Pour in hot stock gradually while stirring so it draws cleanly, then add iru, crayfish, ata rodo, and cooked meats.",
+        "Simmer uncovered for 10 minutes, fold in ugu or washed bitterleaf for 3 minutes, and serve with Eba or Ema."
+      ]
+    },
+    {
+      "id": "etsako-10",
+      "title": "Etsako Egusi Soup (Melon Seed & Efirin Stew)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 545,
+        "protein": 32,
+        "carbs": 15,
+        "fat": 40,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in protein, iron, and folate. Use mold-free ground egusi, wash ugu/scent leaf well, and cook meats thoroughly.",
+      "ingredients": [
+        {
+          "name": "Ground Egusi (Melon Seeds)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ugu & Scent Leaf (Efirin)",
+          "quantity": "3 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Stockfish & Smoked Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri / Iru & Ground Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil, Tatashe & Ata Rodo",
+          "quantity": "1/2 cup + 2 peppers + 1 hot",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned beef and stockfish until tender; reserve 2.5 cups stock.",
+        "Mix ground egusi with minced onion and warm stock into a thick paste.",
+        "Heat palm oil, sauté ogiri and blended tatashe/ata rodo for 8 minutes, then scoop in egusi lumps.",
+        "Cover 6 minutes to form curds, add stock, crayfish, and meats, simmer 12 minutes, and fold in ugu and scent leaf for 3 minutes."
+      ]
+    },
+    {
+      "id": "etsako-11",
+      "title": "Okra Soup (Etsako Ilasa / Ogho Draw Soup)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 390,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 24,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in folate and gentle fiber. Cook beef, stockfish, and smoked fish thoroughly and wash okra pods well.",
+      "ingredients": [
+        {
+          "name": "Fresh Okra Pods, chopped & grated",
+          "quantity": "400 g",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Stockfish & Smoked Fish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu or Scent Leaf",
+          "quantity": "1.5 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil, Iru & Crayfish",
+          "quantity": "1/3 cup + 1 tbsp + 2.5 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 small",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil beef and stockfish with onion until tender; reserve 2.5 cups stock.",
+        "Add palm oil, iru, crayfish, and crushed ata rodo; simmer 5 minutes.",
+        "Stir in chopped okra and flaked smoked fish; cook uncovered for 5–6 minutes until vibrant green and drawing cleanly, then fold in ugu."
+      ]
+    },
+    {
+      "id": "etsako-12",
+      "title": "Omoebe (Etsako Black Leaf Soup)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 470,
+        "protein": 33,
+        "carbs": 14,
+        "fat": 31,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Traditional Edo North postpartum & vitality soup packed with iron-rich herbs (bitterleaf, scent leaf, uziza). Wash leaves well and cook meats steaming hot.",
+      "ingredients": [
+        {
+          "name": "Bitterleaf, Scent Leaf (Efirin) & Uziza Leaves",
+          "quantity": "3 cups blended smooth",
+          "category": "produce"
+        },
+        {
+          "name": "Palm Fruit Extract (Banga) or Red Palm Oil",
+          "quantity": "3 cups extract (or 1/3 cup oil)",
+          "category": "pantry"
+        },
+        {
+          "name": "Beef, Goat Meat, Stockfish & Dry Fish",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri / Iru & Ground Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash bitterleaf, scent leaf, and uziza thoroughly, then blend with a little water into a deep-green paste.",
+        "Boil seasoned beef, goat meat, stockfish, and dry fish until tender; reserve rich stock.",
+        "Bring palm fruit extract (or stock + palm oil) to a boil with iru, crayfish, and ata rodo for 12 minutes.",
+        "Stir in the blended dark leaf paste and cooked meats; simmer 15 minutes until deep dark green, aromatic, and glossy. Serve with Ema (Pounded Yam)."
+      ]
+    },
+    {
+      "id": "etsako-13",
+      "title": "Oghwo / Banga Soup (Etsako Palm Nut Soup)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 530,
+        "protein": 31,
+        "carbs": 15,
+        "fat": 39,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Simmer palm nut extract thoroughly and cook catfish, beef, and dry fish completely through until opaque and hot.",
+      "ingredients": [
+        {
+          "name": "Fresh Palm Fruit Extract (Banga)",
+          "quantity": "4 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Catfish, Beef & Dry Fish",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Beletete/Oburunbebe",
+          "quantity": "1 cup + 1 stick",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "3 tbsp + 2 peppers",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Boil palm fruit extract in a wide pot for 20 minutes until thickened.",
+        "Add pre-cooked beef, dry fish, crayfish, ata rodo, and banga spice; simmer 12 minutes.",
+        "Nestle fresh catfish gently for the final 10 minutes until opaque, finish with scent leaf, and serve with Starch, Eba, or Ema."
+      ]
+    },
+    {
+      "id": "etsako-14",
+      "title": "Etsako Bitterleaf Soup (Onugbu & Cocoyam)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 465,
+        "protein": 31,
+        "carbs": 22,
+        "fat": 28,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash bitterleaf thoroughly to remove excess bitterness and cook all meats, stockfish, and cocoyam thickener piping hot.",
+      "ingredients": [
+        {
+          "name": "Washed Bitterleaf",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Boiled & Pounded Cocoyam",
+          "quantity": "1 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri, Crayfish & Red Palm Oil",
+          "quantity": "1 tbsp + 3 tbsp + 1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef, stockfish, and dry fish until tender; reserve 3.5 cups broth.",
+        "Add palm oil, ogiri, crayfish, ata rodo, and smooth cocoyam paste; cook 10 minutes until thickened.",
+        "Stir in washed bitterleaf and simmer 5 minutes before serving with Fufu or Ema."
+      ]
+    },
+    {
+      "id": "etsako-15",
+      "title": "Etsako Vegetable Soup (Ugu & Waterleaf Stew)",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 415,
+        "protein": 29,
+        "carbs": 14,
+        "fat": 27,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in folate and iron. Wash ugu and waterleaf in salted water and rinse cleanly before cooking.",
+      "ingredients": [
+        {
+          "name": "Ugu (Fluted Pumpkin) & Waterleaf",
+          "quantity": "3 cups each chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Stockfish & Smoked Fish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil, Crayfish & Ata Rodo",
+          "quantity": "1/3 cup + 3 tbsp + 2 peppers",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned beef, stockfish, and smoked fish until tender with minimal broth.",
+        "Stir in palm oil, crayfish, and crushed ata rodo; simmer 5 minutes.",
+        "Add waterleaf for 4 minutes, then fold in ugu for 3 minutes until bright green."
+      ]
+    },
+    {
+      "id": "etsako-16",
+      "title": "Agenebode Goat Meat Pepper Soup",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 335,
+        "protein": 35,
+        "carbs": 4,
+        "fat": 19,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook goat meat completely tender (74°C+) with no pink juices. Aromatic, warming, and palm-oil free.",
+      "ingredients": [
+        {
+          "name": "Bone-In Goat Meat, cut small",
+          "quantity": "700 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Pepper Soup Spice",
+          "quantity": "2 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Efirin)",
+          "quantity": "1/2 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo, Onion & Ginger",
+          "quantity": "2 peppers + 1 onion + 1 tbsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil goat meat with chopped onion, ginger, and salt until tender.",
+        "Stir in pepper soup spice and crushed ata rodo; simmer 15 minutes until deeply aromatic.",
+        "Finish with fresh scent leaf for 2 minutes and serve steaming hot."
+      ]
+    },
+    {
+      "id": "etsako-17",
+      "title": "Agenebode River Catfish Pepper Soup",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 280,
+        "protein": 35,
+        "carbs": 5,
+        "fat": 13,
+        "fiber": 1
+      },
+      "allergens": [
+        "Fish"
+      ],
+      "pregnancySafetyNote": "Freshwater catfish is low in mercury. Cook fish steaks thoroughly until completely opaque and flaking easily.",
+      "ingredients": [
+        {
+          "name": "Fresh River Catfish Steaks",
+          "quantity": "700 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Seeds",
+          "quantity": "2 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Uziza Leaf",
+          "quantity": "1/2 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 small",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Clean catfish gently with warm water and lime to remove slime.",
+        "Simmer 4 cups water with pepper soup spice, onion, ata rodo, and seasoning for 6 minutes.",
+        "Add catfish steaks and simmer gently 10–12 minutes until opaque; scatter scent leaf and serve hot."
+      ]
+    },
+    {
+      "id": "etsako-18",
+      "title": "Uzairue Assorted Meat Pepper Soup",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "55 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 345,
+        "protein": 36,
+        "carbs": 4,
+        "fat": 20,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Wash tripe (shaki) and cow foot thoroughly and cook until completely soft and steaming hot.",
+      "ingredients": [
+        {
+          "name": "Beef, Shaki (Tripe) & Cow Leg",
+          "quantity": "750 g",
+          "category": "protein"
+        },
+        {
+          "name": "Pepper Soup Spice (Ehuru & Uda)",
+          "quantity": "2 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Onion",
+          "quantity": "1/2 cup + 1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo & Seasoning",
+          "quantity": "2 peppers + to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Boil cleaned assorted meats with onion and salt until very tender.",
+        "Add pepper soup spice and ata rodo; simmer 15 minutes.",
+        "Fold in fresh scent leaf for 2 minutes and serve piping hot."
+      ]
+    },
+    {
+      "id": "etsako-19",
+      "title": "Etsako Bush Meat & Palm Oil Pepper Stew",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 430,
+        "protein": 36,
+        "carbs": 9,
+        "fat": 27,
+        "fiber": 2
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Ensure smoked or fresh game meat is inspected, cleaned thoroughly, and cooked completely through (74°C+) before serving.",
+      "ingredients": [
+        {
+          "name": "Cleaned Smoked Game Meat (or Beef Brisket)",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "3 peppers + 2 hot + 1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Ehuru",
+          "quantity": "1/2 cup + 1/2 tsp",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Wash and boil smoked meat with onion and salt until tender; reserve 1 cup stock.",
+        "Heat palm oil and fry blended tatashe, ata rodo, and onion for 12 minutes.",
+        "Add meat, stock, crayfish, and ehuru; simmer 15 minutes and finish with scent leaf."
+      ]
+    },
+    {
+      "id": "etsako-20",
+      "title": "Etsako Smoked Fish & Tatashe Stew",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 390,
+        "protein": 31,
+        "carbs": 11,
+        "fat": 25,
+        "fiber": 2
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use low-mercury smoked mackerel or catfish, debone carefully, and simmer completely hot.",
+      "ingredients": [
+        {
+          "name": "Smoked Mackerel or Catfish (deboned)",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Plum Tomatoes & Ata Rodo",
+          "quantity": "3 peppers + 3 tomatoes + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil, Iru & Crayfish",
+          "quantity": "1/3 cup + 1 tbsp + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Scent Leaf",
+          "quantity": "1 large + 1/3 cup",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Blend tatashe, tomatoes, ata rodo, and half the onion; boil down until thick.",
+        "Warm palm oil, sauté sliced onion and iru for 2 minutes, then fry the pepper base for 12 minutes.",
+        "Add crayfish, 1 cup water, and cleaned smoked fish; simmer 10 minutes and finish with scent leaf."
+      ]
+    },
+    {
+      "id": "etsako-21",
+      "title": "Etsako Snail Pepper Soup",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 250,
+        "protein": 32,
+        "carbs": 5,
+        "fat": 11,
+        "fiber": 1
+      },
+      "allergens": [
+        "Molluscs"
+      ],
+      "pregnancySafetyNote": "Clean snails thoroughly with lime/alum to remove all slime and boil completely tender and steaming hot.",
+      "ingredients": [
+        {
+          "name": "Cleaned Giant Land Snails",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Pepper Soup Spice",
+          "quantity": "2 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Efirin) & Ata Rodo",
+          "quantity": "1/2 cup + 2 peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion & Seasoning",
+          "quantity": "1 small + to taste",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash snails cleanly with lime juice and salt, rinse well, and boil with onion and seasoning for 15 minutes.",
+        "Add pepper soup spice and crushed ata rodo; simmer 10 minutes until tender and aromatic.",
+        "Stir in fresh scent leaf for 2 minutes and serve hot."
+      ]
+    },
+    {
+      "id": "etsako-22",
+      "title": "Ekperi Smoked Fish & Okra Pepper Soup",
+      "tribe": "Etsako",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 310,
+        "protein": 28,
+        "carbs": 10,
+        "fat": 18,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Light, folate-rich riverine soup. Debone smoked fish carefully and simmer piping hot.",
+      "ingredients": [
+        {
+          "name": "Fresh Okra, thinly sliced",
+          "quantity": "300 g",
+          "category": "produce"
+        },
+        {
+          "name": "Smoked Catfish (deboned)",
+          "quantity": "400 g",
+          "category": "protein"
+        },
+        {
+          "name": "Pepper Soup Spice & Crayfish",
+          "quantity": "1.5 tsp + 2 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Simmer 3 cups water with pepper soup spice, crayfish, ata rodo, and smoked fish for 10 minutes.",
+        "Add sliced okra and cook uncovered for 5 minutes until tender; finish with scent leaf and serve hot."
+      ]
+    },
+    {
+      "id": "etsako-23",
+      "title": "Etsako Yam Porridge (Asaro)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 475,
+        "protein": 16,
+        "carbs": 71,
+        "fat": 15,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash scent leaf or ugu thoroughly and cook smoked mackerel or dry fish steaming hot.",
+      "ingredients": [
+        {
+          "name": "White Yam, peeled & cubed",
+          "quantity": "700 g",
+          "category": "grain"
+        },
+        {
+          "name": "Smoked Mackerel & Ground Crayfish",
+          "quantity": "150 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "pantry"
+        },
+        {
+          "name": "Ugu or Scent Leaf & Onion",
+          "quantity": "1.5 cups + 1 medium",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil cubed yam with chopped onion, crushed ata rodo, palm oil, crayfish, and seasoning for 20 minutes until soft.",
+        "Mash a quarter of the yam cubes lightly to thicken, fold in flaked smoked fish and ugu for 3 minutes, and serve warm."
+      ]
+    },
+    {
+      "id": "etsako-24",
+      "title": "Boiled Yam & Etsako Palm Oil Egg Sauce",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "10 mins",
+      "cookTime": "22 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 485,
+        "protein": 19,
+        "carbs": 58,
+        "fat": 20,
+        "fiber": 5
+      },
+      "allergens": [
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Cook scrambled eggs until both whites and yolks are completely firm and solid with zero runny liquid.",
+      "ingredients": [
+        {
+          "name": "White Yam, sliced",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Large Eggs",
+          "quantity": "4 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Tomatoes, Ata Rodo & Onion",
+          "quantity": "3 tomatoes + 1 pepper + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil or Vegetable Oil & Scent Leaf",
+          "quantity": "2 tbsp + 2 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil yam slices in lightly salted water until fork-tender; drain.",
+        "Sauté onion, tomatoes, and ata rodo in oil for 5 minutes, add scent leaf, and scramble whisked eggs until completely firm. Serve hot."
+      ]
+    },
+    {
+      "id": "etsako-25",
+      "title": "Roasted Yam & Spiced Red Palm Oil",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "10 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 455,
+        "protein": 7,
+        "carbs": 70,
+        "fat": 17,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Scrub yam clean before roasting and scrape off any heavy black char before eating.",
+      "ingredients": [
+        {
+          "name": "White Yam, thick wedges",
+          "quantity": "650 g",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 1.5 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo, Onion & Scent Leaf",
+          "quantity": "2 peppers + 1 small + 2 tbsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Roast yam wedges over charcoal or in a 210°C oven for 35–40 minutes until golden and tender inside.",
+        "Warm palm oil gently with sliced onion, crushed ata rodo, crayfish, scent leaf, and salt for 3 minutes; spoon over hot yam."
+      ]
+    },
+    {
+      "id": "etsako-26",
+      "title": "Unripe Plantain Porridge (Etsako Iron-Rich Pottage)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 430,
+        "protein": 19,
+        "carbs": 60,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Unripe plantain is rich in iron, potassium, and resistant starch for steady blood sugar. Wash scent leaf/ugu well and cook fish piping hot.",
+      "ingredients": [
+        {
+          "name": "Green Unripe Plantains, peeled & cubed",
+          "quantity": "4 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Smoked Mackerel & Dry Fish",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu or Scent Leaf (Efirin)",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil, Crayfish & Ata Rodo",
+          "quantity": "1/4 cup + 2 tbsp + 2 peppers",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Seasoning",
+          "quantity": "1 medium + to taste",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil cubed unripe plantain with water just covering it, chopped onion, ata rodo, crayfish, palm oil, and flaked dry fish for 18 minutes until tender.",
+        "Mash a few plantain pieces lightly to thicken the sauce, stir in smoked mackerel and ugu/scent leaf for 3 minutes, and serve warm."
+      ]
+    },
+    {
+      "id": "etsako-27",
+      "title": "Ripe Plantain & Stewed Beans (Ewa & Dodo)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 510,
+        "protein": 19,
+        "carbs": 76,
+        "fat": 15,
+        "fiber": 12
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in plant folate, iron, and fiber. Boil beans until completely soft and serve steaming hot.",
+      "ingredients": [
+        {
+          "name": "Honey or Brown Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ripe Plantains, sliced",
+          "quantity": "2 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "1 pepper + 1 hot + 1 large",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil washed beans with half the onion until very soft and creamy.",
+        "Stir in red palm oil, blended tatashe/ata rodo/onion, crayfish, and salt; simmer 10 minutes.",
+        "Pan-fry sliced ripe plantains until golden and serve alongside the beans."
+      ]
+    },
+    {
+      "id": "etsako-28",
+      "title": "Etsako Party Jollof Rice",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 625,
+        "protein": 31,
+        "carbs": 78,
+        "fat": 20,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook chicken thoroughly to 74°C+ internally and serve rice steaming hot. Refrigerate leftovers within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Thighs",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Tomatoes & Ata Rodo",
+          "quantity": "3 peppers + 4 tomatoes + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste & Vegetable Oil",
+          "quantity": "3 tbsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Thyme, Curry & Bay Leaf",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Season and boil chicken with thyme, curry, onion, and salt; reserve stock and grill chicken until golden.",
+        "Blend peppers and tomatoes; boil down until thick, then fry with sliced onion and tomato paste in oil.",
+        "Add stock, bay leaf, and rinsed rice; cover tightly with foil and steam on low heat for 25–30 minutes."
+      ]
+    },
+    {
+      "id": "etsako-29",
+      "title": "Etsako Spiced Fried Rice",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 580,
+        "protein": 28,
+        "carbs": 72,
+        "fat": 19,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use lean diced chicken breast or shrimp cooked to 74°C+ instead of large portions of liver during pregnancy.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Diced Chicken Breast",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Green Peas, Carrots & Bell Peppers",
+          "quantity": "1.5 cups diced",
+          "category": "produce"
+        },
+        {
+          "name": "Curry Powder, Thyme & Garlic",
+          "quantity": "2 tsp + 1 tsp + 2 cloves",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil & Spring Onions",
+          "quantity": "3 tbsp + 3 stalks",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Cook diced chicken with curry, thyme, garlic, and onion; reserve stock.",
+        "Boil rinsed rice in seasoned stock and extra curry powder until tender and dry.",
+        "Stir-fry mixed vegetables and chicken in hot oil, then toss rice in batches over high heat for 4 minutes."
+      ]
+    },
+    {
+      "id": "etsako-30",
+      "title": "Etsako Coconut Rice",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 575,
+        "protein": 24,
+        "carbs": 71,
+        "fat": 22,
+        "fiber": 4
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Cook shrimps or chicken thoroughly and refrigerate leftover rice within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh Coconut Milk",
+          "quantity": "2.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Chicken or Cleaned Prawns",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish, Onion & Ata Rodo",
+          "quantity": "2 tbsp + 1 medium + 1 pepper",
+          "category": "spice"
+        },
+        {
+          "name": "Carrots, Green Peas & Thyme",
+          "quantity": "1 cup + 1 tsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Bring coconut milk, 1 cup stock, crayfish, onion, ata rodo, thyme, and salt to a boil.",
+        "Add rinsed rice, cover tightly, and simmer on low heat for 20 minutes; fold in cooked protein and veggies for 5 minutes."
+      ]
+    },
+    {
+      "id": "etsako-31",
+      "title": "White Rice & Etsako Beef Pepper Stew",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 610,
+        "protein": 32,
+        "carbs": 74,
+        "fat": 20,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook beef completely tender (74°C+) and serve rice steaming hot.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Beef Cuts",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Plum Tomatoes, Tatashe & Ata Rodo",
+          "quantity": "4 tomatoes + 2 peppers + 2 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil, Curry & Thyme",
+          "quantity": "1/3 cup + 1 tsp each",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef with onion, curry, and thyme until tender; brown lightly.",
+        "Fry boiled-down tomato-pepper puree with sliced onion in oil for 15 minutes, add meat stock and beef, and simmer 10 minutes. Serve over white rice."
+      ]
+    },
+    {
+      "id": "etsako-32",
+      "title": "Local Rice & Banga Stew (Etsako Palm Nut Rice)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 630,
+        "protein": 29,
+        "carbs": 72,
+        "fat": 25,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash local rice thoroughly to remove grit, cook piping hot, and simmer banga stew with fully cooked beef and dry fish.",
+      "ingredients": [
+        {
+          "name": "Local Unpolished Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh Palm Fruit Extract (Banga)",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Beef & Dry Fish",
+          "quantity": "450 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scent Leaf (Efirin), Crayfish & Ata Rodo",
+          "quantity": "1/2 cup + 2 tbsp + 2 peppers",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil palm nut extract for 20 minutes until thick, add cooked beef, dry fish, crayfish, ata rodo, and seasoning, and simmer 12 minutes; finish with scent leaf.",
+        "Serve generously over steamed local rice."
+      ]
+    },
+    {
+      "id": "etsako-33",
+      "title": "Etsako Beans & Sweet Corn Porridge",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 455,
+        "protein": 18,
+        "carbs": 69,
+        "fat": 13,
+        "fiber": 11
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in folate, plant iron, and fiber. Boil beans until very soft.",
+      "ingredients": [
+        {
+          "name": "Honey or Brown Beans",
+          "quantity": "1.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Sweet Corn or Fresh Maize Kernels",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "1 pepper + 1 hot + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil washed beans for 35 minutes until soft.",
+        "Add corn kernels, blended pepper/onion, palm oil, crayfish, and salt; simmer 15 minutes until creamy."
+      ]
+    },
+    {
+      "id": "etsako-34",
+      "title": "Etsako Moi-Moi (Steamed Bean Pudding)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 345,
+        "protein": 21,
+        "carbs": 34,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in folate and protein. Use hard-boiled eggs (firm yolks) and cooked low-mercury fish.",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed or Honey Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Hard-Boiled Eggs & Flaked Mackerel",
+          "quantity": "3 eggs + 150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish & Vegetable/Palm Oil",
+          "quantity": "2 tbsp + 1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans with tatashe, ata rodo, onion, and warm water into a silky batter.",
+        "Whisk in oil, crayfish, and warm stock; pour into leaf wraps or ramekins with firm egg wedges and mackerel, and steam 45 minutes until set."
+      ]
+    },
+    {
+      "id": "etsako-35",
+      "title": "Etsako Akara (Crispy Bean Fritters)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 285,
+        "protein": 12,
+        "carbs": 28,
+        "fat": 14,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Fry until golden and cooked completely through the center. Pair with Pap or Garri.",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Onion & Ata Rodo",
+          "quantity": "1 medium + 2 peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Salt & Vegetable Oil (for frying)",
+          "quantity": "1 tsp + 2 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans with minimal cool water, onion, and ata rodo into a thick batter.",
+        "Beat vigorously for 4 minutes to aerate, fold in salt, and fry spoonfuls in 175°C oil until puffed and golden."
+      ]
+    },
+    {
+      "id": "etsako-36",
+      "title": "Etsako Ekuru (Steamed White Bean Cake & Pepper Sauce)",
+      "tribe": "Etsako",
+      "category": "Yam, Plantain, Rice & Bean Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 360,
+        "protein": 19,
+        "carbs": 40,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Oil-free steamed bean cake rich in folate. Steam until firm through the center.",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed Beans",
+          "quantity": "2.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "1.5 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Fried Pepper Sauce (for serving)",
+          "quantity": "1 cup",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans smoothly with cool water and beat vigorously for 5 minutes until fluffy.",
+        "Steam in leaf wraps or ramekins for 45 minutes until firm; crumble warmly and top with spicy pepper sauce."
+      ]
+    },
+    {
+      "id": "etsako-37",
+      "title": "Auchi-Style Suya (Spiced Grilled Beef Skewers)",
+      "tribe": "Etsako",
+      "category": "Street Foods & Grills",
+      "prepTime": "30 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 390,
+        "protein": 38,
+        "carbs": 8,
+        "fat": 22,
+        "fiber": 2
+      },
+      "allergens": [
+        "Peanuts"
+      ],
+      "pregnancySafetyNote": "Grill beef strips completely through to 74°C (no pink center) and wash raw onion/tomato garnishes thoroughly.",
+      "ingredients": [
+        {
+          "name": "Lean Beef Sirloin, thinly sliced",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Yaji (Groundnut Suya Spice)",
+          "quantity": "1/2 cup",
+          "category": "spice"
+        },
+        {
+          "name": "Groundnut Oil, Ginger & Garlic",
+          "quantity": "3 tbsp + 1 tsp each",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Tomatoes (garnish)",
+          "quantity": "1 onion + 2 tomatoes",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Thread beef onto soaked skewers, brush with spiced oil, and coat generously in yaji.",
+        "Grill over hot charcoal or a 230°C broiler for 15–20 minutes until charred and cooked through; serve with sliced onions and tomatoes."
+      ]
+    },
+    {
+      "id": "etsako-38",
+      "title": "Roasted Plantain (Boli) & Roasted Groundnuts",
+      "tribe": "Etsako",
+      "category": "Street Foods & Grills",
+      "prepTime": "5 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 430,
+        "protein": 13,
+        "carbs": 58,
+        "fat": 18,
+        "fiber": 6
+      },
+      "allergens": [
+        "Peanuts"
+      ],
+      "pregnancySafetyNote": "Scrape off any heavy black char before eating and pair with clean, freshly roasted groundnuts.",
+      "ingredients": [
+        {
+          "name": "Firm Ripe or Semi-Ripe Plantains",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Roasted Shelled Groundnuts",
+          "quantity": "1/2 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Palm Oil & Ata Rodo Dip (optional)",
+          "quantity": "2 tbsp + 1 pepper",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel plantains and roast over charcoal or in a 210°C oven for 20–25 minutes until golden and tender.",
+        "Serve warm with crunchy roasted groundnuts and optional spiced palm oil."
+      ]
+    },
+    {
+      "id": "etsako-39",
+      "title": "Roasted Corn & African Pear (Oka & Ube)",
+      "tribe": "Etsako",
+      "category": "Street Foods & Grills",
+      "prepTime": "5 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 320,
+        "protein": 6,
+        "carbs": 42,
+        "fat": 15,
+        "fiber": 6
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Wash ube (African pear) thoroughly before softening in hot embers or warm salted water. Rich in healthy fats and fiber.",
+      "ingredients": [
+        {
+          "name": "Fresh Sweet Corn on the Cob",
+          "quantity": "3 ears",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh African Pear (Ube)",
+          "quantity": "6 whole",
+          "category": "produce"
+        },
+        {
+          "name": "Pinch of Salt",
+          "quantity": "1/4 tsp",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Roast husked corn ears over glowing charcoal or a hot grill for 15–18 minutes, turning until golden-blistered.",
+        "Soften washed ube beside the warm embers (or soak in hot salted water for 4 minutes) until tender; serve together."
+      ]
+    },
+    {
+      "id": "etsako-40",
+      "title": "Etsako Crunchy Chin Chin",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 320,
+        "protein": 6,
+        "carbs": 46,
+        "fat": 13,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Use pasteurized milk and fry dough squares until crisp golden throughout.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "quantity": "4 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Butter, Sugar & Nutmeg",
+          "quantity": "100 g + 1/2 cup + 1 tsp",
+          "category": "dairy"
+        },
+        {
+          "name": "Evaporated Milk & Large Egg",
+          "quantity": "1/2 cup + 1 egg",
+          "category": "dairy"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rub butter into flour, sugar, and nutmeg; mix in beaten egg and milk to form a firm dough.",
+        "Roll thinly, slice into squares, and fry in medium-hot oil until golden and crunchy."
+      ]
+    },
+    {
+      "id": "etsako-41",
+      "title": "Etsako Puff-Puff (Golden Fried Dough Balls)",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 290,
+        "protein": 5,
+        "carbs": 44,
+        "fat": 11,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Fry at medium heat so the center cooks completely through without burning the outside.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "quantity": "3 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Active Dry Yeast & Sugar",
+          "quantity": "2 tsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Nutmeg, Salt & Warm Water",
+          "quantity": "1/2 tsp + 1/4 tsp + 1.75 cups",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Mix flour, yeast, sugar, nutmeg, salt, and warm water into a smooth batter; rise 1 hour until bubbly.",
+        "Scoop round balls into 175°C oil and fry 4–5 minutes until golden-brown and cooked through."
+      ]
+    },
+    {
+      "id": "etsako-42",
+      "title": "Nigerian Rock Buns (Crunchy Fried Dough)",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 330,
+        "protein": 6,
+        "carbs": 47,
+        "fat": 13,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Fry on medium heat for 6–7 minutes so the dense center cooks all the way through.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour & Baking Powder",
+          "quantity": "3 cups + 2 tsp",
+          "category": "grain"
+        },
+        {
+          "name": "Butter, Sugar & Nutmeg",
+          "quantity": "80 g + 1/2 cup + 1/2 tsp",
+          "category": "dairy"
+        },
+        {
+          "name": "Large Egg & Milk",
+          "quantity": "1 egg + 1/2 cup",
+          "category": "dairy"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rub butter into flour, baking powder, sugar, and nutmeg; stir in beaten egg and milk into a stiff, craggy dough.",
+        "Drop rough balls into medium-hot oil and fry 6–7 minutes until golden, cracked, and cooked inside."
+      ]
+    },
+    {
+      "id": "etsako-43",
+      "title": "Fried Yam & Etsako Pepper Sauce",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 450,
+        "protein": 7,
+        "carbs": 64,
+        "fat": 19,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook yam until tender inside and crisp outside; ensure pepper sauce is fried piping hot.",
+      "ingredients": [
+        {
+          "name": "White Yam, cut into sticks",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "2 peppers + 2 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil & Salt",
+          "quantity": "1.5 cups + 1 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Soak yam sticks briefly in salted water, drain, and deep-fry until golden-crisp.",
+        "Fry blended tatashe, ata rodo, and sliced onion in 3 tbsp oil for 10 minutes and serve hot alongside yam."
+      ]
+    },
+    {
+      "id": "etsako-44",
+      "title": "Etsako Kuli-Kuli & Roasted Groundnut Crunch",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 290,
+        "protein": 16,
+        "carbs": 11,
+        "fat": 21,
+        "fiber": 3
+      },
+      "allergens": [
+        "Peanuts"
+      ],
+      "pregnancySafetyNote": "Use clean, mold-free roasted peanuts and fry in fresh extracted peanut oil until crisp.",
+      "ingredients": [
+        {
+          "name": "Roasted Peeled Groundnuts",
+          "quantity": "3 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ground Ginger, Chili & Salt",
+          "quantity": "1 tsp + 1/2 tsp + 1/2 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Hot Water",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Grind roasted groundnuts into a smooth paste, knead with spices and hot water until oil separates.",
+        "Shape defatted paste into rings or sticks and fry in the extracted oil for 6–8 minutes until crisp."
+      ]
+    },
+    {
+      "id": "etsako-45",
+      "title": "Crispy Plantain Chips (Ipekere)",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "10 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 260,
+        "protein": 2,
+        "carbs": 38,
+        "fat": 12,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Fry in clean oil until crisp and drain well on paper towels.",
+      "ingredients": [
+        {
+          "name": "Unripe or Semi-Ripe Plantains",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Pinch of Salt & Vegetable Oil",
+          "quantity": "1/2 tsp + 2 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel plantains and slice paper-thin with a mandoline or sharp knife; toss lightly with salt.",
+        "Deep-fry in 175°C oil in small batches for 3–4 minutes until crisp and pale gold; drain and cool."
+      ]
+    },
+    {
+      "id": "etsako-46",
+      "title": "Nigerian Beef Meat Pie",
+      "tribe": "Etsako",
+      "category": "Snacks & Street Food",
+      "prepTime": "30 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 390,
+        "protein": 14,
+        "carbs": 38,
+        "fat": 20,
+        "fiber": 3
+      },
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Cook minced beef filling completely through (74°C+) before filling pastry, and bake pies until golden and steaming hot.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour & Cold Butter",
+          "quantity": "3.5 cups + 180 g",
+          "category": "grain"
+        },
+        {
+          "name": "Minced Beef, Diced Potato & Carrot",
+          "quantity": "300 g + 1 potato + 1 carrot",
+          "category": "protein"
+        },
+        {
+          "name": "Onion, Thyme, Curry & Egg (wash)",
+          "quantity": "1 onion + 1/2 tsp each + 1 egg",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Sauté onion, minced beef, diced potato, carrot, thyme, and curry until cooked through; thicken slightly with 1 tbsp flour and cool.",
+        "Rub cold butter into flour with a pinch of salt and bind with cold water into flaky shortcrust dough.",
+        "Roll, cut circles, fill with beef mixture, crimp edges, brush with beaten egg, and bake at 180°C for 28–30 minutes until golden."
+      ]
+    },
+    {
+      "id": "etsako-47",
+      "title": "Etsako Spiced Kunun Zaki",
+      "tribe": "Etsako",
+      "category": "Drinks & Dairy",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 190,
+        "protein": 4,
+        "carbs": 40,
+        "fat": 2,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use clean potable water, scald base with full boiling water (100°C), and refrigerate promptly.",
+      "ingredients": [
+        {
+          "name": "Soaked Millet Grains",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Sweet Potato, Ginger & Cloves",
+          "quantity": "1 small + 25 g + 5 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Clean Water & Sweetener",
+          "quantity": "8 cups + to taste",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked millet with peeled sweet potato, ginger, and cloves; sieve cleanly with water.",
+        "Scald 2/3 of the liquid with boiling water until thick, cool until lukewarm, stir in remaining 1/3, rest 2 hours, and chill."
+      ]
+    },
+    {
+      "id": "etsako-48",
+      "title": "Etsako Spiced Zobo Cooler",
+      "tribe": "Etsako",
+      "category": "Drinks & Dairy",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 105,
+        "protein": 1,
+        "carbs": 26,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Note: Concentrated hibiscus tea (zobo) is best kept to small occasional servings or avoided in early pregnancy unless cleared by your clinician.",
+      "ingredients": [
+        {
+          "name": "Dried Hibiscus Petals (Zobo)",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ripe Pineapple Chunks & Peels",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger, Cloves & Clean Water",
+          "quantity": "30 g + 6 cloves + 8 cups",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Rinse hibiscus petals briefly, then boil with pineapple, ginger, and cloves in 8 cups water for 18 minutes.",
+        "Cool completely, strain cleanly, sweeten lightly if desired, and serve chilled."
+      ]
+    },
+    {
+      "id": "etsako-49",
+      "title": "Etsako Tiger Nut, Coconut & Date Drink",
+      "tribe": "Etsako",
+      "category": "Drinks & Dairy",
+      "prepTime": "20 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 245,
+        "protein": 4,
+        "carbs": 33,
+        "fat": 12,
+        "fiber": 5
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)"
+      ],
+      "pregnancySafetyNote": "Dairy-free, naturally sweet, and potassium-rich. Wash tiger nuts and dates thoroughly in clean potable water and refrigerate.",
+      "ingredients": [
+        {
+          "name": "Soaked Tiger Nuts",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Coconut Meat & Pitted Dates",
+          "quantity": "1/2 cup + 3/4 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger & Chilled Filtered Water",
+          "quantity": "1 tbsp + 5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked tiger nuts, diced coconut, pitted dates, and ginger with chilled water until smooth.",
+        "Squeeze firmly through a clean muslin cloth, bottle, and serve chilled within 48 hours."
+      ]
+    },
+    {
+      "id": "etsako-50",
+      "title": "Etsako Fresh Tropical Fruit & Ginger Punch",
+      "tribe": "Etsako",
+      "category": "Drinks & Dairy",
+      "prepTime": "15 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 120,
+        "protein": 1,
+        "carbs": 29,
+        "fat": 0,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Alcohol-free, vitamin-C rich refreshment. Wash pineapple, watermelon, and orange skins thoroughly before peeling and blending.",
+      "ingredients": [
+        {
+          "name": "Ripe Pineapple & Watermelon, cubed",
+          "quantity": "2 cups each",
+          "category": "produce"
+        },
+        {
+          "name": "Freshly Squeezed Orange Juice",
+          "quantity": "1 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Peeled Ginger & Mint Leaves",
+          "quantity": "15 g + 6 leaves",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Blend pineapple, watermelon, and peeled ginger until smooth, then strain cleanly.",
+        "Stir in fresh orange juice, serve over ice, and garnish with washed mint leaves."
+      ]
+    }
+  ]
+}
