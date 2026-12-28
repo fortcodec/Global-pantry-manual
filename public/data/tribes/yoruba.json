@@ -1,0 +1,2268 @@
+{
+  "version": "2.3.0",
+  "tribe": "Yoruba",
+  "region": "South-Western Nigeria",
+  "count": 50,
+  "updatedAt": "2026-12-28T10:12:34.951Z",
+  "recipes": [
+    {
+      "id": "yoruba-amala-elubo",
+      "title": "Amala Dudu (Yam Flour Swallow)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "5 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 330,
+        "protein": 5,
+        "carbs": 74,
+        "fat": 1,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Naturally gluten-free and easy to digest. Cook thoroughly with boiling water until smooth, glossy, and steaming hot.",
+      "ingredients": [
+        {
+          "name": "Yam Flour (Elubo Isu)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 3 cups of water to a rolling boil in a heavy-bottomed pot.",
+        "Reduce heat to low and sprinkle in the elubo slowly while whisking briskly with an orogun (wooden turning stick) so no lumps form.",
+        "Press and turn the amala firmly against the sides of the pot until dark, smooth, and elastic.",
+        "Pour the remaining 1/2 cup hot water around the edges, cover tightly, and steam on low heat for 4 minutes.",
+        "Turn vigorously once more until silky and serve hot with Abula (Ewedu & Gbegiri) or Efo Riro."
+      ]
+    },
+    {
+      "id": "yoruba-iyan-pounded-yam",
+      "title": "Iyan (Yoruba Pounded Yam)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 360,
+        "protein": 5,
+        "carbs": 84,
+        "fat": 0,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Boil white yam completely tender before pounding. Naturally gluten-free and rich in potassium.",
+      "ingredients": [
+        {
+          "name": "White Puna Yam (Isu)",
+          "quantity": "1 kg peeled & cubed",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "4 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel yam, slice into even chunks, rinse cleanly, and boil covered until a fork slides through effortlessly.",
+        "Reserve 1/2 cup of the hot yam cooking water.",
+        "Transfer hot yam into a clean mortar and pound steadily until smooth, stretchy, and lump-free, adding splashes of reserved hot water as needed.",
+        "Mould into neat warm wraps and serve with Efo Elegusi or Efo Riro."
+      ]
+    },
+    {
+      "id": "yoruba-eba-garri",
+      "title": "Eba (Ijebu or Yellow Garri Swallow)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 350,
+        "protein": 2,
+        "carbs": 82,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use clean, well-dried garri and full boiling water (100°C) so the starch swells and cooks safely.",
+      "ingredients": [
+        {
+          "name": "Ijebu White Garri (or Yellow Palm-Oil Garri)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Boiling Water",
+          "quantity": "2.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring water to a rolling boil.",
+        "Pour 2 cups boiling water into a heatproof bowl and sprinkle in garri evenly until absorbed.",
+        "Cover for 1 minute to steam, then stir and fold briskly with a wooden spoon until smooth and firm. Serve hot with Ila Alasepo or Efo Riro."
+      ]
+    },
+    {
+      "id": "yoruba-lafun",
+      "title": "Lafun (White Cassava Flour Swallow)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "5 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 335,
+        "protein": 2,
+        "carbs": 80,
+        "fat": 0,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook cassava flour thoroughly until translucent, smooth, and steaming hot throughout. Never consume undercooked cassava.",
+      "ingredients": [
+        {
+          "name": "Fine Cassava Flour (Lafun)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 3 cups of water to a brisk boil in a pot.",
+        "Lower heat and sprinkle in lafun gradually while stirring vigorously with an orogun to prevent lumps.",
+        "Add remaining 1/2 cup hot water, cover, and steam on low heat for 4–5 minutes.",
+        "Turn smoothly until cohesive and serve hot with Ewedu and Gbegiri."
+      ]
+    },
+    {
+      "id": "yoruba-semolina-swallow",
+      "title": "Semolina Swallow (Smooth Semo)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "10 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 335,
+        "protein": 10,
+        "carbs": 70,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Contains wheat gluten. Steam thoroughly until smooth and elastic.",
+      "ingredients": [
+        {
+          "name": "Fine Semolina Flour",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water (divided)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil 2 cups of water in a saucepan.",
+        "Mix 1/2 cup semolina with 1/2 cup cool water into a smooth slurry and stir into the boiling water.",
+        "Sprinkle in the remaining semolina slowly while stirring firmly, add a splash of hot water, cover for 3 minutes, and beat smooth."
+      ]
+    },
+    {
+      "id": "yoruba-tuwo-shinkafa",
+      "title": "Tuwo Shinkafa (Yoruba Soft Rice Swallow)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "10 mins",
+      "cookTime": "28 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 340,
+        "protein": 6,
+        "carbs": 74,
+        "fat": 1,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook rice until very soft and piping hot. Refrigerate any leftovers within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Short-Grain Soft Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rinse short-grain rice well and boil in 4.5 cups water until very soft and mushy.",
+        "Mash vigorously with a wooden turning stick until smooth and stretchy, adding a splash of hot water if needed.",
+        "Cover for 2 minutes on low heat, mould into warm balls, and serve with Obe Ata or Ewedu."
+      ]
+    },
+    {
+      "id": "yoruba-ewedu-soup",
+      "title": "Ewedu (Silky Jute Leaf Soup)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 75,
+        "protein": 4,
+        "carbs": 10,
+        "fat": 2,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash ewedu leaves thoroughly in clean water. Omit or use only a tiny pinch of kaun (potash) during pregnancy to keep sodium low.",
+      "ingredients": [
+        {
+          "name": "Fresh Ewedu (Jute) Leaves, picked",
+          "quantity": "4 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Iru (Locust Beans)",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Clean Water & Salt",
+          "quantity": "1.5 cups + 1/2 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Pick ewedu leaves cleanly off the stems and wash in two changes of water.",
+        "Bring 1.5 cups water to a boil with iru; add ewedu leaves and boil for 5–6 minutes until very soft.",
+        "Mash vigorously with an ijabe (traditional broom whisk) or pulse briefly in a blender until silky and drawing.",
+        "Return to low heat for 2 minutes with crayfish and salt (do not cover tightly so it stays vibrant green). Serve with Gbegiri and Amala."
+      ]
+    },
+    {
+      "id": "yoruba-gbegiri-soup",
+      "title": "Gbegiri (Velvety Honey Bean Soup)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 290,
+        "protein": 14,
+        "carbs": 32,
+        "fat": 12,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in plant folate and protein. Boil peeled beans until completely soft and simmer palm oil and iru thoroughly.",
+      "ingredients": [
+        {
+          "name": "Peeled Honey or Black-Eyed Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/4 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Iru (Locust Beans)",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "1.5 tbsp + 1 pepper",
+          "category": "spice"
+        },
+        {
+          "name": "Seasoning & Salt",
+          "quantity": "to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Soak and peel beans (or use pre-peeled beans), then boil in generous water until completely soft and mushy.",
+        "Mash with a wooden spoon or blend until velvety smooth.",
+        "Return to low heat, stir in red palm oil, iru, crayfish, crushed ata rodo, and seasoning.",
+        "Simmer gently for 8–10 minutes, stirring occasionally so it does not stick. Serve warm alongside Ewedu and Obe Ata."
+      ]
+    },
+    {
+      "id": "yoruba-abula-combo",
+      "title": "Abula (Amala, Ewedu, Gbegiri & Bukka Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "30 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 640,
+        "protein": 34,
+        "carbs": 84,
+        "fat": 19,
+        "fiber": 10
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Balanced combination of folate-rich beans, greens, and protein. Ensure assorted beef, ponmo, and fish in the bukka stew are cooked steaming hot.",
+      "ingredients": [
+        {
+          "name": "Yam Flour (Elubo) for Amala",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Prepared Gbegiri & Ewedu Soups",
+          "quantity": "1 cup each",
+          "category": "legume"
+        },
+        {
+          "name": "Assorted Beef, Ponmo & Dry Fish",
+          "quantity": "400 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Shombo, Ata Rodo & Tomatoes",
+          "quantity": "3 peppers + 2 tomatoes",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Iru",
+          "quantity": "1/3 cup + 1 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Prepare rich bukka pepper stew by frying blended tatashe, shombo, ata rodo, tomatoes, and iru in palm oil, then simmering with cooked beef, ponmo, and dry fish.",
+        "Warm your velvety Gbegiri and silky Ewedu in separate small pots.",
+        "Turn hot Amala from elubo until smooth and glossy.",
+        "Plate Amala in a wide bowl, ladle Gbegiri first, top with Ewedu, and crown with hot bukka stew and meats."
+      ]
+    },
+    {
+      "id": "yoruba-efo-riro",
+      "title": "Efo Riro (Yoruba Spinach & Iru Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 440,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 30,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in iron and vitamin C. Wash efo shoko/tete thoroughly in salted water and cook assorted beef, ponmo, and dry fish piping hot.",
+      "ingredients": [
+        {
+          "name": "Efo Shoko or Tete (Spinach), chopped",
+          "quantity": "600 g washed",
+          "category": "produce"
+        },
+        {
+          "name": "Tatashe, Bawa (Shombo) & Ata Rodo",
+          "quantity": "3 tatashe + 2 shombo + 2 ata rodo",
+          "category": "produce"
+        },
+        {
+          "name": "Assorted Beef, Ponmo & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Iru (Locust Beans) & Crayfish",
+          "quantity": "1.5 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil & Red Onion",
+          "quantity": "1/2 cup + 1 large",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blanch washed efo briefly in hot water for 1 minute, drain, and squeeze gently.",
+        "Cook seasoned beef and ponmo with onion until tender; clean and flake dry fish.",
+        "Coarsely blend tatashe, shombo, ata rodo, and half the onion.",
+        "Heat palm oil, fry sliced onion and iru for 2 minutes, then pour in the chunky pepper mix and simmer 12 minutes until reduced.",
+        "Add cooked meats, dry fish, crayfish, and a splash of stock; fold in squeezed efo for 3 minutes. Serve with Iyan or White Rice."
+      ]
+    },
+    {
+      "id": "yoruba-efo-elegusi",
+      "title": "Efo Elegusi (Egusi with Efo Shoko & Iru)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 545,
+        "protein": 32,
+        "carbs": 15,
+        "fat": 40,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use fresh, mold-free ground egusi, wash greens thoroughly, and cook all beef, ponmo, and dry fish completely through.",
+      "ingredients": [
+        {
+          "name": "Ground Egusi (Melon Seeds)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Efo Shoko or Ugwu Leaves",
+          "quantity": "3 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Assorted Beef, Ponmo & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "2 peppers + 2 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Iru (Locust Beans), Crayfish & Palm Oil",
+          "quantity": "1 tbsp + 3 tbsp + 1/2 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil beef and ponmo until tender, reserving 2 cups stock.",
+        "Mix ground egusi with minced onion and warm stock into a thick paste.",
+        "Heat palm oil, sauté iru and blended tatashe/ata rodo for 10 minutes.",
+        "Scoop egusi paste into the simmering pepper base, cover for 6 minutes to form curds, then add stock, meats, dry fish, and crayfish.",
+        "Simmer 10 minutes and fold in efo shoko or ugwu for 3 minutes. Serve with Iyan or Eba."
+      ]
+    },
+    {
+      "id": "yoruba-ila-alasepo",
+      "title": "Ila Alasepo (One-Pot Yoruba Okra Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 420,
+        "protein": 31,
+        "carbs": 15,
+        "fat": 26,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Packed with folate and fiber. Cook seafood (prawns/mackerel) and beef thoroughly until opaque and steaming hot.",
+      "ingredients": [
+        {
+          "name": "Fresh Okra (Ila), finely chopped",
+          "quantity": "400 g",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Ponmo & Smoked Mackerel",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugwu or Efo Leaves",
+          "quantity": "1.5 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Iru, Crayfish & Red Palm Oil",
+          "quantity": "1 tbsp + 2.5 tbsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe & Ata Rodo",
+          "quantity": "1 bell + 2 hot",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned beef and ponmo until tender; reserve 2.5 cups stock.",
+        "Warm palm oil in a pot, sauté iru and blended tatashe/ata rodo for 8 minutes.",
+        "Add meat stock, cooked meats, flaked mackerel, and crayfish; bring to a gentle boil.",
+        "Stir in chopped okra and cook uncovered for 5–6 minutes until bright green and viscous; fold in ugwu for 2 minutes. Serve with Amala or Eba."
+      ]
+    },
+    {
+      "id": "yoruba-ayamase-ofada-stew",
+      "title": "Ayamase (Designer Green Pepper Ofada Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 560,
+        "protein": 33,
+        "carbs": 12,
+        "fat": 43,
+        "fiber": 3
+      },
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Ensure bleached palm oil is cooled before adding peppers for kitchen safety. Cook assorted meats and boiled eggs completely firm and piping hot.",
+      "ingredients": [
+        {
+          "name": "Green Tatashe & Green Ata Rodo",
+          "quantity": "6 bell + 6 hot green peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Assorted Beef, Ponmo & Shaki (Tripe)",
+          "quantity": "600 g boiled tender",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil (bleached gently)",
+          "quantity": "3/4 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Iru (Locust Beans) & Crayfish",
+          "quantity": "2 tbsp + 2 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Hard-Boiled Eggs (optional)",
+          "quantity": "3 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Red Onion",
+          "quantity": "2 medium",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Coarsely blend green bell peppers, green ata rodo, and 1 onion, then boil in a dry pot for 15 minutes until excess water evaporates.",
+        "Bleach palm oil gently in a covered pot over medium heat until clear amber (avoid overheating), then let cool slightly.",
+        "Sauté sliced onion and iru in the oil for 3 minutes, pour in the reduced green pepper mix, and fry slowly for 15 minutes.",
+        "Stir in cooked assorted meats, crayfish, and peeled hard-boiled eggs; simmer 8 minutes until rich oil floats. Serve with Ofada Rice."
+      ]
+    },
+    {
+      "id": "yoruba-obe-ata-dindin",
+      "title": "Obe Ata Dindin (Classic Fried Pepper Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 470,
+        "protein": 31,
+        "carbs": 14,
+        "fat": 33,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook beef or chicken completely through (74°C+) and simmer stew until rich oil separates cleanly.",
+      "ingredients": [
+        {
+          "name": "Tatashe, Shombo & Ata Rodo",
+          "quantity": "4 tatashe + 3 shombo + 2 ata rodo",
+          "category": "produce"
+        },
+        {
+          "name": "Plum Tomatoes & Red Onion",
+          "quantity": "4 tomatoes + 2 onions",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Chicken or Fried Fish",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil or Vegetable Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Iru (optional) & Seasoning",
+          "quantity": "1 tbsp + to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Blend tatashe, shombo, ata rodo, tomatoes, and 1 onion until smooth, then boil down in a pot until thick.",
+        "Cook seasoned meat until tender and brown lightly.",
+        "Heat oil, sauté remaining sliced onion (and iru if using), pour in the boiled pepper mix, and fry on medium-low heat for 20 minutes until sweet and glossy.",
+        "Add meat stock and browned meat, simmer 10 minutes, and serve over White Rice, Boiled Yam, or Amala."
+      ]
+    },
+    {
+      "id": "yoruba-ewa-agoyin",
+      "title": "Ewa Agoyin & Caramelized Pepper Sauce",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "65 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 495,
+        "protein": 19,
+        "carbs": 64,
+        "fat": 18,
+        "fiber": 13
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Rich in plant protein, iron, and folate. Cook beans until ultra-soft and mashed, and pair with Agege bread or fried plantain.",
+      "ingredients": [
+        {
+          "name": "Honey or Black-Eyed Beans (Ewa)",
+          "quantity": "2.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Dried Chili Peppers (Atarodo/Sombo dried)",
+          "quantity": "1 cup soaked",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onions",
+          "quantity": "2 large thinly sliced",
+          "category": "produce"
+        },
+        {
+          "name": "Salt & Seasoning",
+          "quantity": "to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Boil washed beans in generous water for 50–60 minutes until very soft, then mash coarsely with a wooden spoon and season with salt.",
+        "Coarsely blend soaked dried chili peppers and 1/2 onion.",
+        "Heat palm oil in a skillet, add sliced onions, and fry slowly on medium-low heat until deeply caramelized and dark brown (do not burn).",
+        "Pour in the blended dried pepper paste and fry gently for 12–15 minutes until dark, aromatic, and rich. Spoon generously over hot mashed beans."
+      ]
+    },
+    {
+      "id": "yoruba-assorted-pepper-soup",
+      "title": "Assorted Meat Pepper Soup (Obe Ata Pepper Soup)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 330,
+        "protein": 36,
+        "carbs": 4,
+        "fat": 18,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Clean tripe (shaki) and assorted cuts thoroughly and cook until completely tender and steaming hot throughout.",
+      "ingredients": [
+        {
+          "name": "Beef, Shaki (Tripe) & Cow Leg",
+          "quantity": "700 g cut small",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Pepper Soup Spice",
+          "quantity": "2 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Efirin)",
+          "quantity": "1/2 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo, Ginger & Onion",
+          "quantity": "2 peppers + 1 tbsp + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash assorted meats thoroughly and boil with chopped onion, ginger, and salt until tender.",
+        "Add pepper soup spice, crushed ata rodo, and seasoning; simmer for 15 minutes until deeply aromatic.",
+        "Fold in fresh efirin (scent leaf) for 2 minutes and serve piping hot."
+      ]
+    },
+    {
+      "id": "yoruba-ofada-rice-ayamase",
+      "title": "Ofada Rice & Ayamase Combo",
+      "tribe": "Yoruba",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 640,
+        "protein": 32,
+        "carbs": 74,
+        "fat": 24,
+        "fiber": 5
+      },
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Unpolished Ofada rice provides extra B-vitamins and fiber. Wash thoroughly to remove grit, cook piping hot, and pair with fully cooked meats and firm boiled egg.",
+      "ingredients": [
+        {
+          "name": "Local Unpolished Ofada Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Prepared Ayamase Designer Stew",
+          "quantity": "2 cups",
+          "category": "protein"
+        },
+        {
+          "name": "Ripe Fried Plantain (Dodo)",
+          "quantity": "1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Hard-Boiled Eggs",
+          "quantity": "2 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Washed Ewe Eran (Uma) Leaves (optional)",
+          "quantity": "4 leaves",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Pick and wash Ofada rice thoroughly in several changes of water to remove any stones or dust.",
+        "Boil in salted water for 25–30 minutes until tender and chewy-soft; drain excess water if needed and rest covered.",
+        "Serve hot in lined leaf wraps or bowls alongside rich Ayamase stew, sweet fried dodo, and firm boiled eggs."
+      ]
+    },
+    {
+      "id": "yoruba-party-jollof",
+      "title": "Lagos Party Jollof Rice (Smoky Firewood Style)",
+      "tribe": "Yoruba",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 635,
+        "protein": 33,
+        "carbs": 78,
+        "fat": 21,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Ensure grilled chicken reaches 74°C+ internally and eat rice steaming hot. Refrigerate leftovers within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Thighs or Drumsticks",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Shombo, Tomatoes & Ata Rodo",
+          "quantity": "3 tatashe + 2 shombo + 3 tomatoes + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste & Vegetable Oil",
+          "quantity": "3 tbsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Thyme, Curry, Ginger, Garlic & Bay Leaf",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Season and boil chicken with thyme, curry, ginger, garlic, and onion; reserve stock and grill or roast chicken until golden.",
+        "Blend peppers and tomatoes; boil down until thick.",
+        "Fry sliced onion and tomato paste in oil for 5 minutes, add reduced pepper base, spices, bay leaf, and stock.",
+        "Stir in rinsed rice, seal tightly with foil and lid, and steam on low heat for 30 minutes, finishing briefly on medium heat for classic smoky party aroma."
+      ]
+    },
+    {
+      "id": "yoruba-fried-rice",
+      "title": "Yoruba Party Fried Rice",
+      "tribe": "Yoruba",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 580,
+        "protein": 28,
+        "carbs": 72,
+        "fat": 19,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use lean diced chicken breast or shrimp cooked to 74°C+ instead of large portions of liver during pregnancy.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Diced Chicken Breast (or Cow Liver)",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Green Peas, Carrots, Sweet Corn & Runner Beans",
+          "quantity": "1.5 cups diced",
+          "category": "produce"
+        },
+        {
+          "name": "Curry Powder, Thyme & Garlic",
+          "quantity": "2 tsp + 1 tsp + 2 cloves",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil & Spring Onions",
+          "quantity": "3 tbsp + 3 stalks",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned diced chicken with curry and thyme; reserve the stock.",
+        "Boil rinsed rice in seasoned stock and extra curry powder until tender and dry.",
+        "Stir-fry mixed vegetables and chicken in hot oil for 4 minutes.",
+        "Toss rice in batches over high heat for 4 minutes until bouncy and fragrant; finish with spring onions."
+      ]
+    },
+    {
+      "id": "yoruba-coconut-rice",
+      "title": "Yoruba Coconut Rice (Iresi Agbon)",
+      "tribe": "Yoruba",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 575,
+        "protein": 24,
+        "carbs": 71,
+        "fat": 22,
+        "fiber": 4
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Cook shrimps or chicken completely through and refrigerate any leftover rice promptly.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh Coconut Milk",
+          "quantity": "2.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Cleaned Prawns or Chicken",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish, Onion & Ata Rodo",
+          "quantity": "2 tbsp + 1 medium + 1 pepper",
+          "category": "spice"
+        },
+        {
+          "name": "Carrots, Green Peas & Thyme",
+          "quantity": "1 cup + 1 tsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Bring coconut milk, 1 cup stock, crayfish, chopped onion, ata rodo, thyme, and salt to a boil.",
+        "Add rinsed rice, cover tightly, and simmer on low heat for 20 minutes.",
+        "Fold in cooked prawns/chicken, carrots, and peas for the final 5 minutes until fluffy."
+      ]
+    },
+    {
+      "id": "yoruba-asaro-yam-pottage",
+      "title": "Asaro (Rich Yoruba Yam Pottage)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 480,
+        "protein": 15,
+        "carbs": 72,
+        "fat": 16,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash efo/ugwu leaves thoroughly and cook smoked mackerel or dry fish steaming hot.",
+      "ingredients": [
+        {
+          "name": "White Yam (Isu), peeled & cubed",
+          "quantity": "700 g",
+          "category": "grain"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Smoked Mackerel & Ground Crayfish",
+          "quantity": "150 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Efo Shoko or Ugwu Leaves",
+          "quantity": "1.5 cups chopped",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Place cubed yam in a pot with water just covering it, add blended tatashe/ata rodo/onion, palm oil, crayfish, and seasoning.",
+        "Boil covered for 20 minutes until yam is very soft.",
+        "Mash about a third of the yam cubes lightly to create a creamy, rich pottage.",
+        "Fold in flaked smoked mackerel and chopped efo for 3 minutes before serving."
+      ]
+    },
+    {
+      "id": "yoruba-ekuru-steamed-beans",
+      "title": "Ekuru (Steamed White Bean Cake & Pepper Sauce)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 360,
+        "protein": 19,
+        "carbs": 40,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Oil-free steamed bean cake rich in folate and plant protein. Steam until firm and crumbly-soft through the center.",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed or Honey Beans",
+          "quantity": "2.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "1.5 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Prepared Obe Ata Pepper Sauce (for serving)",
+          "quantity": "1 cup",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Soak peeled beans for 20 minutes and blend smoothly with cool water.",
+        "Beat the plain white bean batter vigorously for 5 minutes until light, airy, and doubled in volume.",
+        "Scoop into washed banana leaves or greased ramekins and steam over boiling water for 45 minutes until firm.",
+        "Crumble warmly onto a plate and drizzle generously with spicy fried Obe Ata sauce."
+      ]
+    },
+    {
+      "id": "yoruba-moin-moin-elewe",
+      "title": "Moin-Moin Elewe (Leaf-Wrapped Bean Pudding)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 345,
+        "protein": 21,
+        "carbs": 34,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in folate and iron. Use fully hard-boiled eggs (firm yolks) and cooked low-mercury fish like mackerel.",
+      "ingredients": [
+        {
+          "name": "Peeled Honey or Black-Eyed Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 1 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Hard-Boiled Eggs & Flaked Mackerel",
+          "quantity": "3 eggs + 150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish & Warm Stock",
+          "quantity": "2 tbsp + 1 cup",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans with tatashe, ata rodo, onion, and warm water into a silky batter.",
+        "Whisk in oil, crayfish, and warm seasoned stock.",
+        "Ladle into washed ewe eran (uma) leaves or ramekins, add firm boiled egg wedges and flaked mackerel, and steam 45 minutes until set."
+      ]
+    },
+    {
+      "id": "yoruba-akara-elepo",
+      "title": "Akara Elepo (Crispy Yoruba Bean Fritters)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 285,
+        "protein": 12,
+        "carbs": 28,
+        "fat": 14,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Fry until golden and cooked completely through the center. Pair with steaming Ogi (pap) or Agege bread.",
+      "ingredients": [
+        {
+          "name": "Peeled Honey or Black-Eyed Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Onion & Ata Rodo",
+          "quantity": "1 medium + 2 peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Salt",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable or Palm Oil (for frying)",
+          "quantity": "2 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans with minimal cool water, onion, and ata rodo into a thick batter.",
+        "Beat vigorously for 4 minutes to trap air, then fold in salt.",
+        "Fry spoonfuls in 175°C oil for 4–5 minutes until puffed and golden. Drain well and serve hot."
+      ]
+    },
+    {
+      "id": "yoruba-ikokore-ijebu",
+      "title": "Ikokore (Ijebu Water Yam Pottage)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 445,
+        "protein": 22,
+        "carbs": 58,
+        "fat": 15,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Gentle on digestion. Cook dry fish, beef, and grated water yam dumplings thoroughly until piping hot.",
+      "ingredients": [
+        {
+          "name": "Water Yam (Isu Ewura), peeled & grated",
+          "quantity": "650 g",
+          "category": "grain"
+        },
+        {
+          "name": "Dry Catfish, Smoked Mackerel & Beef",
+          "quantity": "350 g combined",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 hot + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Grate peeled water yam finely and season lightly with salt and crayfish.",
+        "Bring 2.5 cups seasoned meat stock to a boil with palm oil, blended tatashe/ata rodo/onion, cooked beef, and flaked dry fish.",
+        "Drop spoonfuls of grated water yam into the simmering broth; cover and cook 15 minutes without stirring early so soft lumps set.",
+        "Gently swirl in smoked mackerel for 5 minutes and serve warm."
+      ]
+    },
+    {
+      "id": "yoruba-adalu-beans-corn",
+      "title": "Adalu (Yoruba Beans & Sweet Corn Porridge)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 455,
+        "protein": 18,
+        "carbs": 69,
+        "fat": 13,
+        "fiber": 11
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in folate, fiber, and plant protein. Boil beans until very soft and simmer corn kernels completely tender.",
+      "ingredients": [
+        {
+          "name": "Honey or Brown Beans (Ewa)",
+          "quantity": "1.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Sweet Corn or Fresh Maize Kernels",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "1 pepper + 1 hot + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil washed beans in water for 35 minutes until soft.",
+        "Add corn kernels, blended tatashe/ata rodo/onion, red palm oil, crayfish, and salt.",
+        "Simmer covered on medium-low heat for 15 minutes until creamy and thick. Serve warm with Dodo."
+      ]
+    },
+    {
+      "id": "yoruba-gizdodo",
+      "title": "Gizdodo (Peppered Chicken Gizzard & Fried Plantain)",
+      "tribe": "Yoruba",
+      "category": "Street Foods & Grills",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 510,
+        "protein": 28,
+        "carbs": 50,
+        "fat": 23,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Clean gizzards thoroughly and boil until completely tender, then fry and toss steaming hot in the pepper sauce.",
+      "ingredients": [
+        {
+          "name": "Cleaned Chicken Gizzards",
+          "quantity": "450 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ripe Plantains, cubed",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Tatashe, Shombo, Ata Rodo & Onion",
+          "quantity": "2 tatashe + 2 shombo + 1 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Green & Red Bell Peppers (diced)",
+          "quantity": "1 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil & Thyme",
+          "quantity": "1/2 cup + 1 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil cleaned gizzards with onion, thyme, garlic, and seasoning for 25 minutes until tender, then dice and pan-fry lightly.",
+        "Fry cubed ripe plantains (dodo) in hot oil until golden; drain.",
+        "Fry blended tatashe, shombo, and ata rodo in 3 tbsp oil for 10 minutes, then toss in gizzards, dodo, and crisp diced bell peppers for 3 minutes."
+      ]
+    },
+    {
+      "id": "yoruba-ewa-riro-dodo",
+      "title": "Ewa Riro & Dodo (Stewed Honey Beans & Fried Plantain)",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 515,
+        "protein": 19,
+        "carbs": 76,
+        "fat": 16,
+        "fiber": 12
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in plant iron and folate. Cook beans completely soft and serve steaming hot.",
+      "ingredients": [
+        {
+          "name": "Honey Beans (Ewa Oloyin)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ripe Plantains (Dodo), sliced",
+          "quantity": "2 large",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "1 pepper + 1 hot + 1 large",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil picked honey beans with half the chopped onion until very soft and creamy.",
+        "Stir in red palm oil, blended tatashe/ata rodo/onion, crayfish, and salt; simmer 10 minutes until thick.",
+        "Pan-fry sliced ripe plantains until golden and serve alongside steaming beans."
+      ]
+    },
+    {
+      "id": "yoruba-puff-puff",
+      "title": "Yoruba Puff-Puff (Golden Spiced Dough Balls)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 290,
+        "protein": 5,
+        "carbs": 44,
+        "fat": 11,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Fry in clean oil at medium heat so the center cooks completely through without burning the outside.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "quantity": "3 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Active Dry Yeast & Sugar",
+          "quantity": "2 tsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Grated Nutmeg & Pinch of Salt",
+          "quantity": "1/2 tsp + 1/4 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Warm Water & Vegetable Oil (for frying)",
+          "quantity": "1.75 cups + 3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Mix flour, yeast, sugar, nutmeg, and salt, then stir in warm water until smooth and stretchy.",
+        "Cover warmly for 1 hour until doubled and bubbly.",
+        "Scoop round balls into 175°C oil and fry 4–5 minutes, turning until golden-brown and cooked through. Drain on paper towels."
+      ]
+    },
+    {
+      "id": "yoruba-chin-chin",
+      "title": "Yoruba Crispy Chin Chin",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 320,
+        "protein": 6,
+        "carbs": 46,
+        "fat": 13,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Use pasteurized evaporated milk and fry dough squares until crisp golden throughout.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "quantity": "4 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Butter, Sugar & Nutmeg",
+          "quantity": "100 g + 1/2 cup + 1 tsp",
+          "category": "dairy"
+        },
+        {
+          "name": "Evaporated Milk & Large Egg",
+          "quantity": "1/2 cup + 1 egg",
+          "category": "dairy"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rub butter into flour, sugar, nutmeg, and salt.",
+        "Mix in beaten egg and milk to form a firm dough, rest 15 minutes, roll thinly, and cut into squares.",
+        "Fry in medium-hot oil until golden and crisp; cool completely."
+      ]
+    },
+    {
+      "id": "yoruba-dundun-ata-dindin",
+      "title": "Dundun & Ata Dindin (Crispy Fried Yam & Pepper Sauce)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 450,
+        "protein": 7,
+        "carbs": 64,
+        "fat": 19,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook yam sticks until tender inside and crisp outside; ensure pepper sauce is fried piping hot.",
+      "ingredients": [
+        {
+          "name": "White Yam (Isu), cut into thick sticks",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 2 hot + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil & Salt",
+          "quantity": "1.5 cups + 1 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Soak peeled yam sticks in lightly salted water for 5 minutes, drain well, and deep-fry in hot oil until golden-crisp.",
+        "In a separate pan, fry blended tatashe, ata rodo, and sliced onion in 3 tbsp oil for 10 minutes until rich and fragrant. Serve hot."
+      ]
+    },
+    {
+      "id": "yoruba-kokoro-corn",
+      "title": "Kokoro (Crispy Yoruba Cornmeal Twists)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 270,
+        "protein": 4,
+        "carbs": 42,
+        "fat": 10,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Naturally gluten-free corn snack. Fry until crisp and drain well on paper towels.",
+      "ingredients": [
+        {
+          "name": "Fine White Cornmeal (Ogidoro/Maize Flour)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Sugar, Grated Onion & Salt",
+          "quantity": "3 tbsp + 2 tbsp + 1/2 tsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Boiling Water & Vegetable Oil (for frying)",
+          "quantity": "1 cup + 2 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Combine cornmeal, sugar, finely grated onion, and salt; stir in boiling water to form a firm, pliable dough.",
+        "Roll small pieces between palms into thin pencil-like sticks or rings.",
+        "Fry in medium-hot oil for 5–6 minutes until crisp and golden. Cool completely."
+      ]
+    },
+    {
+      "id": "yoruba-robo-egusi",
+      "title": "Robo (Spiced Crispy Melon Seed Balls)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "20 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 295,
+        "protein": 14,
+        "carbs": 8,
+        "fat": 23,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use fresh, mold-free ground egusi and fry in freshly extracted melon oil until crisp.",
+      "ingredients": [
+        {
+          "name": "Ground Egusi (Melon Seeds)",
+          "quantity": "2.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Grated Onion, Dried Ata Rodo & Salt",
+          "quantity": "2 tbsp + 1/2 tsp + 1/2 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Warm Water",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Mix ground egusi with onion, chili, salt, and warm water, kneading firmly in a bowl until clear melon oil separates.",
+        "Squeeze out the oil into a frying pan and roll the firm defatted paste into small marble-sized balls.",
+        "Fry in the extracted oil until crisp and golden-brown; drain and cool."
+      ]
+    },
+    {
+      "id": "yoruba-aadun-corn-cake",
+      "title": "Aadun (Spiced Roasted Cornmeal & Palm Oil Snack)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "10 mins",
+      "cookTime": "10 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 270,
+        "protein": 4,
+        "carbs": 38,
+        "fat": 12,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Toast cornmeal thoroughly until fragrant and warm the palm oil gently before mixing.",
+      "ingredients": [
+        {
+          "name": "Fine Yellow or White Cornmeal",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Chili Pepper & Salt",
+          "quantity": "1/2 tsp each",
+          "category": "spice"
+        },
+        {
+          "name": "Granulated Sugar (optional)",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Dry-roast cornmeal in a wide skillet over medium-low heat for 8 minutes until nutty and golden.",
+        "Mix warm roasted cornmeal with red palm oil, chili, salt, and optional sugar until crumbly-cohesive, then press into small cakes or balls."
+      ]
+    },
+    {
+      "id": "yoruba-gurudi-coconut",
+      "title": "Gurudi (Crispy Baked Coconut & Cassava Cookies)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 250,
+        "protein": 2,
+        "carbs": 34,
+        "fat": 12,
+        "fiber": 3
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)"
+      ],
+      "pregnancySafetyNote": "Naturally gluten-free baked coconut cookies. Bake until crisp and golden.",
+      "ingredients": [
+        {
+          "name": "Fresh Grated Coconut",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Cassava Starch (or Tapioca Flour)",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Sugar, Pinch of Salt & Water",
+          "quantity": "1/2 cup + 1/4 tsp + 1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Combine grated coconut, cassava starch, sugar, salt, and just enough water to bind into a stiff dough.",
+        "Shape into flat discs on a parchment-lined tray and bake at 175°C for 18–20 minutes until crisp and lightly golden."
+      ]
+    },
+    {
+      "id": "yoruba-asun-goat",
+      "title": "Asun (Spicy Peppered Grilled Goat Meat)",
+      "tribe": "Yoruba",
+      "category": "Street Foods & Grills",
+      "prepTime": "20 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 370,
+        "protein": 36,
+        "carbs": 6,
+        "fat": 22,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Grill goat meat until fully cooked (74°C+) with no pink center, and toss sizzling hot with sautéed ata rodo and onions.",
+      "ingredients": [
+        {
+          "name": "Bone-In or Boneless Goat Meat",
+          "quantity": "700 g bite-sized",
+          "category": "protein"
+        },
+        {
+          "name": "Ata Rodo (Scotch Bonnet) & Red Bell Pepper",
+          "quantity": "4 hot + 1 bell",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onions, Garlic & Ginger",
+          "quantity": "2 onions + 3 cloves + 1 tbsp",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil & Thyme",
+          "quantity": "3 tbsp + 1 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Season goat meat with garlic, ginger, thyme, and salt, then grill or roast at 210°C for 25–30 minutes until charred and cooked through.",
+        "In a hot skillet with oil, sauté sliced onions and coarsely crushed ata rodo/bell pepper for 4 minutes.",
+        "Toss the hot grilled goat meat into the sizzling pepper pan for 3 minutes and serve immediately."
+      ]
+    },
+    {
+      "id": "yoruba-boli-epa",
+      "title": "Boli & Epa (Roasted Plantain & Groundnuts)",
+      "tribe": "Yoruba",
+      "category": "Street Foods & Grills",
+      "prepTime": "5 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 430,
+        "protein": 13,
+        "carbs": 58,
+        "fat": 18,
+        "fiber": 6
+      },
+      "allergens": [
+        "Peanuts"
+      ],
+      "pregnancySafetyNote": "Scrape away any heavy black char before eating; pair with clean, freshly roasted groundnuts.",
+      "ingredients": [
+        {
+          "name": "Firm Ripe or Semi-Ripe Plantains",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Roasted Shelled Groundnuts (Epa)",
+          "quantity": "1/2 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Palm Oil & Ata Rodo Dip (optional)",
+          "quantity": "2 tbsp + 1 pepper",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel plantains and roast over charcoal or in a 210°C oven for 20–25 minutes, turning until golden-brown and tender.",
+        "Serve warm with crunchy roasted groundnuts and optional spiced palm oil dip."
+      ]
+    },
+    {
+      "id": "yoruba-ogi-and-akara",
+      "title": "Ogi (Akamu) & Akara Breakfast",
+      "tribe": "Yoruba",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 455,
+        "protein": 15,
+        "carbs": 66,
+        "fat": 14,
+        "fiber": 6
+      },
+      "allergens": [
+        "Dairy"
+      ],
+      "pregnancySafetyNote": "Use boiling water (100°C) to set the ogi and pasteurized evaporated milk; fry akara until golden and cooked through.",
+      "ingredients": [
+        {
+          "name": "Fermented Corn Paste (Ogi)",
+          "quantity": "1/2 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Prepared Akara Bean Fritters",
+          "quantity": "6 pieces",
+          "category": "legume"
+        },
+        {
+          "name": "Boiling Water & Evaporated Milk",
+          "quantity": "1.5 cups + 2 tbsp",
+          "category": "dairy"
+        }
+      ],
+      "instructions": [
+        "Mix ogi paste with 1/4 cup cool water until smooth, then pour boiling water slowly while stirring continuously until thick and glossy.",
+        "Swirl in pasteurized milk and sweetener to taste, and serve hot alongside crispy Akara."
+      ]
+    },
+    {
+      "id": "yoruba-efo-tete-ila",
+      "title": "Efo Tete & Ila (Spinach & Okra Medley)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 290,
+        "protein": 19,
+        "carbs": 14,
+        "fat": 19,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Light, iron- and folate-rich vegetable dish. Wash efo tete and okra pods thoroughly.",
+      "ingredients": [
+        {
+          "name": "Efo Tete (African Spinach), chopped",
+          "quantity": "3 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Okra (Ila), sliced",
+          "quantity": "250 g",
+          "category": "produce"
+        },
+        {
+          "name": "Flaked Smoked Mackerel & Crayfish",
+          "quantity": "180 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil, Iru & Ata Rodo",
+          "quantity": "2 tbsp + 1 tbsp + 1 pepper",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Warm palm oil, sauté onion, iru, and crushed ata rodo for 3 minutes.",
+        "Add 1 cup water, crayfish, and flaked mackerel; simmer 5 minutes.",
+        "Stir in sliced okra for 4 minutes, then fold in efo tete for 2 minutes until vibrant green."
+      ]
+    },
+    {
+      "id": "yoruba-obe-eyin",
+      "title": "Obe Eyin (Yoruba Tomato & Boiled Egg Stew)",
+      "tribe": "Yoruba",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 360,
+        "protein": 18,
+        "carbs": 13,
+        "fat": 26,
+        "fiber": 3
+      },
+      "allergens": [
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Boil eggs for 10–12 minutes until yolks are completely firm and solid before simmering in the tomato stew.",
+      "ingredients": [
+        {
+          "name": "Hard-Boiled Eggs (peeled)",
+          "quantity": "6 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Plum Tomatoes, Tatashe & Ata Rodo",
+          "quantity": "4 tomatoes + 2 peppers + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Red Onion & Vegetable Oil",
+          "quantity": "1 large + 1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend tomatoes, tatashe, ata rodo, and half the onion; boil down until thick.",
+        "Fry remaining sliced onion in oil, add reduced tomato puree, curry, thyme, and salt; simmer 12 minutes.",
+        "Score or prick hard-boiled eggs lightly and simmer in the stew for 5 minutes. Serve over White Rice or Boiled Yam."
+      ]
+    },
+    {
+      "id": "yoruba-eko-agidi",
+      "title": "Eko (Agidi - Leaf-Wrapped Fermented Corn Loaf)",
+      "tribe": "Yoruba",
+      "category": "Swallows",
+      "prepTime": "10 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 190,
+        "protein": 3,
+        "carbs": 43,
+        "fat": 1,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Light, soothing fermented corn meal. Cook until completely thick, glossy, and bubbling before wrapping.",
+      "ingredients": [
+        {
+          "name": "Smooth Ogi (Fermented Corn Starch)",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "3.5 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Washed Ewe Eran (Uma) Leaves",
+          "quantity": "6 leaves",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Whisk ogi with 1 cup cool water until smooth.",
+        "Bring 2.5 cups water to a boil, pour in ogi slurry while stirring continuously until thick, glossy, and bubbling; cook 4 minutes on low heat.",
+        "Scoop into washed leaf cones, fold neatly, and cool until set firm. Serve with Efo Riro or Moin-Moin."
+      ]
+    },
+    {
+      "id": "yoruba-dodo-ikire",
+      "title": "Dodo Ikire (Spiced Overripe Plantain Cakes)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 310,
+        "protein": 2,
+        "carbs": 50,
+        "fat": 13,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook until deeply caramelized and piping hot throughout. Great zero-waste snack for overripe plantains.",
+      "ingredients": [
+        {
+          "name": "Very Ripe / Overripe Plantains, mashed",
+          "quantity": "3 large",
+          "category": "produce"
+        },
+        {
+          "name": "Crushed Ata Rodo & Salt",
+          "quantity": "1–2 peppers + 1/2 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil (for frying)",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Mash peeled overripe plantains coarsely with crushed ata rodo and salt.",
+        "Fry small mounds in medium-hot red palm oil until deeply caramelized, crisp on the outside, and tender inside. Drain well."
+      ]
+    },
+    {
+      "id": "yoruba-peppered-ponmo",
+      "title": "Peppered Ponmo (Spicy Braised Cow Skin)",
+      "tribe": "Yoruba",
+      "category": "Street Foods & Grills",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 250,
+        "protein": 22,
+        "carbs": 7,
+        "fat": 15,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Wash ponmo thoroughly and boil until completely soft before tossing in hot pepper sauce.",
+      "ingredients": [
+        {
+          "name": "Cleaned Thick Ponmo (Cow Skin), diced",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 2 hot + 1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil & Seasoning",
+          "quantity": "3 tbsp + to taste",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil diced ponmo with onion and seasoning for 15 minutes until tender.",
+        "Fry coarsely blended tatashe, ata rodo, and sliced onion in oil for 8 minutes.",
+        "Toss in boiled ponmo and simmer 5 minutes until glazed and sizzling."
+      ]
+    },
+    {
+      "id": "yoruba-agege-ewa-sandwich",
+      "title": "Agege Bread & Ewa Agoyin Street Combo",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "5 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 520,
+        "protein": 18,
+        "carbs": 82,
+        "fat": 14,
+        "fiber": 9
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Hearty comfort meal combining fiber-rich beans and soft bread. Ensure beans and sauce are served piping hot.",
+      "ingredients": [
+        {
+          "name": "Soft Nigerian Agege Bread",
+          "quantity": "3 thick slices",
+          "category": "grain"
+        },
+        {
+          "name": "Warm Mashed Ewa Agoyin Beans",
+          "quantity": "1.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Agoyin Caramelized Pepper Sauce",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Slice fresh soft Agege bread generously.",
+        "Spoon warm mashed Ewa Agoyin beans and caramelized Agoyin pepper sauce onto the bread and serve immediately."
+      ]
+    },
+    {
+      "id": "yoruba-ojojo-water-yam",
+      "title": "Ojojo (Crispy Grated Water Yam Fritters)",
+      "tribe": "Yoruba",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 310,
+        "protein": 5,
+        "carbs": 42,
+        "fat": 14,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Fry until golden-brown and cooked completely through the center with no raw yam starch.",
+      "ingredients": [
+        {
+          "name": "Water Yam (Isu Ewura), peeled & grated",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Grated Onion, Ata Rodo & Crayfish",
+          "quantity": "2 tbsp + 1 pepper + 1 tbsp",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil (for frying) & Salt",
+          "quantity": "2 cups + 1/2 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Grate peeled water yam finely and beat with onion, minced ata rodo, crayfish, and salt for 2 minutes.",
+        "Drop spoonfuls into 175°C oil and fry 4–5 minutes until crisp golden outside and fluffy inside. Drain and serve hot."
+      ]
+    },
+    {
+      "id": "yoruba-kunun-zaki",
+      "title": "Kunun Zaki (Lagos-Style Spiced Millet Drink)",
+      "tribe": "Yoruba",
+      "category": "Drinks & Dairy",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 190,
+        "protein": 4,
+        "carbs": 40,
+        "fat": 2,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use clean potable water, scald base with full boiling water (100°C), and refrigerate promptly.",
+      "ingredients": [
+        {
+          "name": "Soaked Millet Grains",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Sweet Potato, Fresh Ginger & Cloves",
+          "quantity": "1 small + 25 g + 5 cloves",
+          "category": "produce"
+        },
+        {
+          "name": "Clean Water & Sugar/Dates",
+          "quantity": "8 cups + to taste",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked millet with peeled sweet potato, ginger, and cloves; sieve cleanly with water.",
+        "Scald 2/3 of the liquid with boiling water until thick, cool until lukewarm, stir in the remaining 1/3, rest 2 hours, and chill."
+      ]
+    },
+    {
+      "id": "yoruba-zobo-cooler",
+      "title": "Yoruba Spiced Zobo (Hibiscus & Pineapple Drink)",
+      "tribe": "Yoruba",
+      "category": "Drinks & Dairy",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 105,
+        "protein": 1,
+        "carbs": 26,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Note: Concentrated hibiscus tea (zobo) is best kept to small occasional servings or avoided in early pregnancy unless cleared by your clinician.",
+      "ingredients": [
+        {
+          "name": "Dried Hibiscus Petals (Zobo)",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ripe Pineapple Chunks & Peels",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger, Cloves & Clean Water",
+          "quantity": "30 g + 6 cloves + 8 cups",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Rinse petals briefly, then boil with pineapple, ginger, and cloves in 8 cups water for 18 minutes.",
+        "Cool, strain cleanly, sweeten lightly if desired, and serve chilled."
+      ]
+    },
+    {
+      "id": "yoruba-chapman-lagos",
+      "title": "Lagos Party Chapman (Spiced Citrus Cooler)",
+      "tribe": "Yoruba",
+      "category": "Drinks & Dairy",
+      "prepTime": "10 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 135,
+        "protein": 0,
+        "carbs": 34,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Alcohol-free refreshment. Wash cucumber, orange, and lemon rinds thoroughly before slicing.",
+      "ingredients": [
+        {
+          "name": "Sparkling Orange & Lemon-Lime Soda",
+          "quantity": "2 cups each chilled",
+          "category": "pantry"
+        },
+        {
+          "name": "Blackcurrant Cordial & Grenadine",
+          "quantity": "1/4 cup each",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Cucumber, Orange & Lemon Slices",
+          "quantity": "1/2 cucumber + 1 each",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Layer ice and freshly sliced cucumber, orange, and lemon in a pitcher.",
+        "Pour in cordials and chilled sodas, stir gently, and serve immediately."
+      ]
+    },
+    {
+      "id": "yoruba-ofio-tigernut",
+      "title": "Ofio (Yoruba Tiger Nut, Date & Coconut Drink)",
+      "tribe": "Yoruba",
+      "category": "Drinks & Dairy",
+      "prepTime": "20 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 245,
+        "protein": 4,
+        "carbs": 33,
+        "fat": 12,
+        "fiber": 5
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)"
+      ],
+      "pregnancySafetyNote": "Dairy-free, naturally sweet, and potassium-rich. Wash tiger nuts and dates thoroughly in clean potable water and refrigerate.",
+      "ingredients": [
+        {
+          "name": "Soaked Tiger Nuts (Ofio)",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Coconut Meat & Pitted Dates",
+          "quantity": "1/2 cup + 3/4 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger & Chilled Filtered Water",
+          "quantity": "1 tbsp + 5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked tiger nuts, coconut, pitted dates, and ginger with chilled water until smooth.",
+        "Squeeze firmly through a clean muslin cloth, bottle, and serve chilled within 48 hours."
+      ]
+    },
+    {
+      "id": "yoruba-pineapple-ginger-zest",
+      "title": "Fresh Pineapple & Ginger Cooler",
+      "tribe": "Yoruba",
+      "category": "Drinks & Dairy",
+      "prepTime": "15 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 115,
+        "protein": 1,
+        "carbs": 28,
+        "fat": 0,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Refreshing vitamin-C and ginger-soothing drink. Wash pineapple exterior and ginger thoroughly before peeling and blending.",
+      "ingredients": [
+        {
+          "name": "Ripe Sweet Pineapple, peeled & cubed",
+          "quantity": "4 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger Root, peeled",
+          "quantity": "25 g",
+          "category": "spice"
+        },
+        {
+          "name": "Fresh Lime Juice & Chilled Water",
+          "quantity": "2 tbsp + 2 cups",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Blend pineapple cubes and peeled ginger with chilled water until smooth.",
+        "Strain through a fine sieve, stir in fresh lime juice, and serve over ice."
+      ]
+    }
+  ]
+}
