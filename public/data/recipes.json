@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "updatedAt": "2026-12-28T10:19:00.828Z",
-  "releaseNotes": "v2.4.0 registers the 50-recipe Etsako / Edo North Nigerian culinary collection in public/data/tribes/etsako.json alongside Hausa, Igbo, and Yoruba.",
+  "version": "2.5.0",
+  "updatedAt": "2026-12-28T10:23:45.871Z",
+  "releaseNotes": "v2.5.0 registers the 50-recipe Urhobo / Delta State Nigerian culinary collection in public/data/tribes/urhobo.json alongside Hausa, Igbo, Yoruba, and Etsako.",
   "recipes": [
     {
       "id": "smoky-jollof-chicken",
@@ -1985,6 +1985,13 @@
       "path": "/data/tribes/etsako.json",
       "count": 50,
       "version": "2.4.0"
+    },
+    "urhobo": {
+      "name": "Urhobo",
+      "region": "Delta State, Nigeria",
+      "path": "/data/tribes/urhobo.json",
+      "count": 50,
+      "version": "2.5.0"
     }
   }
 }
