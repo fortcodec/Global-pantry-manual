@@ -1,0 +1,2690 @@
+{
+  "version": "2.2.0",
+  "tribe": "Igbo",
+  "region": "South-Eastern Nigeria",
+  "count": 50,
+  "updatedAt": "2026-12-28T10:03:33.112Z",
+  "recipes": [
+    {
+      "id": "igbo-fufu-akpu",
+      "title": "Fufu (Akpu - Fermented Cassava Swallow)",
+      "tribe": "Igbo",
+      "category": "Swallows",
+      "prepTime": "10 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 330,
+        "protein": 2,
+        "carbs": 79,
+        "fat": 0,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Ensure cassava paste is thoroughly cooked and steamed through until smooth, translucent, and piping hot. Never eat undercooked cassava.",
+      "ingredients": [
+        {
+          "name": "Smooth Fermented Cassava Paste (Akpu)",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "2.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Dissolve the fermented cassava paste in 1.5 cups of cool water inside a heavy pot, squeezing with clean hands or a wooden spoon until silky and lump-free.",
+        "Place over medium heat and stir continuously with a sturdy wooden turning stick (oku) as it thickens and turns translucent.",
+        "Reduce heat to low and press the fufu firmly against the pot sides to smooth out any lumps.",
+        "Pour 1 cup of hot water around the edges, cover tightly, and steam for 6–8 minutes so the starch cooks completely through.",
+        "Turn vigorously once more until stretchy, smooth, and glossy. Mould into warm wraps and serve with Ofe Onugbu or Ofe Oha."
+      ]
+    },
+    {
+      "id": "igbo-pounded-yam-ji-igwe",
+      "title": "Pounded Yam (Ji Igwe)",
+      "tribe": "Igbo",
+      "category": "Swallows",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 360,
+        "protein": 5,
+        "carbs": 84,
+        "fat": 0,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Naturally gluten-free and rich in potassium and complex carbs. Boil yam completely tender before pounding.",
+      "ingredients": [
+        {
+          "name": "White Puna Yam (Ji)",
+          "quantity": "1 kg peeled & cubed",
+          "category": "grain"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "4 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel white yam, cut into even chunks, rinse cleanly, and place in a pot with water just covering the yam.",
+        "Boil covered on medium-high heat for 20–25 minutes until a fork slides through effortlessly. Reserve 1/2 cup of the hot yam water.",
+        "Transfer hot yam into a clean mortar (or yam pounder) and pound steadily until smooth and elastic, adding splashes of reserved hot water as needed.",
+        "Mould into neat, smooth balls and serve immediately with Ofe Nsala or Ofe Owerri."
+      ]
+    },
+    {
+      "id": "igbo-garri-eba",
+      "title": "Eba (Yellow or White Garri Swallow)",
+      "tribe": "Igbo",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 350,
+        "protein": 2,
+        "carbs": 82,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use clean, well-dried garri from a trusted source and boiling water (100°C) so it swells and cooks safely.",
+      "ingredients": [
+        {
+          "name": "Yellow Palm-Oil Garri (or White Garri)",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Boiling Water",
+          "quantity": "2.5 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring clean water to a rolling boil in a kettle or pot.",
+        "Pour 2 cups of boiling water into a heatproof bowl or pot.",
+        "Sprinkle garri evenly into the hot water until it absorbs the liquid.",
+        "Cover for 1 minute to steam, then stir and fold briskly with a wooden spoon until smooth, firm, and lump-free. Serve hot with Ofe Egusi or Ofe Ogbono."
+      ]
+    },
+    {
+      "id": "igbo-semolina-swallow",
+      "title": "Semolina Swallow (Smooth Semovita)",
+      "tribe": "Igbo",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "10 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 335,
+        "protein": 10,
+        "carbs": 70,
+        "fat": 1,
+        "fiber": 3
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "Contains wheat gluten. Cook thoroughly with hot steam until smooth and elastic.",
+      "ingredients": [
+        {
+          "name": "Fine Semolina Flour",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water (divided)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 2 cups of water to a boil in a saucepan.",
+        "Mix 1/2 cup semolina with 1/2 cup cool water to make a smooth paste, then stir into the boiling water.",
+        "Lower the heat and gradually sprinkle in the remaining semolina while stirring vigorously to avoid lumps.",
+        "Add a splash of hot water, cover for 3 minutes to steam through, beat smooth, and serve warm."
+      ]
+    },
+    {
+      "id": "igbo-wheat-swallow",
+      "title": "Whole Wheat Swallow (Nri Alkama)",
+      "tribe": "Igbo",
+      "category": "Swallows",
+      "prepTime": "3 mins",
+      "cookTime": "12 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 305,
+        "protein": 11,
+        "carbs": 61,
+        "fat": 2,
+        "fiber": 8
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "pregnancySafetyNote": "High-fiber swallow that helps support healthy digestion and steady blood sugar during pregnancy. Contains wheat gluten.",
+      "ingredients": [
+        {
+          "name": "Whole Wheat Meal Flour",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Water",
+          "quantity": "2.75 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Bring 2.25 cups of water to a gentle boil.",
+        "Lower heat and sprinkle in whole wheat flour steadily while stirring continuously with a wooden turning stick.",
+        "Press against the pot sides until smooth, add the remaining 1/2 cup hot water, cover, and steam on low for 4 minutes.",
+        "Turn briskly until soft and elastic, then mould into portions."
+      ]
+    },
+    {
+      "id": "igbo-ofe-onugbu",
+      "title": "Ofe Onugbu (Igbo Bitterleaf Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 470,
+        "protein": 32,
+        "carbs": 22,
+        "fat": 28,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Ensure bitterleaf is thoroughly washed and boiled; cook beef, stockfish (okporoko), dry fish, and cocoyam thickener completely through until steaming hot.",
+      "ingredients": [
+        {
+          "name": "Washed Bitterleaf (Onugbu)",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Cocoyam Paste (Ede, boiled & pounded)",
+          "quantity": "1 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Beef & Assorted Meat",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Stockfish (Okporoko) & Dry Fish",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri Igbo (Fermented Castor/Melon Seed)",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo (Scotch Bonnet) & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil cocoyam (ede) until soft, peel, and pound or blend into a smooth, thick paste.",
+        "Season and cook beef, soaked stockfish, and cleaned dry fish with chopped onion and salt until tender, keeping 3.5 cups of rich broth.",
+        "Stir red palm oil, mashed ogiri Igbo, ground crayfish, and blended ata rodo into the boiling stock. Simmer for 8 minutes.",
+        "Drop spoonfuls of cocoyam paste into the boiling soup, cover, and cook for 8–10 minutes until it dissolves and thickens the soup smoothly.",
+        "Add the well-washed bitterleaf, stir gently, and simmer for 5 minutes until vibrant and balanced. Serve hot with Fufu (Akpu) or Pounded Yam."
+      ]
+    },
+    {
+      "id": "igbo-ofe-oha",
+      "title": "Ofe Oha (Ora Leaf & Cocoyam Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 465,
+        "protein": 31,
+        "carbs": 21,
+        "fat": 28,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash oha and uziza leaves thoroughly and shred oha by hand just before adding. Cook all meat, stockfish, and dry fish thoroughly.",
+      "ingredients": [
+        {
+          "name": "Fresh Oha (Ora) Leaves, hand-torn",
+          "quantity": "3 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Uziza Leaves (finely sliced)",
+          "quantity": "1/2 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Cocoyam Paste (Ede)",
+          "quantity": "1 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Beef or Goat Meat",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Stockfish (Okporoko) & Dry Catfish",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri Isi / Ogiri Igbo",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil cocoyam until very soft, peel, and pound into a smooth paste.",
+        "Cook seasoned beef, soaked okporoko, and cleaned dry fish with onion until tender, reserving 3.5 cups of broth.",
+        "Add palm oil, ogiri, crayfish, and crushed ata rodo to the simmering broth.",
+        "Add cocoyam paste in small lumps and simmer covered for 10 minutes until fully dissolved and velvety.",
+        "Stir in sliced uziza leaves for 2 minutes, then fold in hand-torn oha leaves for the final 2–3 minutes so they stay tender and bright green. Serve with Pounded Yam or Akpu."
+      ]
+    },
+    {
+      "id": "igbo-ofe-nsala",
+      "title": "Ofe Nsala (Igbo White Pepper Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 360,
+        "protein": 34,
+        "carbs": 19,
+        "fat": 16,
+        "fiber": 3
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Traditional postpartum & pregnancy favorite made without palm oil. Use fresh low-mercury catfish or goat meat cooked thoroughly to 74°C+, and keep uda/uziza spices balanced.",
+      "ingredients": [
+        {
+          "name": "Fresh Catfish (cleaned) or Goat Meat",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "White Yam (for thickening)",
+          "quantity": "200 g boiled & pounded",
+          "category": "grain"
+        },
+        {
+          "name": "Uziza Leaves (finely chopped)",
+          "quantity": "1/2 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Utazi Leaves (a few thin strips)",
+          "quantity": "2 tbsp",
+          "category": "produce"
+        },
+        {
+          "name": "Ehuru (Calabash Nutmeg) & Uda Pods",
+          "quantity": "1 tsp ground + 1 pod",
+          "category": "spice"
+        },
+        {
+          "name": "Ogiri Okpei (or Ogiri Igbo)",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "3 tbsp + 2 peppers",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Boil yam cubes until soft and pound into a smooth paste (or blend with a little warm water).",
+        "Clean catfish gently with warm water and lime/salt to remove slime.",
+        "Bring 3.5 cups water to a simmer with crushed ehuru, uda pod, ogiri, crayfish, ata rodo, and seasoning.",
+        "Add the pounded yam paste and stir until the broth thickens smoothly.",
+        "Gently lower in the fresh catfish (or pre-cooked goat meat) and simmer for 10–12 minutes until fish is completely opaque and cooked through.",
+        "Finish with uziza and a light touch of utazi leaves for 2 minutes. Serve piping hot with Pounded Yam."
+      ]
+    },
+    {
+      "id": "igbo-ofe-nsala-chicken",
+      "title": "Ofe Nsala Okuko (Local Chicken White Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 380,
+        "protein": 35,
+        "carbs": 18,
+        "fat": 18,
+        "fiber": 3
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Cook chicken thoroughly to 74°C (165°F) with clear juices. Aromatic, nourishing, and palm-oil free.",
+      "ingredients": [
+        {
+          "name": "Chicken Cuts (Hard/Local Chicken or Thighs)",
+          "quantity": "650 g",
+          "category": "protein"
+        },
+        {
+          "name": "White Yam Paste (thickener)",
+          "quantity": "180 g",
+          "category": "grain"
+        },
+        {
+          "name": "Stockfish (Okporoko)",
+          "quantity": "100 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uziza Seeds & Uda",
+          "quantity": "1.5 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ogiri",
+          "quantity": "2.5 tbsp + 1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Uziza & Utazi Leaves",
+          "quantity": "1/2 cup combined",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned chicken and soaked okporoko with onion until tender, reserving 3.5 cups of aromatic stock.",
+        "Add ground ehuru, uziza, uda, crayfish, ogiri, and ata rodo to the simmering stock.",
+        "Drop in smooth boiled yam paste and cook for 8 minutes until thickened.",
+        "Fold in uziza and utazi leaves for 2–3 minutes and serve hot with Pounded Yam or Akpu."
+      ]
+    },
+    {
+      "id": "igbo-ofe-egusi",
+      "title": "Ofe Egusi (Igbo Melon Seed & Uziza Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 550,
+        "protein": 32,
+        "carbs": 15,
+        "fat": 41,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in protein, iron, and folate. Use fresh mold-free ground egusi, wash ugu/uziza leaves thoroughly, and cook all meats steaming hot.",
+      "ingredients": [
+        {
+          "name": "Ground Egusi (Melon Seeds)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ugu (Fluted Pumpkin) & Uziza Leaves",
+          "quantity": "3 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Stockfish (Okporoko) & Dry Fish",
+          "quantity": "600 g combined",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri Igbo",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef, okporoko, and cleaned dry fish with half the onion until tender; reserve 2.5 cups stock.",
+        "Mix ground egusi with minced onion and warm stock into a thick, scoopable paste.",
+        "Warm palm oil gently, add ogiri and crushed ata rodo for 2 minutes, then scoop small lumps of egusi paste into the pot.",
+        "Cover on medium-low heat for 6 minutes until egusi sets into curds, then gently pour in meat stock, crayfish, and cooked meats.",
+        "Simmer for 12 minutes until oil surfaces, then fold in washed ugu and uziza leaves for 3 minutes. Serve with Eba or Pounded Yam."
+      ]
+    },
+    {
+      "id": "igbo-ofe-owerri",
+      "title": "Ofe Owerri (Royal Assorted Leaf & Meat Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "30 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 520,
+        "protein": 38,
+        "carbs": 20,
+        "fat": 32,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash snails, beef, stockfish, and ukazi/oha/uziza leaves thoroughly. Cook every protein completely tender and steaming hot (74°C+).",
+      "ingredients": [
+        {
+          "name": "Ukazi Leaves (finely shredded)",
+          "quantity": "1.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Oha or Ugu Leaves",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Uziza Leaves",
+          "quantity": "1/2 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Cocoyam Paste (Ede)",
+          "quantity": "1 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Beef, Goat Meat & Cleaned Snails",
+          "quantity": "650 g",
+          "category": "protein"
+        },
+        {
+          "name": "Stockfish (Okporoko) & Dry Fish",
+          "quantity": "200 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ogiri Igbo & Ground Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/2 cup + 2 peppers",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Season and boil beef, goat meat, cleaned snails, okporoko, and dry fish until tender, reserving 3.5 cups rich stock.",
+        "Add palm oil, ogiri, crayfish, and crushed ata rodo to the boiling stock.",
+        "Drop in smooth cocoyam paste and simmer covered for 10 minutes until thickened.",
+        "Add shredded ukazi leaves first and simmer for 4 minutes to soften slightly.",
+        "Fold in uziza and oha/ugu leaves for the final 2–3 minutes. Serve hot with Pounded Yam."
+      ]
+    },
+    {
+      "id": "igbo-ofe-akwu",
+      "title": "Ofe Akwu (Igbo Palm Nut / Banga Stew)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 530,
+        "protein": 30,
+        "carbs": 16,
+        "fat": 39,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Ensure fresh palm fruit extract is simmered thoroughly and beef/dry fish are fully cooked. Scent leaf (nchanwu) adds bright aroma safely when washed well.",
+      "ingredients": [
+        {
+          "name": "Fresh Palm Fruit Extract (Akwu) or Canned Banga",
+          "quantity": "4 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scent Leaf (Nchanwu) & Uziza Leaf",
+          "quantity": "1 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ogiri Okpei / Ogiri Igbo",
+          "quantity": "1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish",
+          "quantity": "3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "If using fresh palm nuts, boil until soft, pound lightly, and extract rich thick juice with warm water; strain out fibers.",
+        "Cook seasoned beef, okporoko, and dry fish with onion until tender.",
+        "Pour the strained palm nut extract into a wide pot and boil for 20 minutes until it thickens and oil begins to gleam.",
+        "Stir in cooked meats, stock, ogiri, crayfish, and crushed ata rodo. Simmer 12 minutes.",
+        "Finish with washed chopped scent leaf (nchanwu) and uziza for 3 minutes. Serve hot over steamed white rice."
+      ]
+    },
+    {
+      "id": "igbo-ofe-ukazi",
+      "title": "Ofe Ukazi (Igbo Wild Spinach & Melon Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 510,
+        "protein": 31,
+        "carbs": 17,
+        "fat": 36,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Wash ukazi and ugu leaves thoroughly. Pound or finely shred ukazi for easy digestion, and cook all meats and fish completely hot.",
+      "ingredients": [
+        {
+          "name": "Finely Shredded Ukazi Leaves",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ugu or Waterleaf (chopped)",
+          "quantity": "3 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Egusi or Cocoyam Paste",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Crayfish & Ogiri",
+          "quantity": "3 tbsp + 1 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef, okporoko, and dry fish with onion until tender, reserving 3 cups stock.",
+        "Add palm oil, ogiri, crayfish, and crushed ata rodo to the simmering stock.",
+        "Stir in egusi paste (or cocoyam thickener) and simmer for 10 minutes until thickened.",
+        "Add shredded ukazi leaves and cook 5 minutes until tender, then fold in chopped ugu/waterleaf for 3 minutes. Serve with Akpu or Eba."
+      ]
+    },
+    {
+      "id": "igbo-ofe-okwuru",
+      "title": "Ofe Okwuru (Igbo Okra & Uziza Draw Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 390,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 24,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in folate and gentle fiber. Wash okra pods and uziza leaves well, and cook beef, stockfish, and prawns thoroughly.",
+      "ingredients": [
+        {
+          "name": "Fresh Okra Pods (Okwuru), chopped & grated",
+          "quantity": "400 g",
+          "category": "produce"
+        },
+        {
+          "name": "Beef & Stockfish (Okporoko)",
+          "quantity": "450 g",
+          "category": "protein"
+        },
+        {
+          "name": "Cleaned Prawns / Dry Fish",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu & Uziza Leaves",
+          "quantity": "1.5 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ogiri Igbo & Ground Crayfish",
+          "quantity": "1 tsp + 2.5 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil beef and okporoko with onion and seasoning until tender; reserve 2.5 cups rich stock.",
+        "Add palm oil, ogiri, crayfish, and crushed ata rodo; simmer 5 minutes.",
+        "Stir in chopped okra and cleaned prawns; cook uncovered on medium heat for 5–6 minutes until bright green and drawing nicely.",
+        "Fold in chopped ugu and uziza leaves for 2 minutes off high heat. Serve with Eba or Fufu."
+      ]
+    },
+    {
+      "id": "igbo-ofe-achara",
+      "title": "Ofe Achara (Elephant Grass Stem & Egusi Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 485,
+        "protein": 30,
+        "carbs": 19,
+        "fat": 33,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Peel tough outer layers of achara cleanly to reach the tender inner heart and wash well. Cook all meats and egusi thoroughly.",
+      "ingredients": [
+        {
+          "name": "Tender Achara (Elephant Grass Stems), sliced",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Achi or Ground Egusi (for thickening)",
+          "quantity": "3 tbsp achi (or 1 cup egusi)",
+          "category": "legume"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Oha or Ugu Leaves",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ogiri Igbo & Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/2 cup + 2 peppers",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Peel achara stalks down to the tender pale-green inner core, slice into 2 cm rings, and rinse well.",
+        "Boil seasoned beef, okporoko, and dry fish until tender; reserve 3 cups stock.",
+        "Dissolve achi in palm oil (or stir in egusi paste), add to the simmering stock with ogiri, crayfish, and ata rodo, and cook 10 minutes.",
+        "Add sliced achara rings and simmer 8 minutes until crisp-tender.",
+        "Fold in oha or ugu leaves for 3 minutes and serve warm with Akpu or Pounded Yam."
+      ]
+    },
+    {
+      "id": "igbo-ofe-utazi",
+      "title": "Ofe Utazi (Aromatic Bitter-Herb Pepper Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 340,
+        "protein": 33,
+        "carbs": 14,
+        "fat": 16,
+        "fiber": 3
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Utazi is traditionally used sparingly for its bittersweet aroma. Keep utazi to a modest garnish and ensure goat meat or fish is cooked completely through.",
+      "ingredients": [
+        {
+          "name": "Goat Meat or Fresh Catfish",
+          "quantity": "600 g",
+          "category": "protein"
+        },
+        {
+          "name": "Utazi Leaves (finely shredded)",
+          "quantity": "1/3 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Uziza Leaves",
+          "quantity": "1/3 cup",
+          "category": "produce"
+        },
+        {
+          "name": "White Yam (or Achi) for light body",
+          "quantity": "120 g",
+          "category": "grain"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Seeds",
+          "quantity": "1.5 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "2 tbsp + 2 peppers",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned goat meat with onion, ehuru, uda, and uziza seeds until very tender.",
+        "Stir in boiled mashed yam (or dissolved achi), crayfish, and ata rodo; simmer 8 minutes for a light silky broth.",
+        "Fold in finely shredded utazi and uziza leaves for 2 minutes and serve piping hot."
+      ]
+    },
+    {
+      "id": "igbo-ofe-ogbono",
+      "title": "Ofe Ogbono (Wild Mango Seed Draw Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 495,
+        "protein": 30,
+        "carbs": 14,
+        "fat": 36,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use fresh, dry, mold-free ground ogbono seeds. Wash ugu/bitterleaf thoroughly and cook all proteins steaming hot.",
+      "ingredients": [
+        {
+          "name": "Ground Ogbono Seeds",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu or Washed Bitterleaf",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ogiri Igbo & Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Onion",
+          "quantity": "2 peppers + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil beef, soaked okporoko, and dry fish with onion until tender; reserve 3 cups stock.",
+        "Warm palm oil gently in a pot off high heat and stir in ground ogbono until smooth and melted.",
+        "Pour in hot meat stock gradually while stirring to form a silky, drawing soup.",
+        "Add ogiri, crayfish, ata rodo, and cooked meats; simmer uncovered on medium-low heat for 10 minutes (avoid covering tightly so draw stays strong).",
+        "Fold in chopped ugu or washed bitterleaf for 3 minutes and serve hot with Eba or Akpu."
+      ]
+    },
+    {
+      "id": "igbo-ofe-ugba-okporoko",
+      "title": "Ofe Ugba (Oil Bean & Stockfish Pepper Stew)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 440,
+        "protein": 28,
+        "carbs": 16,
+        "fat": 30,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use fresh, hygienically fermented ugba (ukpaka) and simmer it thoroughly in the boiling stew for at least 10 minutes.",
+      "ingredients": [
+        {
+          "name": "Fermented Sliced Ugba (Ukpaka)",
+          "quantity": "1.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Soaked Stockfish (Okporoko) & Dry Fish",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Achi or Ofor (thickener)",
+          "quantity": "2 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ugu or Utazi Leaves",
+          "quantity": "1.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil, Crayfish & Ata Rodo",
+          "quantity": "1/3 cup + 2 tbsp + 2 peppers",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Boil soaked stockfish and cleaned dry fish with onion and seasoning until tender.",
+        "Dissolve achi in red palm oil and stir into the simmering fish stock until lightly thickened.",
+        "Add rinsed ugba, ground crayfish, and crushed ata rodo; simmer for 10–12 minutes.",
+        "Finish with chopped ugu or a sprinkle of utazi and serve warm with boiled yam or Eba."
+      ]
+    },
+    {
+      "id": "igbo-ofe-ede-coco",
+      "title": "Ofe Ede (Pure Cocoyam & Scent Leaf Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 430,
+        "protein": 28,
+        "carbs": 24,
+        "fat": 25,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Naturally gluten-free and gentle on the stomach. Cook cocoyam completely soft before pounding, and heat proteins thoroughly.",
+      "ingredients": [
+        {
+          "name": "Boiled & Pounded Cocoyam (Ede)",
+          "quantity": "1.25 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Beef & Dry Catfish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scent Leaf (Nchanwu) & Ugu",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ogiri Igbo & Crayfish",
+          "quantity": "1 tbsp + 3 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Cook seasoned beef and dry catfish with onion until tender; reserve 3 cups stock.",
+        "Add palm oil, ogiri, crayfish, and crushed ata rodo to the simmering broth.",
+        "Drop in lumps of pounded cocoyam and cook covered for 10 minutes until velvety.",
+        "Stir in chopped scent leaf and ugu for 3 minutes and serve hot."
+      ]
+    },
+    {
+      "id": "igbo-ofe-akwukwo-nri",
+      "title": "Ofe Akwukwo Nri (Igbo Waterleaf & Ugu Stew)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 410,
+        "protein": 29,
+        "carbs": 14,
+        "fat": 27,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Packed with folate and iron from fresh waterleaf and ugu. Wash leafy greens thoroughly in salted water and rinse clean.",
+      "ingredients": [
+        {
+          "name": "Fresh Waterleaf (Mgbolodi), chopped",
+          "quantity": "4 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ugu (Fluted Pumpkin) Leaves",
+          "quantity": "3 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Beef, Stockfish & Dry Fish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "3 tbsp + 2 peppers",
+          "category": "spice"
+        },
+        {
+          "name": "Red Onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil seasoned beef, okporoko, and dry fish with onion until tender and almost dry (minimal broth needed since waterleaf releases liquid).",
+        "Pour in red palm oil, crayfish, and crushed ata rodo; simmer 5 minutes.",
+        "Add chopped waterleaf and cook 4 minutes until wilted and juicy.",
+        "Fold in chopped ugu leaves for 3 minutes until vibrant green. Serve with Pounded Yam or Garri."
+      ]
+    },
+    {
+      "id": "igbo-abacha-ugba",
+      "title": "Abacha & Ugba (Igbo African Salad)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 490,
+        "protein": 21,
+        "carbs": 46,
+        "fat": 25,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use clean, well-washed abacha and fresh ugba. Keep edible potash (akanwu) to a tiny pinch or omit, and ensure stockfish/mackerel garnish is cooked steaming hot.",
+      "ingredients": [
+        {
+          "name": "Dried Shredded Cassava (Abacha)",
+          "quantity": "3 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Fermented Sliced Ugba (Ukpaka)",
+          "quantity": "1 cup",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Edible Potash (Akanwu) Water (optional)",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ogiri Igbo & Ground Ehuru",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "2 tbsp + 1 pepper",
+          "category": "spice"
+        },
+        {
+          "name": "Roasted/Cooked Mackerel & Garden Eggs",
+          "quantity": "200 g + 3 small",
+          "category": "protein"
+        },
+        {
+          "name": "Utazi Leaves & Red Onion (garnish)",
+          "quantity": "1/4 cup + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Soak dried abacha in warm water for 10 minutes until soft, then drain completely in a colander.",
+        "In a wide bowl, whisk red palm oil with akanwu water (or warm stock) until it emulsifies into a thick, bright orange paste (ncha).",
+        "Stir in mashed ogiri, ground ehuru, crayfish, crushed ata rodo, and seasoning.",
+        "Fold in the drained abacha and ugba thoroughly until every strand is coated in the orange dressing.",
+        "Top with hot cooked mackerel, sliced garden eggs, onion rings, and shredded utazi leaves."
+      ]
+    },
+    {
+      "id": "igbo-isi-ewu",
+      "title": "Isi Ewu (Spiced Goat Head Delicacy)",
+      "tribe": "Igbo",
+      "category": "Street Foods & Grills",
+      "prepTime": "30 mins",
+      "cookTime": "55 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 470,
+        "protein": 35,
+        "carbs": 8,
+        "fat": 33,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Ensure goat head meat is cleaned thoroughly and pressure-cooked or simmered until completely tender and steaming hot throughout. Keep akanwu minimal.",
+      "ingredients": [
+        {
+          "name": "Cleaned & Cut Goat Head (Isi Ewu)",
+          "quantity": "1 kg",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Edible Potash (Akanwu) Water",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Ehuru (Calabash Nutmeg)",
+          "quantity": "1.5 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 1 large onion",
+          "category": "produce"
+        },
+        {
+          "name": "Utazi Leaves (garnish)",
+          "quantity": "1/3 cup sliced",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash goat head pieces cleanly and boil with chopped onion, salt, and seasoning until very tender, reserving 1/2 cup thick stock.",
+        "In a mortar or heavy pot off the heat, whisk red palm oil with akanwu water until thick and golden-orange.",
+        "Stir in ground ehuru, crushed ata rodo, and a splash of warm meat stock.",
+        "Toss the tender goat head pieces into the spiced oil mixture and warm gently for 3–4 minutes until coated.",
+        "Serve sizzling in a wooden mortar or clay bowl garnished with onion rings and shredded utazi."
+      ]
+    },
+    {
+      "id": "igbo-nkwobi",
+      "title": "Nkwobi (Spiced Cow Foot in Palm Oil Sauce)",
+      "tribe": "Igbo",
+      "category": "Street Foods & Grills",
+      "prepTime": "20 mins",
+      "cookTime": "60 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 490,
+        "protein": 32,
+        "carbs": 7,
+        "fat": 37,
+        "fiber": 2
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Boil cow foot until completely soft and collagen-tender, and warm through thoroughly in the sauce before serving.",
+      "ingredients": [
+        {
+          "name": "Cut Cow Foot (Nkwobi)",
+          "quantity": "1 kg",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Akanwu (Potash) Water",
+          "quantity": "2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Ehuru & Crayfish",
+          "quantity": "1 tsp + 2 tbsp",
+          "category": "spice"
+        },
+        {
+          "name": "Ugba (optional) & Ata Rodo",
+          "quantity": "1/2 cup + 2 peppers",
+          "category": "legume"
+        },
+        {
+          "name": "Utazi Leaves & Red Onion",
+          "quantity": "1/3 cup + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Pressure-cook or boil cow foot with onion, salt, and seasoning until soft and tender; keep 1/2 cup stock.",
+        "Whisk red palm oil and akanwu water in a pot off the flame until thick and creamy orange.",
+        "Mix in ehuru, crayfish, crushed ata rodo, ugba, and warm meat stock.",
+        "Fold in the tender cow foot pieces and heat gently for 4 minutes. Garnish with onion rings and utazi leaves."
+      ]
+    },
+    {
+      "id": "igbo-ji-mmiri-oku",
+      "title": "Ji Mmiri Oku (Igbo Yam Pepper Soup)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 430,
+        "protein": 28,
+        "carbs": 56,
+        "fat": 10,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Warming traditional postpartum and rainy-day dish. Use low-mercury fresh catfish or goat meat cooked thoroughly to 74°C+.",
+      "ingredients": [
+        {
+          "name": "White Yam (Ji), peeled & cubed",
+          "quantity": "600 g",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh Catfish or Goat Meat",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Seeds",
+          "quantity": "1.5 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Nchanwu) & Utazi",
+          "quantity": "1/2 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "2 tbsp + 2 peppers",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "If using goat meat, boil with onion and seasoning until half-tender before adding yam.",
+        "Add peeled yam cubes, ehuru, uda, uziza, crayfish, and ata rodo with enough water to cover.",
+        "Simmer for 18 minutes until yam is soft and lightly thickens the broth.",
+        "If using fresh catfish, add it during the last 10 minutes so it cooks through gently without breaking.",
+        "Finish with chopped scent leaf and a light pinch of utazi. Serve steaming hot."
+      ]
+    },
+    {
+      "id": "igbo-ji-ahuhu",
+      "title": "Ji Ahuhu (Roasted Yam & Spiced Palm Oil)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "10 mins",
+      "cookTime": "40 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 460,
+        "protein": 8,
+        "carbs": 70,
+        "fat": 17,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Scrub yam skin clean before roasting; scrape off any heavy black char before eating. Safe, comforting complex carbs.",
+      "ingredients": [
+        {
+          "name": "White Yam (Ji), thick rounds",
+          "quantity": "650 g",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ugba (Ukpaka) & Utazi",
+          "quantity": "1/2 cup + 2 tbsp",
+          "category": "legume"
+        },
+        {
+          "name": "Ata Rodo, Onion & Crayfish",
+          "quantity": "2 peppers + 1 small + 1 tbsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Brush peeled or scrubbed yam wedges lightly with oil and roast over charcoal or in a 210°C oven for 35–40 minutes until golden and tender inside.",
+        "Warm red palm oil gently in a small pan; sauté sliced onion, crushed ata rodo, crayfish, and ugba for 3 minutes.",
+        "Finish the sauce with a sprinkle of shredded utazi and salt, then spoon generously over hot roasted yam."
+      ]
+    },
+    {
+      "id": "igbo-yam-pottage",
+      "title": "Ji (Igbo Yam Pottage with Ugu & Dry Fish)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 475,
+        "protein": 16,
+        "carbs": 71,
+        "fat": 15,
+        "fiber": 7
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Iron-rich when finished with fresh ugu leaves. Wash greens thoroughly and ensure dry fish is cooked steaming hot.",
+      "ingredients": [
+        {
+          "name": "White Yam (Ji), cubed",
+          "quantity": "700 g",
+          "category": "grain"
+        },
+        {
+          "name": "Flaked Dry Catfish",
+          "quantity": "120 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ugu (Fluted Pumpkin) Leaves",
+          "quantity": "2 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "2 tbsp + 2 peppers",
+          "category": "spice"
+        },
+        {
+          "name": "Red Onion & Seasoning",
+          "quantity": "1 medium + to taste",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Place cubed yam in a pot with water just below the top layer.",
+        "Add chopped onion, crushed ata rodo, flaked dry fish, crayfish, palm oil, and seasoning.",
+        "Cover and cook on medium heat for 20 minutes until yam is very soft.",
+        "Mash a quarter of the yam cubes lightly with a wooden spoon to thicken the sauce.",
+        "Fold in washed ugu leaves for 3 minutes and serve warm."
+      ]
+    },
+    {
+      "id": "igbo-rice-and-stew",
+      "title": "Igbo Sunday Rice & Tomato-Pepper Stew",
+      "tribe": "Igbo",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 610,
+        "protein": 32,
+        "carbs": 74,
+        "fat": 20,
+        "fiber": 4
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Cook chicken or beef thoroughly to 74°C internally. Refrigerate leftover cooked rice within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken or Beef Cuts",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Plum Tomatoes & Tatashe",
+          "quantity": "5 tomatoes + 2 peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 1 large onion",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste & Vegetable Oil",
+          "quantity": "2 tbsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Curry Powder, Thyme & Bay Leaf",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Season and boil chicken or beef with onion, thyme, curry, and salt until tender; reserve stock and brown the meat lightly.",
+        "Blend tomatoes, tatashe, ata rodo, and half the onion; boil down in a wide pan until thick.",
+        "Heat oil, sauté sliced onion and tomato paste for 4 minutes, then pour in the reduced pepper-tomato puree.",
+        "Add reserved meat stock, bay leaf, curry, thyme, and cooked meat. Simmer 15 minutes until rich oil surfaces.",
+        "Serve generously over fluffy boiled parboiled rice."
+      ]
+    },
+    {
+      "id": "igbo-jollof-rice",
+      "title": "Eastern Party Jollof Rice",
+      "tribe": "Igbo",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 620,
+        "protein": 30,
+        "carbs": 78,
+        "fat": 20,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Ensure chicken reaches 74°C (165°F) internally and serve rice steaming hot. Reheat leftovers until piping hot throughout.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Chicken Thighs",
+          "quantity": "550 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Tomatoes & Ata Rodo",
+          "quantity": "3 peppers + 4 tomatoes + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Tomato Paste & Vegetable Oil",
+          "quantity": "3 tbsp + 1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Thyme, Curry, Ginger & Bay Leaf",
+          "quantity": "1 tsp each",
+          "category": "spice"
+        },
+        {
+          "name": "Red Onion",
+          "quantity": "1 large",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Season chicken with thyme, curry, ginger, onion, and salt; boil briefly and grill or roast until golden.",
+        "Blend tatashe, tomatoes, ata rodo, and half the onion; simmer down to remove raw water.",
+        "Fry remaining sliced onion and tomato paste in oil for 5 minutes, add reduced pepper base, stock, and bay leaf.",
+        "Stir in rinsed parboiled rice, cover tightly with foil and lid, and steam on low heat for 25–30 minutes until fluffy and smoky."
+      ]
+    },
+    {
+      "id": "igbo-coconut-rice",
+      "title": "Igbo Coconut Rice (Osikapa Aki Bekee)",
+      "tribe": "Igbo",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 580,
+        "protein": 24,
+        "carbs": 72,
+        "fat": 22,
+        "fiber": 4
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Rich in healthy medium-chain fats and flavor. Ensure shrimps/chicken are cooked thoroughly and refrigerate leftover rice within 1 hour.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Fresh Coconut Milk (Aki Bekee)",
+          "quantity": "2.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Chicken or Cleaned Prawns",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish & Ata Rodo",
+          "quantity": "2 tbsp + 1 pepper",
+          "category": "spice"
+        },
+        {
+          "name": "Green Peas, Carrots & Onion",
+          "quantity": "1 cup + 1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Thyme & Seasoning",
+          "quantity": "1 tsp + to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Blend fresh coconut meat with warm water and strain through a sieve to extract rich coconut milk.",
+        "Combine coconut milk, 1 cup seasoned meat stock, crayfish, chopped onion, ata rodo, thyme, and salt in a pot and bring to a boil.",
+        "Add rinsed parboiled rice, cover tightly, and simmer on low heat for 20 minutes.",
+        "Fold in cooked diced chicken/prawns, carrots, and peas for the final 5 minutes until fluffy and aromatic."
+      ]
+    },
+    {
+      "id": "igbo-fried-rice",
+      "title": "Eastern-Style Fried Rice",
+      "tribe": "Igbo",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 575,
+        "protein": 27,
+        "carbs": 73,
+        "fat": 19,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Use lean diced chicken or shrimp cooked to 74°C+ instead of large portions of liver during pregnancy. Store leftovers promptly in the fridge.",
+      "ingredients": [
+        {
+          "name": "Long-Grain Parboiled Rice",
+          "quantity": "2.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Diced Chicken Breast",
+          "quantity": "350 g",
+          "category": "protein"
+        },
+        {
+          "name": "Green Peas, Sweet Corn & Carrots",
+          "quantity": "1.5 cups mixed",
+          "category": "produce"
+        },
+        {
+          "name": "Green & Red Bell Peppers",
+          "quantity": "2 medium diced",
+          "category": "produce"
+        },
+        {
+          "name": "Curry Powder, Thyme & Garlic",
+          "quantity": "2 tsp + 1 tsp + 2 cloves",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil & Scallions",
+          "quantity": "3 tbsp + 3 stalks",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Cook diced chicken with curry, thyme, garlic, onion, and salt; reserve the rich stock.",
+        "Boil rinsed parboiled rice in seasoned stock plus extra curry powder until tender and dry.",
+        "Stir-fry carrots, peas, sweet corn, bell peppers, and chicken in hot oil for 4 minutes.",
+        "Toss cooked rice in batches over high heat for 4 minutes, finish with scallions, and serve hot."
+      ]
+    },
+    {
+      "id": "igbo-okpa-bambara",
+      "title": "Okpa (Enugu Steamed Bambara Nut Pudding)",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 380,
+        "protein": 18,
+        "carbs": 44,
+        "fat": 15,
+        "fiber": 7
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Powerhouse of plant protein and folate. Whisk thoroughly so no dry flour pockets remain and steam until firm all the way to the center.",
+      "ingredients": [
+        {
+          "name": "Bambara Nut Flour (Okpa Flour)",
+          "quantity": "3 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Warm Water",
+          "quantity": "4 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Ground Uziza Seeds & Ata Rodo",
+          "quantity": "1 tsp + 2 peppers",
+          "category": "spice"
+        },
+        {
+          "name": "Salt & Seasoning (optional)",
+          "quantity": "1.5 tsp",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Sift okpa flour into a large bowl and rub in the red palm oil with clean fingers or a wooden spoon until evenly golden-orange.",
+        "Gradually whisk in warm water, ground uziza seeds, minced ata rodo, and salt until smooth and pourable like thin custard.",
+        "Ladle into washed banana leaves, food-safe pouches, or greased ramekins, sealing tightly.",
+        "Steam over simmering water in a covered pot for 45–50 minutes until firm and springy. Serve warm with Pap (Akamu) or Garri."
+      ]
+    },
+    {
+      "id": "igbo-igbangwu-oka",
+      "title": "Igbangwu Oka (Steamed Fresh Corn & Ugu Pudding)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 350,
+        "protein": 13,
+        "carbs": 45,
+        "fat": 14,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Naturally gluten-free and rich in folate from fresh ugu/scent leaf. Steam until completely firm in the center.",
+      "ingredients": [
+        {
+          "name": "Fresh Corn Kernels (cut from cob)",
+          "quantity": "4 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Ugu or Scent Leaf (chopped)",
+          "quantity": "1.5 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Smoked Mackerel & Ground Crayfish",
+          "quantity": "150 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Seasoning",
+          "quantity": "1 medium + to taste",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Blend fresh corn kernels with onion, ata rodo, and minimal water into a thick, slightly textured batter.",
+        "Stir in red palm oil, ground crayfish, flaked cooked mackerel, seasoning, and chopped ugu leaves.",
+        "Wrap in washed uma/banana leaves or spoon into greased ramekins.",
+        "Steam over boiling water for 45 minutes until firm and set. Serve warm."
+      ]
+    },
+    {
+      "id": "igbo-moi-moi",
+      "title": "Igbo Moi-Moi (Steamed Bean & Crayfish Pudding)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 340,
+        "protein": 21,
+        "carbs": 34,
+        "fat": 13,
+        "fiber": 8
+      },
+      "allergens": [
+        "Eggs",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in plant folate and protein. Use hard-boiled eggs (yolks fully firm) and cooked low-mercury fish.",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed or Honey Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Tatashe, Onion & Ata Rodo",
+          "quantity": "2 peppers + 1 onion + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Ground Crayfish & Nutmeg",
+          "quantity": "2 tbsp + 1/4 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Hard-Boiled Eggs & Flaked Mackerel",
+          "quantity": "3 eggs + 150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Vegetable or Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend peeled soaked beans with tatashe, onion, ata rodo, and warm water into a silky batter.",
+        "Whisk in oil, crayfish, nutmeg, and warm stock/seasoning.",
+        "Pour into leaf wraps or ramekins, tucking in firm boiled egg wedges and flaked mackerel.",
+        "Steam covered over simmering water for 45 minutes until set cleanly."
+      ]
+    },
+    {
+      "id": "igbo-akara-beans",
+      "title": "Akara (Crispy Igbo Bean Fritters)",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "15 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 285,
+        "protein": 12,
+        "carbs": 28,
+        "fat": 14,
+        "fiber": 5
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Fry until golden and cooked completely through the center. Great source of plant folate when paired with fresh Akamu (pap).",
+      "ingredients": [
+        {
+          "name": "Peeled Black-Eyed or Brown Beans",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Onion & Ata Rodo",
+          "quantity": "1 medium + 2 peppers",
+          "category": "produce"
+        },
+        {
+          "name": "Salt",
+          "quantity": "1 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "2 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Blend soaked peeled beans with minimal cool water, onion, and ata rodo into a thick batter.",
+        "Beat briskly for 3–4 minutes until light and fluffy, then fold in salt.",
+        "Fry spoonfuls in 175°C oil for 4–5 minutes until puffed and golden-brown. Drain well and serve hot."
+      ]
+    },
+    {
+      "id": "igbo-chin-chin",
+      "title": "Crunchy Nigerian Chin Chin (Igbo Party Style)",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "25 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 320,
+        "protein": 6,
+        "carbs": 46,
+        "fat": 13,
+        "fiber": 2
+      },
+      "allergens": [
+        "Gluten",
+        "Dairy",
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Ensure dough cubes are fried crisp and golden all the way through; use pasteurized milk/evaporated milk.",
+      "ingredients": [
+        {
+          "name": "All-Purpose Flour",
+          "quantity": "4 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Butter or Margarine",
+          "quantity": "100 g",
+          "category": "dairy"
+        },
+        {
+          "name": "Sugar & Grated Nutmeg",
+          "quantity": "1/2 cup + 1 tsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Evaporated Milk & Large Egg",
+          "quantity": "1/2 cup + 1 egg",
+          "category": "dairy"
+        },
+        {
+          "name": "Vegetable Oil (for frying)",
+          "quantity": "3 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rub butter into flour, sugar, nutmeg, and a pinch of salt until crumbly.",
+        "Beat egg with evaporated milk and mix into the flour to form a firm, non-sticky dough; rest 15 minutes.",
+        "Roll thinly, slice into neat 1.5 cm squares, and deep-fry in medium-hot oil until golden and crunchy.",
+        "Drain on paper towels and cool completely before storing airtight."
+      ]
+    },
+    {
+      "id": "igbo-ukwa-breadfruit",
+      "title": "Ukwa (Stewed African Breadfruit)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "55 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 460,
+        "protein": 19,
+        "carbs": 56,
+        "fat": 18,
+        "fiber": 9
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Ukwa is rich in protein, iron, and fiber. Wash thoroughly to remove any sand/husks, keep akanwu minimal or omit, and cook until completely soft.",
+      "ingredients": [
+        {
+          "name": "Shelled African Breadfruit (Ukwa)",
+          "quantity": "3 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/3 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Bitterleaf or Scent Leaf (optional)",
+          "quantity": "1/2 cup",
+          "category": "produce"
+        },
+        {
+          "name": "Smoked Dry Fish & Crayfish",
+          "quantity": "150 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Ata Rodo & Seasoning",
+          "quantity": "2 peppers + to taste",
+          "category": "spice"
+        }
+      ],
+      "instructions": [
+        "Wash ukwa in several changes of water, decanting gently so any fine grit settles out.",
+        "Boil ukwa in generous water for 45–55 minutes until very soft and creamy.",
+        "Drain or reserve a little thick ukwa water (mmiri ukwa), then stir in red palm oil, flaked dry fish, crayfish, crushed ata rodo, and seasoning.",
+        "Simmer gently for 5–8 minutes until rich and porridge-thick. Serve warm with coconut slices or roasted corn."
+      ]
+    },
+    {
+      "id": "igbo-ji-abana",
+      "title": "Ji Abana (Steamed Water Yam & Palm Oil Porridge)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "20 mins",
+      "cookTime": "35 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 430,
+        "protein": 16,
+        "carbs": 62,
+        "fat": 14,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Water yam (ji abana) has a gentle glycemic profile and cooks soft. Ensure fish and greens are washed and cooked piping hot.",
+      "ingredients": [
+        {
+          "name": "Water Yam (Ji Abana), peeled & grated",
+          "quantity": "600 g",
+          "category": "grain"
+        },
+        {
+          "name": "Ugu or Scent Leaf",
+          "quantity": "1.5 cups chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Dry Fish & Ground Crayfish",
+          "quantity": "120 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Red Palm Oil & Ata Rodo",
+          "quantity": "1/3 cup + 2 peppers",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Ogiri",
+          "quantity": "1 medium + 1 tsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Grate peeled water yam coarsely and season lightly with salt and crayfish.",
+        "Bring 2 cups water to a simmer with palm oil, ogiri, flaked dry fish, onion, and ata rodo.",
+        "Drop spoonfuls of grated water yam into the simmering sauce; cover and cook 15–18 minutes without stirring too early so soft yam dumplings form.",
+        "Fold in chopped ugu or scent leaf for 3 minutes and serve warm."
+      ]
+    },
+    {
+      "id": "igbo-garden-egg-sauce",
+      "title": "Ofe Anara / Garden Egg Sauce & Boiled Yam",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 420,
+        "protein": 12,
+        "carbs": 60,
+        "fat": 16,
+        "fiber": 8
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Low-calorie, high-fiber vegetable sauce. Wash garden eggs and fresh utazi/ugu thoroughly before cooking.",
+      "ingredients": [
+        {
+          "name": "Fresh Garden Eggs (Anara), chopped",
+          "quantity": "8 medium",
+          "category": "produce"
+        },
+        {
+          "name": "White Yam (Ji), boiled",
+          "quantity": "500 g",
+          "category": "grain"
+        },
+        {
+          "name": "Red Palm Oil",
+          "quantity": "1/4 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Smoked Mackerel & Crayfish",
+          "quantity": "150 g + 2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Onion",
+          "quantity": "1 pepper + 1 hot + 1 onion",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil sliced white yam in lightly salted water until tender.",
+        "Steam or lightly boil chopped garden eggs for 6 minutes until soft, then mash coarsely.",
+        "Warm red palm oil, sauté onion, crushed ata rodo, and tatashe for 5 minutes.",
+        "Stir in mashed garden eggs, crayfish, and flaked mackerel; simmer 5 minutes and serve hot alongside boiled yam."
+      ]
+    },
+    {
+      "id": "igbo-ose-oji-peanut-butter",
+      "title": "Ose Oji (Spiced Igbo Kola-Nut Peanut Paste)",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 270,
+        "protein": 11,
+        "carbs": 10,
+        "fat": 22,
+        "fiber": 3
+      },
+      "allergens": [
+        "Peanuts",
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Use clean roasted groundnuts free from mold. Enjoy as a flavorful dip for garden eggs or roasted plantain; keep kola nut consumption minimal during pregnancy due to caffeine.",
+      "ingredients": [
+        {
+          "name": "Roasted Shelled Groundnuts",
+          "quantity": "1.5 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ground Ehuru & Uziza Seeds",
+          "quantity": "1/2 tsp each",
+          "category": "spice"
+        },
+        {
+          "name": "Ground Crayfish & Dried Ata Rodo",
+          "quantity": "1 tbsp + 1/2 tsp",
+          "category": "spice"
+        },
+        {
+          "name": "Salt & Warm Water (if needed)",
+          "quantity": "1/2 tsp + 1 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Grind roasted groundnuts in a dry mill or food processor until smooth and creamy.",
+        "Mix in ground ehuru, uziza, crayfish, dried chili, and salt until evenly blended.",
+        "Serve in a small dish alongside crisp fresh garden eggs (anara) or cucumber."
+      ]
+    },
+    {
+      "id": "igbo-akamu-pap",
+      "title": "Akamu / Ogi (Silky Fermented Corn Pap)",
+      "tribe": "Igbo",
+      "category": "Drinks & Dairy",
+      "prepTime": "5 mins",
+      "cookTime": "5 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 185,
+        "protein": 3,
+        "carbs": 41,
+        "fat": 1,
+        "fiber": 2
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Always use a full rolling boil (100°C) water to set the akamu, and if adding milk, use pasteurized evaporated or fresh milk.",
+      "ingredients": [
+        {
+          "name": "Raw Fermented Corn Paste (Akamu)",
+          "quantity": "1/2 cup",
+          "category": "grain"
+        },
+        {
+          "name": "Cool Water (for mixing)",
+          "quantity": "1/4 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Boiling Water",
+          "quantity": "1.5 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Evaporated Milk & Sugar/Honey (optional)",
+          "quantity": "2 tbsp + 1 tbsp",
+          "category": "dairy"
+        }
+      ],
+      "instructions": [
+        "Whisk raw akamu paste with cool water in a heatproof bowl until completely smooth.",
+        "Pour boiling water directly from the kettle in a steady stream while stirring continuously until it thickens into a glossy custard.",
+        "Stir in milk and sweetener if desired and serve hot alongside Akara or Okpa."
+      ]
+    },
+    {
+      "id": "igbo-bole-ugba-sauce",
+      "title": "Roasted Plantain (Ogede) with Ugba & Fish Sauce",
+      "tribe": "Igbo",
+      "category": "Street Foods & Grills",
+      "prepTime": "10 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 470,
+        "protein": 16,
+        "carbs": 64,
+        "fat": 18,
+        "fiber": 6
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Scrape off any heavy black char on roasted plantain skins and ensure mackerel/ugba sauce is heated thoroughly.",
+      "ingredients": [
+        {
+          "name": "Firm Ripe or Semi-Ripe Plantains",
+          "quantity": "3 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Ugba",
+          "quantity": "3 tbsp + 1/2 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Flaked Smoked Mackerel",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ata Rodo, Onion & Utazi",
+          "quantity": "2 peppers + 1 small + 2 tbsp",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Peel plantains and roast over charcoal or in a 210°C oven for 20–25 minutes until golden and tender.",
+        "Warm palm oil in a skillet; sauté chopped onion, crushed ata rodo, ugba, and flaked mackerel for 4 minutes.",
+        "Finish with utazi and spoon warmly over sliced roasted plantains."
+      ]
+    },
+    {
+      "id": "igbo-agidi-jollof",
+      "title": "Agidi Jollof (Savory Spiced Cornmeal Loaf)",
+      "tribe": "Igbo",
+      "category": "Traditional & Yam Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 330,
+        "protein": 11,
+        "carbs": 50,
+        "fat": 10,
+        "fiber": 3
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "Cook cornmeal slurry thoroughly with boiling meat/pepper stock until firm and glossy, and use cooked meat/fish.",
+      "ingredients": [
+        {
+          "name": "Cornstarch / Fermented Akamu Paste",
+          "quantity": "1.5 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Tatashe, Tomatoes & Ata Rodo",
+          "quantity": "2 peppers + 2 tomatoes + 1 hot",
+          "category": "produce"
+        },
+        {
+          "name": "Rich Meat Stock & Diced Cooked Beef",
+          "quantity": "2 cups + 150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish & Vegetable Oil",
+          "quantity": "2 tbsp + 2 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Simmer blended tatashe, tomatoes, ata rodo, and oil for 10 minutes; pour in meat stock and crayfish.",
+        "Dissolve akamu paste in 1/2 cup cool water, then stir steadily into the boiling pepper stock until thick and glossy.",
+        "Fold in diced cooked beef, scoop into washed leaf wraps or bowls, and allow to set into firm savory loaves."
+      ]
+    },
+    {
+      "id": "igbo-pepper-snail",
+      "title": "Peppered Snails (Igbo Nkwobi-Style Eju)",
+      "tribe": "Igbo",
+      "category": "Street Foods & Grills",
+      "prepTime": "25 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Moderate",
+      "macros": {
+        "calories": 290,
+        "protein": 32,
+        "carbs": 8,
+        "fat": 14,
+        "fiber": 2
+      },
+      "allergens": [
+        "Molluscs"
+      ],
+      "pregnancySafetyNote": "Clean snails thoroughly with lime/alum to remove all slime, then boil completely tender and sauté until piping hot.",
+      "ingredients": [
+        {
+          "name": "Cleaned Giant Land Snails (Eju)",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Tatashe, Ata Rodo & Red Onion",
+          "quantity": "2 peppers + 2 hot + 1 large",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable or Palm Oil",
+          "quantity": "3 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Uziza & Scent Leaf (garnish)",
+          "quantity": "2 tbsp chopped",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash snails thoroughly with lime juice and salt, rinse well, and boil with onion and seasoning for 15 minutes until tender.",
+        "Sauté coarsely blended tatashe, ata rodo, and sliced onion in hot oil for 8 minutes.",
+        "Toss in boiled snails and cook 5 minutes so they absorb the rich pepper glaze. Finish with uziza."
+      ]
+    },
+    {
+      "id": "igbo-catfish-pepper-soup",
+      "title": "Point & Kill (Igbo Catfish Pepper Soup)",
+      "tribe": "Igbo",
+      "category": "Soups & Stews",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 280,
+        "protein": 35,
+        "carbs": 5,
+        "fat": 13,
+        "fiber": 1
+      },
+      "allergens": [
+        "Fish"
+      ],
+      "pregnancySafetyNote": "Catfish is low in mercury. Cook fish steaks thoroughly until completely opaque and flaking easily, and serve steaming hot.",
+      "ingredients": [
+        {
+          "name": "Fresh Catfish Steaks (cleaned)",
+          "quantity": "700 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ehuru, Uda & Uziza Pepper Soup Spice",
+          "quantity": "2 tsp ground",
+          "category": "spice"
+        },
+        {
+          "name": "Scent Leaf (Nchanwu) & Uziza Leaf",
+          "quantity": "1/2 cup chopped",
+          "category": "produce"
+        },
+        {
+          "name": "Ata Rodo, Onion & Seasoning",
+          "quantity": "2 peppers + 1 small + to taste",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Wash catfish steaks gently with warm water and lime to remove surface slime.",
+        "Bring 4 cups water to a boil with pepper soup spice, chopped onion, ata rodo, and seasoning; simmer 6 minutes.",
+        "Lower catfish steaks gently into the broth and simmer uncovered for 10–12 minutes until opaque and cooked through.",
+        "Scatter scent leaf and uziza over the pot for 2 minutes and serve hot."
+      ]
+    },
+    {
+      "id": "igbo-roasted-plantain-fish",
+      "title": "Grilled Tilapia & Spicy Utazi Pepper Sauce",
+      "tribe": "Igbo",
+      "category": "Street Foods & Grills",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 360,
+        "protein": 36,
+        "carbs": 8,
+        "fat": 20,
+        "fiber": 2
+      },
+      "allergens": [
+        "Fish"
+      ],
+      "pregnancySafetyNote": "Tilapia is a low-mercury fish safe during pregnancy. Grill thoroughly until internal flesh is opaque and flakes easily.",
+      "ingredients": [
+        {
+          "name": "Whole Cleaned Tilapia",
+          "quantity": "700 g scored",
+          "category": "protein"
+        },
+        {
+          "name": "Ata Rodo, Tatashe & Onion",
+          "quantity": "2 hot + 1 bell + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Ginger, Garlic & Vegetable Oil",
+          "quantity": "1 tbsp + 3 cloves + 3 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Utazi & Scent Leaf",
+          "quantity": "2 tbsp chopped",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Score tilapia cleanly and rub with blended ginger, garlic, salt, and 1 tbsp oil.",
+        "Grill or bake at 210°C for 22–25 minutes until crisp outside and opaque inside.",
+        "Simmer chopped onion, tatashe, and ata rodo in remaining oil for 6 minutes, finish with utazi, and spoon over hot fish."
+      ]
+    },
+    {
+      "id": "igbo-beans-and-plantain",
+      "title": "Agwa & Ogede (Stewed Honey Beans & Plantain)",
+      "tribe": "Igbo",
+      "category": "Grain & Rice Dishes",
+      "prepTime": "15 mins",
+      "cookTime": "50 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 490,
+        "protein": 19,
+        "carbs": 74,
+        "fat": 14,
+        "fiber": 12
+      },
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "pregnancySafetyNote": "High in plant iron, folate, and fiber. Cook beans completely soft and pair with fresh ripe plantain.",
+      "ingredients": [
+        {
+          "name": "Honey or Brown Beans (Agwa)",
+          "quantity": "2 cups",
+          "category": "legume"
+        },
+        {
+          "name": "Ripe Plantains, cubed",
+          "quantity": "2 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Red Palm Oil & Ground Crayfish",
+          "quantity": "1/3 cup + 2 tbsp",
+          "category": "pantry"
+        },
+        {
+          "name": "Red Onion & Ata Rodo",
+          "quantity": "1 large + 2 peppers",
+          "category": "produce"
+        }
+      ],
+      "instructions": [
+        "Boil picked, washed beans with half the chopped onion until very soft (about 40 minutes).",
+        "Stir in red palm oil, ground crayfish, crushed ata rodo, remaining onion, and salt.",
+        "Add cubed ripe plantains (or pan-fry separately) and simmer 10 minutes until creamy and rich."
+      ]
+    },
+    {
+      "id": "igbo-fried-yam-egg-sauce",
+      "title": "Fried Yam & Igbo Garden Egg-Pepper Sauce",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 485,
+        "protein": 18,
+        "carbs": 58,
+        "fat": 20,
+        "fiber": 6
+      },
+      "allergens": [
+        "Eggs"
+      ],
+      "pregnancySafetyNote": "Cook scrambled eggs until completely firm and set throughout with no runny liquid.",
+      "ingredients": [
+        {
+          "name": "White Yam (Ji), cut into wedges",
+          "quantity": "450 g",
+          "category": "grain"
+        },
+        {
+          "name": "Large Eggs",
+          "quantity": "4 whole",
+          "category": "protein"
+        },
+        {
+          "name": "Tomatoes, Ata Rodo & Onion",
+          "quantity": "3 tomatoes + 1 pepper + 1 onion",
+          "category": "produce"
+        },
+        {
+          "name": "Vegetable Oil & Scent Leaf",
+          "quantity": "1/2 cup + 2 tbsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Fry lightly salted yam wedges in hot oil until crisp golden outside and tender inside; drain.",
+        "Sauté onion, tomatoes, and ata rodo in 2 tbsp oil for 5 minutes, add scent leaf, and scramble whisked eggs until completely firm. Serve hot."
+      ]
+    },
+    {
+      "id": "igbo-coconut-candy",
+      "title": "Igbo Coconut Candy (Aki Bekee)",
+      "tribe": "Igbo",
+      "category": "Snacks & Street Food",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 260,
+        "protein": 2,
+        "carbs": 32,
+        "fat": 15,
+        "fiber": 4
+      },
+      "allergens": [
+        "Tree Nuts (Coconut)"
+      ],
+      "pregnancySafetyNote": "Enjoy in modest portions as a sweet treat. Cool completely before eating so hot caramel does not burn.",
+      "ingredients": [
+        {
+          "name": "Fresh Grated Coconut",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Granulated Sugar",
+          "quantity": "1 cup",
+          "category": "pantry"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "1/2 cup",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Combine grated coconut, sugar, and water in a heavy skillet over medium heat.",
+        "Stir continuously as the syrup bubbles, thickens, and caramelizes to a warm golden amber (15–18 minutes).",
+        "Spread onto a lightly oiled tray or roll into bite-sized clusters while warm; cool until crisp."
+      ]
+    },
+    {
+      "id": "igbo-chapman-punch",
+      "title": "Nigerian Chapman (Spiced Citrus & Cucumber Cooler)",
+      "tribe": "Igbo",
+      "category": "Drinks & Dairy",
+      "prepTime": "10 mins",
+      "cookTime": "0 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 135,
+        "protein": 0,
+        "carbs": 34,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Alcohol-free refreshment. Wash cucumber, orange, and lemon peels thoroughly before slicing into the pitcher.",
+      "ingredients": [
+        {
+          "name": "Sparkling Orange & Lemon-Lime Soda",
+          "quantity": "2 cups each chilled",
+          "category": "pantry"
+        },
+        {
+          "name": "Blackcurrant Cordial (Ribena) & Grenadine",
+          "quantity": "1/4 cup each",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Cucumber, Orange & Lemon Slices",
+          "quantity": "1/2 cucumber + 1 each",
+          "category": "produce"
+        },
+        {
+          "name": "Non-Alcoholic Bitters (optional)",
+          "quantity": "1/2 tsp",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Fill a chilled pitcher with ice cubes and freshly washed slices of cucumber, orange, and lemon.",
+        "Pour in blackcurrant cordial, grenadine, optional dash of bitters, and chilled citrus sodas.",
+        "Stir gently and serve immediately with fresh fruit garnish."
+      ]
+    },
+    {
+      "id": "igbo-zobo-pineapple-clove",
+      "title": "Eastern Spiced Zobo (Hibiscus, Ginger & Clove Cooler)",
+      "tribe": "Igbo",
+      "category": "Drinks & Dairy",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "difficulty": "Easy",
+      "macros": {
+        "calories": 105,
+        "protein": 1,
+        "carbs": 26,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": [],
+      "pregnancySafetyNote": "Note: Concentrated hibiscus tea (zobo) is best kept to small occasional servings or avoided in early pregnancy unless cleared by your healthcare provider.",
+      "ingredients": [
+        {
+          "name": "Dried Hibiscus Petals (Zobo)",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Ripe Pineapple Chunks & Peels",
+          "quantity": "2 cups",
+          "category": "produce"
+        },
+        {
+          "name": "Fresh Ginger, Cloves & Cinnamon",
+          "quantity": "30 g + 6 cloves + 1 stick",
+          "category": "spice"
+        },
+        {
+          "name": "Clean Water",
+          "quantity": "8 cups",
+          "category": "pantry"
+        }
+      ],
+      "instructions": [
+        "Rinse hibiscus petals briefly in cool water.",
+        "Boil petals, pineapple, ginger, cloves, and cinnamon in 8 cups water for 18 minutes.",
+        "Cool completely, strain cleanly, sweeten lightly if desired, and chill."
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "updatedAt": "2026-12-28T09:47:22.162Z",
-  "releaseNotes": "v2.1.0 registers the 50-recipe Hausa / Northern Nigerian culinary collection in public/data/tribes/hausa.json.",
+  "version": "2.2.0",
+  "updatedAt": "2026-12-28T10:03:33.117Z",
+  "releaseNotes": "v2.2.0 registers the 50-recipe Igbo / South-Eastern Nigerian culinary collection in public/data/tribes/igbo.json alongside Hausa.",
   "recipes": [
     {
       "id": "smoky-jollof-chicken",
@@ -1964,6 +1964,13 @@
       "path": "/data/tribes/hausa.json",
       "count": 50,
       "version": "2.1.0"
+    },
+    "igbo": {
+      "name": "Igbo",
+      "region": "South-Eastern Nigeria",
+      "path": "/data/tribes/igbo.json",
+      "count": 50,
+      "version": "2.2.0"
     }
   }
 }
