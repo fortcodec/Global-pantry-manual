@@ -130,6 +130,14 @@ export function LicenseGate({ onActivated }: LicenseGateProps) {
             <div className="flex items-start gap-2">
               <WifiOff className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0 mt-0.5" />
               <span>Works completely offline after unlock</span>
+              <a
+  href="https://wa.me/2348118708421?text=Hello%20Fortune%20Chuks%2C%20I%20want%20to%20purchase%20the%20full%20300-recipe%20offline%20manual%20license%20key%20(%E2%82%A6500%20New%20Year%20offer)."
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-3 block w-full rounded-xl border border-emerald-700/30 bg-emerald-50 px-4 py-3 text-center text-sm font-semibold text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200"
+>
+  Get Full Access on WhatsApp (₦500 New Year Offer)
+</a>
             </div>
           </div>
         </div>
