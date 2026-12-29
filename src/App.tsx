@@ -4,6 +4,7 @@ import {
   ChefHat,
   Globe2,
   Settings,
+  Sparkles,
   ShieldCheck,
   WifiOff,
 } from 'lucide-react';
@@ -12,6 +13,7 @@ import { LicenseGate } from './components/LicenseGate';
 import { PantryMatchTab } from './components/PantryMatchTab';
 import { RecipeDetailView } from './components/RecipeDetailView';
 import { SettingsSheet } from './components/SettingsSheet';
+import { StreakBanner } from './components/StreakBanner';
 import { TimetableTab } from './components/TimetableTab';
 import { UpdateToast } from './components/UpdateToast';
 import { clearLicenseState, loadLicenseState } from './lib/license';
@@ -21,6 +23,7 @@ import {
   getCachedDataset,
   saveCachedDataset,
 } from './lib/recipes';
+import { fetchNigerianTribeRecipes } from './lib/tribes';
 import type {
   LicenseState,
   LifestyleProfile,
@@ -37,6 +40,9 @@ const THEME_STORAGE_KEY = 'gp_theme_v1';
 export default function App() {
   const [license, setLicense] = useState<LicenseState | null>(() => loadLicenseState());
   const [dataset, setDataset] = useState<RecipeDataset | null>(() => getCachedDataset());
+  const [tribeRecipes, setTribeRecipes] = useState<Recipe[]>([]);
+  const [tribeRecipesLoading, setTribeRecipesLoading] = useState(true);
+  const [tribeRecipesError, setTribeRecipesError] = useState<string | null>(null);
   const [pendingUpdate, setPendingUpdate] = useState<RecipeDataset | null>(null);
   const [activeTab, setActiveTab] = useState<TabKey>('kitchen');
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
@@ -99,6 +105,33 @@ export default function App() {
       window.removeEventListener('offline', handleOffline);
     };
   }, []);
+
+  useEffect(() => {
+    if (!license) return;
+
+    let active = true;
+    fetchNigerianTribeRecipes()
+      .then((loadedRecipes) => {
+        if (active) {
+          setTribeRecipesError(null);
+          setTribeRecipes(loadedRecipes);
+        }
+      })
+      .catch((error: unknown) => {
+        if (!active) return;
+        const message =
+          error instanceof Error ? error.message : 'An unexpected recipe loading error occurred.';
+        setTribeRecipesError(message);
+        console.error('Failed to load Nigerian tribe recipes:', error);
+      })
+      .finally(() => {
+        if (active) setTribeRecipesLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [license]);
 
   // Load initial seed dataset + stale-while-revalidate update check
   useEffect(() => {
@@ -195,12 +228,22 @@ export default function App() {
     setSettingsOpen(false);
   };
 
+  const handleLicenseActivated = (state: LicenseState) => {
+    setTribeRecipesLoading(true);
+    setTribeRecipesError(null);
+    setLicense(state);
+  };
+
   // Gate app behind buyer license activation on first launch
   if (!license) {
-    return <LicenseGate onActivated={setLicense} />;
+    return <LicenseGate onActivated={handleLicenseActivated} />;
   }
 
   const recipes = dataset?.recipes ?? [];
+  const nigerianRecipes = [
+    ...recipes.filter((recipe) => recipe.country === 'Nigeria'),
+    ...tribeRecipes,
+  ];
 
   return (
     <div className="min-h-screen bg-[#faf6ee] dark:bg-[#0f171c] text-slate-900 dark:text-stone-100">
@@ -214,10 +257,18 @@ export default function App() {
                 Global Pantry
               </h1>
               <div className="flex items-center gap-2 text-[11px]">
-                <span className="inline-flex items-center gap-1 font-semibold text-emerald-800 dark:text-emerald-400">
-                  <ShieldCheck className="w-3 h-3" />
-                  License Active
-                </span>
+                {license.mode === 'demo' ? (
+                  <span className="inline-flex items-center gap-1 font-semibold text-amber-800 dark:text-amber-300">
+                    <Sparkles className="w-3 h-3" />
+                    Demo Preview
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1 font-semibold text-emerald-800 dark:text-emerald-400">
+                    <ShieldCheck className="w-3 h-3" />
+                    License Active
+                  </span>
+                )}
+                <StreakBanner />
                 {!isOnline && (
                   <span className="inline-flex items-center gap-1 font-semibold text-amber-700 dark:text-amber-400">
                     <WifiOff className="w-3 h-3" />
@@ -249,7 +300,13 @@ export default function App() {
             Loading Global Pantry manual…
           </div>
         ) : activeTab === 'kitchen' ? (
-          <GlobalKitchenTab recipes={recipes} onSelectRecipe={setSelectedRecipe} />
+          <GlobalKitchenTab
+            recipes={nigerianRecipes}
+            mode={license.mode}
+            loadingTribeRecipes={tribeRecipesLoading}
+            tribeRecipesError={tribeRecipesError}
+            onSelectRecipe={setSelectedRecipe}
+          />
         ) : activeTab === 'pantry' ? (
           <PantryMatchTab
             recipes={recipes}
@@ -284,7 +341,7 @@ export default function App() {
         <div className="max-w-2xl mx-auto grid grid-cols-3 px-2 pt-2 gap-1">
           {(
             [
-              { id: 'kitchen', label: 'Global Kitchen', Icon: Globe2 },
+              { id: 'kitchen', label: 'Nigerian Kitchen', Icon: Globe2 },
               { id: 'pantry', label: 'Pantry Match', Icon: ChefHat },
               { id: 'timetable', label: 'Timetable', Icon: CalendarDays },
             ] as const

@@ -1,0 +1,133 @@
+{
+  "version": "1.0.0",
+  "tribe": "Itsekiri",
+  "region": "Delta State, Nigeria",
+  "count": 1,
+  "updatedAt": "2026-12-29T00:00:00.000Z",
+  "recipes": [
+    {
+      "id": "itsekiri-banga-soup",
+      "title": "Itsekiri Banga Soup with Starch",
+      "subtitle": "Palm-fruit soup with fish and aromatic spices, traditionally served with cassava starch.",
+      "region": "West African",
+      "country": "Nigeria",
+      "tribe": "Itsekiri",
+      "image": "/images/egusi-soup.svg",
+      "prepMinutes": 20,
+      "cookMinutes": 50,
+      "servings": 4,
+      "difficulty": "Moderate",
+      "budgetTier": "balanced",
+      "mealType": "dinner",
+      "roles": ["Footballer", "Gymnast", "Pregnant", "Desk Worker", "Manual Labor", "Student"],
+      "dietaryTags": ["Gluten-Free", "Dairy-Free"],
+      "allergens": ["Fish", "Shellfish"],
+      "macros": {
+        "calories": 610,
+        "protein": 29,
+        "carbs": 69,
+        "fat": 25,
+        "fiber": 7
+      },
+      "foodSafety": {
+        "general": "Cook the fish and shellfish until fully done, and keep raw seafood separate from ready-to-eat foods.",
+        "pregnancyNote": "Use fully cooked fish and shellfish; avoid cross-contamination and check for seafood allergies.",
+        "pregnancySafe": true
+      },
+      "ingredients": [
+        {
+          "name": "Palm Fruit Extract",
+          "key": "palm fruit",
+          "quantity": "4 cups",
+          "category": "pantry"
+        },
+        {
+          "name": "Fresh Catfish, cut into steaks",
+          "key": "fish",
+          "quantity": "500 g",
+          "category": "protein"
+        },
+        {
+          "name": "Dried Fish",
+          "key": "fish",
+          "quantity": "100 g",
+          "category": "protein"
+        },
+        {
+          "name": "Ground Crayfish",
+          "key": "crayfish",
+          "quantity": "2 tbsp",
+          "category": "protein"
+        },
+        {
+          "name": "Periwinkle, cleaned",
+          "key": "periwinkle",
+          "quantity": "150 g",
+          "category": "protein"
+        },
+        {
+          "name": "Scotch Bonnet Pepper",
+          "key": "pepper",
+          "quantity": "1",
+          "category": "produce"
+        },
+        {
+          "name": "Onion",
+          "key": "onion",
+          "quantity": "1 medium",
+          "category": "produce"
+        },
+        {
+          "name": "Scent Leaves",
+          "key": "scent leaves",
+          "quantity": "1 handful",
+          "category": "produce"
+        },
+        {
+          "name": "Cassava Starch",
+          "key": "cassava starch",
+          "quantity": "2 cups",
+          "category": "grain"
+        },
+        {
+          "name": "Salt",
+          "key": "salt",
+          "quantity": "to taste",
+          "category": "spice"
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare the fish",
+          "instruction": "Clean the catfish and periwinkle thoroughly. Rinse the dried fish and soak it briefly to soften."
+        },
+        {
+          "step": 2,
+          "title": "Cook the palm-fruit base",
+          "instruction": "Pour the palm fruit extract into a pot, bring it to a gentle boil, and simmer until it thickens slightly."
+        },
+        {
+          "step": 3,
+          "title": "Season the soup",
+          "instruction": "Add onion, pepper, crayfish, dried fish, and salt. Simmer for 10 minutes so the flavors combine."
+        },
+        {
+          "step": 4,
+          "title": "Cook the seafood",
+          "instruction": "Add the catfish and periwinkle. Simmer gently until the fish is fully cooked and the periwinkle is tender."
+        },
+        {
+          "step": 5,
+          "title": "Finish the soup",
+          "instruction": "Stir in the scent leaves and simmer for 2 minutes. Check seasoning and remove from the heat."
+        },
+        {
+          "step": 6,
+          "title": "Prepare the starch",
+          "instruction": "Mix cassava starch with cool water until smooth. Cook over low heat, stirring continuously, until glossy and stretchy. Serve warm with the banga soup."
+        }
+      ]
+    }
+  ]
+}

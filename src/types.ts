@@ -5,6 +5,9 @@ export type Region =
   | 'Latin American'
   | 'Middle Eastern';
 
+export const NIGERIAN_TRIBES = ['Igbo', 'Hausa', 'Yoruba', 'Itsekiri', 'Etsako'] as const;
+export type NigerianTribe = (typeof NIGERIAN_TRIBES)[number];
+
 export type RoleType =
   | 'Footballer'
   | 'Gymnast'
@@ -44,6 +47,8 @@ export interface Recipe {
   title: string;
   subtitle: string;
   region: Region;
+  country?: 'Nigeria';
+  tribe?: NigerianTribe;
   image: string;
   prepMinutes: number;
   cookMinutes: number;

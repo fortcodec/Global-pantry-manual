@@ -4,6 +4,7 @@ import {
   LogOut,
   Moon,
   RefreshCw,
+  Sparkles,
   ShieldCheck,
   Sun,
   Wifi,
@@ -75,9 +76,19 @@ export function SettingsSheet({
         {/* License Status Card */}
         <div className="rounded-2xl bg-white dark:bg-[#0f171c] border border-stone-200/80 dark:border-slate-700/80 p-4 space-y-2.5">
           <div className="flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              License Active
+            <span
+              className={`inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full ${
+                license.mode === 'demo'
+                  ? 'bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300'
+                  : 'bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300'
+              }`}
+            >
+              {license.mode === 'demo' ? (
+                <Sparkles className="w-3.5 h-3.5" />
+              ) : (
+                <ShieldCheck className="w-3.5 h-3.5" />
+              )}
+              {license.mode === 'demo' ? 'Demo Preview' : 'License Active'}
             </span>
             <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wide">
               {license.mode === 'demo' ? 'Demo Mode' : 'Verified'}

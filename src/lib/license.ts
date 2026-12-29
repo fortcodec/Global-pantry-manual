@@ -58,13 +58,13 @@ export async function verifyLicenseKey(
 
   // Local-only demo preview key (never unlocks full server access)
   if (code === 'DEMO-2026-CHEF') {
-    const demoState = {
-      isActivated: true,
+    const demoState: LicenseState = {
+      isActive: true,
       mode: 'demo',
-      licenseKey: code,
+      key: code,
       deviceId: deviceHash,
       activatedAt: new Date().toISOString(),
-    } as unknown as LicenseState;
+    };
 
     localStorage.setItem(STORAGE_KEY, JSON.stringify(demoState));
     return { ok: true, state: demoState };
@@ -86,13 +86,13 @@ export async function verifyLicenseKey(
       };
     }
 
-    const fullState = {
-      isActivated: true,
-      mode: 'full',
-      licenseKey: code,
+    const fullState: LicenseState = {
+      isActive: true,
+      mode: 'supabase',
+      key: code,
       deviceId: deviceHash,
       activatedAt: new Date().toISOString(),
-    } as unknown as LicenseState;
+    };
 
     localStorage.setItem(STORAGE_KEY, JSON.stringify(fullState));
     return { ok: true, state: fullState };
@@ -111,7 +111,33 @@ export function loadLicenseState(): LicenseState | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return null;
-    return JSON.parse(raw) as LicenseState;
+    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    const mode =
+      parsed.mode === 'demo'
+        ? 'demo'
+        : parsed.mode === 'supabase' || parsed.mode === 'full'
+          ? 'supabase'
+          : null;
+    const key =
+      typeof parsed.key === 'string'
+        ? parsed.key
+        : typeof parsed.licenseKey === 'string'
+          ? parsed.licenseKey
+          : null;
+    const deviceId = typeof parsed.deviceId === 'string' ? parsed.deviceId : null;
+    const activatedAt = typeof parsed.activatedAt === 'string' ? parsed.activatedAt : null;
+
+    if (!mode || !key || !deviceId || !activatedAt) return null;
+    return {
+      isActive: parsed.isActive === true || parsed.isActivated === true,
+      mode,
+      key,
+      deviceId,
+      activatedAt,
+      ...(typeof parsed.lastSyncedAt === 'string'
+        ? { lastSyncedAt: parsed.lastSyncedAt }
+        : {}),
+    };
   } catch {
     return null;
   }

@@ -20,9 +20,19 @@
     transition: background-color 0.2s ease, color 0.2s ease;
   }
 
+  button {
+    transition-duration: 150ms;
+  }
+
   .dark body {
     background-color: #0f171c;
     color: #eef2f0;
+  }
+}
+
+@layer utilities {
+  button:active:not(:disabled) {
+    scale: 0.98;
   }
 }
 

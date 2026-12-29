@@ -7,7 +7,12 @@ const APP_SHELL = [
   '/index.html',
   '/manifest.json',
   '/icon.svg',
-  '/data/recipes.json'
+  '/data/recipes.json',
+  '/data/tribes/igbo.json',
+  '/data/tribes/hausa.json',
+  '/data/tribes/yoruba.json',
+  '/data/tribes/itsekiri.json',
+  '/data/tribes/etsako.json'
 ];
 
 self.addEventListener('install', (event) => {

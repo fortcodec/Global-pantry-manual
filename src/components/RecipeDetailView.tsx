@@ -87,7 +87,7 @@ export function RecipeDetailView({ recipe, onClose }: RecipeDetailViewProps) {
 
           <div className="absolute bottom-4 left-5 right-5 text-white">
             <span className="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-700/90 backdrop-blur-sm mb-2">
-              {recipe.region}
+              {recipe.tribe ?? (recipe.country === 'Nigeria' ? 'Nigeria' : recipe.region)}
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-bold leading-tight">
               {recipe.title}

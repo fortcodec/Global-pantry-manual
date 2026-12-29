@@ -10,7 +10,7 @@ interface LicenseGateProps {
 const WHATSAPP_URL =
   'https://wa.me/2348118708421?text=' +
   encodeURIComponent(
-    'Hello Fortune Chuks, I want to get the ₦500 New Year license key for Global Pantry & Lifestyle Manual (300 Nigerian recipes).'
+    'Hello Fortune Chuks, I want to get the ₦500 New Year license key for Global Pantry & Lifestyle Manual with Igbo, Hausa, Yoruba, Itsekiri, and Etsako delicacies.'
   );
 
 export function LicenseGate({ onActivated }: LicenseGateProps) {
@@ -58,7 +58,7 @@ export function LicenseGate({ onActivated }: LicenseGateProps) {
             Global Pantry &amp; Lifestyle Manual
           </h1>
           <p className="text-sm text-slate-300 max-w-xs">
-            300 Nigerian recipes across 6 tribes, smart pantry matcher, and meal timetable.
+            Nigerian delicacies from Igbo, Hausa, Yoruba, Itsekiri, and Etsako, plus a smart pantry matcher and meal timetable.
           </p>
         </div>
 
