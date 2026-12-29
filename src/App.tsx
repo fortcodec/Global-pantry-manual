@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import {
+  ArrowLeft,
   CalendarDays,
   ChefHat,
   Globe2,
@@ -279,17 +280,30 @@ export default function App() {
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              setSyncMessage(null);
-              setSettingsOpen(true);
-            }}
-            aria-label="Open settings and license info"
-            className="w-11 h-11 rounded-2xl bg-white dark:bg-[#172128] border border-stone-200 dark:border-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:border-emerald-500 active:scale-95 transition cursor-pointer shrink-0"
-          >
-            <Settings className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-2 shrink-0">
+            {license.mode === 'demo' && (
+              <button
+                type="button"
+                onClick={handleResetLicense}
+                aria-label="Back to license screen"
+                className="h-11 px-3 rounded-2xl bg-white dark:bg-[#172128] border border-stone-200 dark:border-slate-700 inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-emerald-500 transition duration-150 active:scale-[0.98] cursor-pointer"
+              >
+                <ArrowLeft className="w-4 h-4" />
+                Back
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => {
+                setSyncMessage(null);
+                setSettingsOpen(true);
+              }}
+              aria-label="Open settings and license info"
+              className="w-11 h-11 rounded-2xl bg-white dark:bg-[#172128] border border-stone-200 dark:border-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:border-emerald-500 active:scale-95 transition cursor-pointer shrink-0"
+            >
+              <Settings className="w-5 h-5" />
+            </button>
+          </div>
         </div>
       </header>
 
