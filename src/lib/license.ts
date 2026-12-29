@@ -18,15 +18,28 @@ export function getDeviceHash(): string {
   return existing;
 }
 
-/** Formats license key input as uppercase with clean dashes */
+/** Formats license key input as FC-XXXX-XXXX-XXXX (and preserves DEMO-2026-CHEF) */
 export function formatLicenseKeyInput(value: string): string {
-  return value
-    .toUpperCase()
-    .replace(/[^A-Z0-9]/g, '')
-    .slice(0, 16)
-    .replace(/(.{4})(?=.)/g, '$1-');
-}
+  const cleaned = value.toUpperCase().replace(/[^A-Z0-9]/g, '');
 
+  // Keep demo preview key intact
+  if (cleaned.startsWith('DEMO')) {
+    return cleaned
+      .slice(0, 12)
+      .replace(/^(.{4})(.{0,4})(.{0,4})$/, (_, a, b, c) =>
+        [a, b, c].filter(Boolean).join('-')
+      );
+  }
+
+  // Format standard FC-XXXX-XXXX-XXXX keys
+  if (cleaned.startsWith('FC')) {
+    const rest = cleaned.slice(2, 14);
+    const parts = rest.match(/.{1,4}/g) ?? [];
+    return parts.length ? `FC-${parts.join('-')}` : 'FC';
+  }
+
+  return cleaned.slice(0, 16).replace(/(.{4})(?=.)/g, '$1-');
+}
 /** Indicates live server verification is active via /api/activate */
 export function isSupabaseConfigured(): boolean {
   return true;
