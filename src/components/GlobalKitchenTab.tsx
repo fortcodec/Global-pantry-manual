@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Clock, Search, X } from 'lucide-react';
 import type { Recipe, Region } from '../types';
 
-const REGIONS: ('All' | Region)[] = [
+const REGIONS: Array<'All' | Region> = [
   'All',
   'West African',
   'Asian',
